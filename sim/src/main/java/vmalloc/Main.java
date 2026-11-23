@@ -13,7 +13,7 @@ import vmalloc.Simulator.Result;
 
 /**
  * CLI: java -jar ... --data <folder with the 3 CSVs> --policy first-fit|best-fit|load-prev|load-ml
- *      [--predictions <csv>] [--out <dir>]
+ *      [--predictions <csv>] [--out <dir>] [--replay <file name>]
  */
 public final class Main {
     public static void main(String[] args) throws IOException {
@@ -21,7 +21,7 @@ public final class Main {
         for (int i = 0; i + 1 < args.length; i += 2) a.put(args[i].replaceFirst("^--", ""), args[i + 1]);
         if (!a.containsKey("data") || !a.containsKey("policy")) {
             System.err.println("usage: --data <dir> --policy <first-fit|best-fit|load-prev|load-ml> "
-                    + "[--predictions <csv>] [--out <dir>]");
+                    + "[--predictions <csv>] [--out <dir>] [--replay <name>]");
             System.exit(2);
         }
         Path data = Path.of(a.get("data"));
@@ -32,10 +32,15 @@ public final class Main {
         Path out = Path.of(a.getOrDefault("out", "out/" + policy.name()));
 
         Result r = Simulator.run(trace, policy);
-        write(out, data, r);
+        String replay = a.get("replay");
+        if (replay == null) // default: never overwrite an earlier run
+            replay = "replay_" + policy.name() + "_"
+                    + java.time.LocalDateTime.now().format(java.time.format.DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")) + ".json";
+        if (!replay.endsWith(".json")) replay += ".json";
+        write(out, data, r, replay);
     }
 
-    static void write(Path out, Path data, Result r) throws IOException {
+    static void write(Path out, Path data, Result r, String replayName) throws IOException {
         Files.createDirectories(out);
         try (PrintWriter w = writer(out.resolve("placements.csv"))) {
             w.println("policy,vm_id,arrival_slot,sim_time_s,host_id,estimated_cpu_mips,status");
@@ -69,9 +74,9 @@ public final class Main {
                     data.toString().replace('\\', '/'), m.vms(), m.rejected(),
                     m.failureRate(), m.hostSlots().size(), m.highLoadSlots(), m.highLoadRatio(), m.avgHostsInUse());
         }
-        ReplayWriter.write(out.resolve("replay.json"), data.toString().replace('\\', '/'), r, m);
-        System.out.printf(Locale.ROOT, "policy=%s vms=%d rejected=%d high_load_ratio=%.4f avg_hosts_in_use=%.3f -> %s%n",
-                r.policy(), m.vms(), m.rejected(), m.highLoadRatio(), m.avgHostsInUse(), out.toAbsolutePath());
+        ReplayWriter.write(out.resolve(replayName), data.toString().replace('\\', '/'), r, m);
+        System.out.printf(Locale.ROOT, "policy=%s vms=%d rejected=%d high_load_ratio=%.4f avg_hosts_in_use=%.3f -> %s (replay: %s)%n",
+                r.policy(), m.vms(), m.rejected(), m.highLoadRatio(), m.avgHostsInUse(), out.toAbsolutePath(), replayName);
     }
 
     private static PrintWriter writer(Path p) throws IOException {
