@@ -28,7 +28,11 @@ import vmalloc.PlacementPolicy.HostView;
  */
 public final class Simulator {
     /** Outcome of one VM arrival. hostId is null when the VM could not be placed. */
-    public record Placement(String vmId, int slot, double simTime, String hostId, double estimatedMips) { }
+    public record Placement(String vmId, int slot, double simTime, String hostId, double estimatedMips,
+                            List<Candidate> candidates) { }
+
+    /** A feasible host considered at placement time. estimatedLoadMips is NaN for policies without an estimator. */
+    public record Candidate(String hostId, double reservedMips, double estimatedLoadMips) { }
 
     public record Event(double time, String event, String vmId, String hostId) { }
 
@@ -63,6 +67,7 @@ public final class Simulator {
     static final class Bridge extends VmAllocationPolicyAbstract {
         private final PlacementPolicy policy;
         final Map<String, Double> estimates = new HashMap<>();
+        final Map<String, List<Candidate>> candidates = new HashMap<>();
 
         Bridge(PlacementPolicy policy) {
             this.policy = policy;
@@ -88,7 +93,15 @@ public final class Simulator {
                 byView.put(view, h);
             }
             DemandEstimator est = policy.estimator();
-            estimates.put(vm.spec.id(), est == null ? Double.NaN : est.estimate(vm.spec.id(), slot));
+            double mine = est == null ? Double.NaN : est.estimate(vm.spec.id(), slot);
+            estimates.put(vm.spec.id(), mine);
+            List<Candidate> cands = new ArrayList<>();
+            for (HostView hv : views) {
+                double load = mine;
+                if (est != null) for (Trace.VmSpec res : hv.residents()) load += est.estimate(res.id(), slot);
+                cands.add(new Candidate(hv.id(), hv.reservedMips(), load)); // load after placement, as estimated
+            }
+            candidates.put(vm.spec.id(), cands);
             return policy.choose(new PlacementPolicy.Request(vm.spec, slot, views)).map(byView::get);
         }
     }
@@ -120,14 +133,16 @@ public final class Simulator {
             vm.addOnHostAllocationListener(i -> {
                 String hid = ((TraceHost) i.getHost()).spec.id();
                 placed.put(s.id(), new Placement(s.id(), s.startSlot(), i.getTime(), hid,
-                        bridge.estimates.getOrDefault(s.id(), Double.NaN)));
+                        bridge.estimates.getOrDefault(s.id(), Double.NaN),
+                        bridge.candidates.getOrDefault(s.id(), List.of())));
                 events.add(new Event(i.getTime(), "placed", s.id(), hid));
             });
             vm.addOnHostDeallocationListener(i ->
                     events.add(new Event(i.getTime(), "released", s.id(), ((TraceHost) i.getHost()).spec.id())));
             vm.addOnCreationFailureListener(i -> {
                 placed.putIfAbsent(s.id(), new Placement(s.id(), s.startSlot(), i.getTime(), null,
-                        bridge.estimates.getOrDefault(s.id(), Double.NaN)));
+                        bridge.estimates.getOrDefault(s.id(), Double.NaN),
+                        bridge.candidates.getOrDefault(s.id(), List.of())));
                 events.add(new Event(i.getTime(), "rejected", s.id(), ""));
             });
             vms.add(vm);

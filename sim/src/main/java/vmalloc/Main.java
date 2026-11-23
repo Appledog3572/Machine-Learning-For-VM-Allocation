@@ -69,6 +69,7 @@ public final class Main {
                     data.toString().replace('\\', '/'), m.vms(), m.rejected(),
                     m.failureRate(), m.hostSlots().size(), m.highLoadSlots(), m.highLoadRatio(), m.avgHostsInUse());
         }
+        ReplayWriter.write(out.resolve("replay.json"), data.toString().replace('\\', '/'), r, m);
         System.out.printf(Locale.ROOT, "policy=%s vms=%d rejected=%d high_load_ratio=%.4f avg_hosts_in_use=%.3f -> %s%n",
                 r.policy(), m.vms(), m.rejected(), m.highLoadRatio(), m.avgHostsInUse(), out.toAbsolutePath());
     }

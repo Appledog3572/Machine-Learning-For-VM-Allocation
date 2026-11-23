@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VM 放置回放 Dashboard</title>
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --text: #1d2430; --muted: #667085; --line: #d9dee7;
+  --accent: #2563eb; --warn: #d92d20; --ok: #12805c; --thr: #d92d20; --shade: #eef1f6;
+  --h0: #2563eb; --h1: #e8710a; --h2: #12805c; --h3: #9333ea; --h4: #c026d3; --h5: #0891b2; --h6: #a16207; --h7: #64748b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12151b; --panel: #1b2029; --text: #e6e9ef; --muted: #98a2b3; --line: #2e3644;
+    --accent: #6ea0ff; --warn: #ff7a70; --ok: #4cc9a0; --thr: #ff7a70; --shade: #232a36;
+    --h0: #6ea0ff; --h1: #ffa24d; --h2: #4cc9a0; --h3: #c28bff; --h4: #ee8bf0; --h5: #4fd1e8; --h6: #e2b84d; --h7: #9aa8bd;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
+header, main { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+header { padding-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
+h1 { font-size: 18px; margin: 0; }
+h2 { font-size: 14px; margin: 0 0 8px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin-top: 12px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; }
+.row > * { flex: 1 1 320px; min-width: 0; }
+button, select, input[type=file] { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 10px; }
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+#drop { border: 2px dashed var(--line); border-radius: 8px; padding: 36px 16px; text-align: center; color: var(--muted); margin-top: 12px; }
+#drop.over { border-color: var(--accent); color: var(--text); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.card { background: var(--shade); border-radius: 6px; padding: 8px 10px; }
+.card b { display: block; font-size: 18px; }
+.card span { color: var(--muted); font-size: 12px; }
+.muted { color: var(--muted); }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.controls input[type=range] { flex: 1 1 240px; }
+.mono { font-variant-numeric: tabular-nums; }
+.host { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; }
+.host .name { display: flex; justify-content: space-between; font-weight: 600; }
+.bar { position: relative; height: 14px; background: var(--shade); border-radius: 4px; margin: 6px 0; overflow: hidden; }
+.bar i { display: block; height: 100%; }
+.bar u { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--thr); }
+.vmchips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { background: var(--shade); border-radius: 4px; padding: 1px 7px; font-size: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--line); }
+th:first-child, td:first-child { text-align: left; }
+tr.chosen td { font-weight: 700; background: var(--shade); }
+.over85 { color: var(--warn); }
+svg { width: 100%; height: auto; display: block; }
+svg text { fill: var(--muted); font-size: 11px; }
+.log { max-height: 190px; overflow: auto; font-size: 12px; }
+.log div { padding: 1px 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; background: var(--c); }
+</style>
+</head>
+<body>
+<header>
+  <h1>VM 放置回放 Dashboard</h1>
+  <div class="controls">
+    <label>載入 replay.json <input id="file" type="file" accept=".json,application/json" multiple></label>
+    <select id="runSel" hidden></select>
+  </div>
+</header>
+<main>
+  <div id="drop">把實驗輸出的 <b>replay.json</b> 拖到這裡，或用上方按鈕選檔（可一次選多個以比較策略）。</div>
+  <div id="app" hidden>
+    <section class="panel"><h2 id="runTitle"></h2><div class="cards" id="cards"></div></section>
+    <section class="panel controls">
+      <button id="play">▶ 播放</button>
+      <button id="prevArr" title="上一個有 VM 到達的時段">⏮ 到達</button>
+      <button id="nextArr" title="下一個有 VM 到達的時段">到達 ⏭</button>
+      <input id="slider" type="range">
+      <span class="mono" id="slotLabel"></span>
+      <select id="speed"><option value="800">0.5×</option><option value="400" selected>1×</option><option value="150">2.5×</option><option value="50">8×</option></select>
+    </section>
+    <div class="row">
+      <section class="panel"><h2>主機目前負載（實際需求 / 容量）</h2><div id="hosts"></div></section>
+      <section class="panel"><h2>本時段的放置決策</h2><div id="decisions"></div></section>
+    </div>
+    <section class="panel"><h2>各主機負載比例（虛線 = 門檻）</h2><div id="loadChart"></div><div class="legend" id="hostLegend"></div></section>
+    <section class="panel"><h2>VM 生命週期與所在主機</h2><div id="gantt"></div></section>
+    <div class="row">
+      <section class="panel"><h2>VM CPU 歷史與放置估計 <select id="vmSel"></select></h2><div id="vmChart"></div></section>
+      <section class="panel"><h2>事件紀錄（到目前時段為止）</h2><div class="log mono" id="log"></div></section>
+    </div>
+    <section class="panel" id="comparePanel" hidden><h2>策略比較（已載入的所有紀錄）</h2><div id="compare"></div></section>
+  </div>
+</main>
+<script>
+"use strict";
+const HOST_VARS = ["--h0","--h1","--h2","--h3","--h4","--h5","--h6","--h7"];
+const S = { runs: [], run: null, slot: 0, timer: null, vm: null };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct = x => x == null ? "—" : (x * 100).toFixed(1) + "%";
+const mips = x => x == null ? "—" : Math.round(x).toLocaleString();
+
+function validate(d) {
+  if (!d || d.version !== 1) throw new Error("不是 version 1 的 replay.json");
+  for (const k of ["hosts","vms","placements","events","hostSlots","summary"]) if (!(k in d)) throw new Error("缺少欄位 " + k);
+  if (!(d.lastSlot > d.firstSlot)) throw new Error("時段範圍無效");
+}
+function loadReplay(d, name) {
+  validate(d);
+  d._name = name || (d.policy + " · " + d.data);
+  d._hostColor = {}; d.hosts.forEach((h, i) => d._hostColor[h.id] = "var(" + HOST_VARS[i % HOST_VARS.length] + ")");
+  d._vm = {}; d.vms.forEach(v => d._vm[v.id] = v);
+  S.runs.push(d); select(S.runs.length - 1);
+}
+window.loadReplay = loadReplay;   // also usable from the browser console
+
+function select(i) {
+  stop(); S.run = S.runs[i]; S.slot = S.run.firstSlot;
+  S.vm = S.run.vms.length ? S.run.vms[0].id : null;
+  $("drop").hidden = true; $("app").hidden = false;
+  const sel = $("runSel"); sel.hidden = S.runs.length < 2;
+  sel.innerHTML = S.runs.map((r, k) => `<option value="${k}" ${k === i ? "selected" : ""}>${esc(r._name)}</option>`).join("");
+  const sl = $("slider"); sl.min = S.run.firstSlot; sl.max = S.run.lastSlot - 1; sl.value = S.slot;
+  $("vmSel").innerHTML = S.run.vms.map(v => `<option>${esc(v.id)}</option>`).join("");
+  $("hostLegend").innerHTML = S.run.hosts.map(h => `<span style="--c:${S.run._hostColor[h.id]}">${esc(h.id)}</span>`).join("");
+  renderSummary(); renderCompare(); render();
+}
+
+function vmActual(v, s) { const x = v.actualMips[s - v.historyFirstSlot]; return x == null ? null : x; }
+function residents(host, s) { return S.run.vms.filter(v => v.hostId === host && v.startSlot <= s && s < v.endSlot); }
+
+function renderSummary() {
+  const r = S.run, m = r.summary;
+  $("runTitle").textContent = r._name;
+  const c = (v, l) => `<div class="card"><b>${esc(v)}</b><span>${esc(l)}</span></div>`;
+  $("cards").innerHTML = c(r.policy, "策略") + c(m.vms, "VM 數") + c(m.rejected + "（" + pct(m.failureRate) + "）", "放置失敗") +
+    c(pct(m.highLoadRatio), "高負載比例 (>" + Math.round(r.threshold * 100) + "%)") + c(m.avgHostsInUse.toFixed(2), "平均使用主機數");
+}
+function renderCompare() {
+  $("comparePanel").hidden = S.runs.length < 2;
+  if (S.runs.length < 2) return;
+  const rows = S.runs.map(r => `<tr><td>${esc(r._name)}</td><td>${r.summary.vms}</td><td>${pct(r.summary.failureRate)}</td>` +
+    `<td>${pct(r.summary.highLoadRatio)}</td><td>${r.summary.avgHostsInUse.toFixed(2)}</td></tr>`).join("");
+  $("compare").innerHTML = `<table><tr><th>紀錄</th><th>VM 數</th><th>失敗率</th><th>高負載比例</th><th>平均使用主機數</th></tr>${rows}</table>`;
+}
+
+function render() {
+  const r = S.run, s = S.slot;
+  $("slider").value = s;
+  $("slotLabel").textContent = `時段 ${s}（${s * r.slotSeconds} 秒）· ${s - r.firstSlot + 1}/${r.lastSlot - r.firstSlot}`;
+  renderHosts(); renderDecisions(); renderLoadChart(); renderGantt(); renderVmChart(); renderLog();
+}
+
+function renderHosts() {
+  const r = S.run, s = S.slot, i = s - r.firstSlot;
+  $("hosts").innerHTML = r.hosts.map(h => {
+    const hs = r.hostSlots[h.id], d = hs ? hs.demandMips[i] : 0, ratio = d / h.capacityMips, over = ratio > r.threshold;
+    const chips = residents(h.id, s).map(v => `<span class="chip">${esc(v.id)} · ${mips(vmActual(v, s))} MIPS</span>`).join("") ||
+      '<span class="muted">無 VM</span>';
+    return `<div class="host"><div class="name"><span>${esc(h.id)}</span><span class="mono ${over ? "over85" : ""}">${mips(d)} / ${mips(h.capacityMips)} MIPS（${pct(ratio)}）${over ? " ⚠" : ""}</span></div>` +
+      `<div class="bar"><i style="width:${Math.min(100, ratio * 100)}%;background:${over ? "var(--warn)" : r._hostColor[h.id]}"></i><u style="left:${r.threshold * 100}%"></u></div>` +
+      `<div class="vmchips">${chips}</div></div>`;
+  }).join("");
+}
+
+function renderDecisions() {
+  const r = S.run, s = S.slot, ps = r.placements.filter(p => p.slot === s);
+  if (!ps.length) { $("decisions").innerHTML = '<span class="muted">此時段沒有 VM 到達。可用「到達 ⏭」跳到下一次放置。</span>'; return; }
+  $("decisions").innerHTML = ps.map(p => {
+    const v = r._vm[p.vmId], actual = v ? vmActual(v, s) : null, hasEst = p.estimatedMips != null;
+    const rows = p.candidates.map(c => {
+      const h = r.hosts.find(x => x.id === c.hostId), ratio = c.estimatedLoadMips == null ? null : c.estimatedLoadMips / h.capacityMips;
+      return `<tr class="${c.hostId === p.hostId ? "chosen" : ""}"><td>${esc(c.hostId)}${c.hostId === p.hostId ? " ✓" : ""}</td><td>${mips(c.reservedMips)}</td>` +
+        `<td>${mips(c.estimatedLoadMips)}</td><td class="${ratio != null && ratio > r.threshold ? "over85" : ""}">${pct(ratio)}</td></tr>`;
+    }).join("");
+    return `<div style="margin-bottom:10px"><b>${esc(p.vmId)}</b> → <b>${p.hostId ? esc(p.hostId) : "拒絕（無可行主機）"}</b>` +
+      `<div class="muted mono">估計 ${hasEst ? mips(p.estimatedMips) + " MIPS" : "（此策略不使用估計）"} · 實際 ${mips(actual)} MIPS</div>` +
+      `<table><tr><th>候選主機</th><th>已保留 MIPS</th><th>放置後估計負載</th><th>估計比例</th></tr>${rows || '<tr><td colspan="4">無可行主機</td></tr>'}</table></div>`;
+  }).join("");
+}
+
+// ---- charts -------------------------------------------------------------------------------
+function seekFromEvent(svg, ev, x0, x1, W) {
+  const b = svg.getBoundingClientRect(), x = (ev.clientX - b.left) / b.width * W;
+  const r = S.run, f = Math.max(0, Math.min(1, (x - x0) / (x1 - x0)));
+  S.slot = Math.round(r.firstSlot + f * (r.lastSlot - 1 - r.firstSlot)); stop(); render();
+}
+function xs(r, x0, x1) { const n = Math.max(1, r.lastSlot - 1 - r.firstSlot); return s => x0 + (s - r.firstSlot) / n * (x1 - x0); }
+
+function renderLoadChart() {
+  const r = S.run, W = 900, H = 220, L = 40, R = 10, T = 10, B = 24, x = xs(r, L, W - R);
+  let maxR = 1.05;
+  r.hosts.forEach(h => (r.hostSlots[h.id]?.demandMips || []).forEach(d => maxR = Math.max(maxR, d / h.capacityMips)));
+  const y = v => H - B - v / maxR * (H - T - B);
+  let g = "";
+  for (let t = 0; t <= maxR + 1e-9; t += 0.25) g += `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${Math.round(t * 100)}%</text>`;
+  g += `<line x1="${L}" x2="${W - R}" y1="${y(r.threshold)}" y2="${y(r.threshold)}" stroke="var(--thr)" stroke-dasharray="5 4"/>`;
+  r.hosts.forEach(h => {
+    const d = r.hostSlots[h.id]?.demandMips || [];
+    const pts = d.map((v, i) => `${x(r.firstSlot + i).toFixed(1)},${y(v / h.capacityMips).toFixed(1)}`).join(" ");
+    g += `<polyline fill="none" stroke="${r._hostColor[h.id]}" stroke-width="2" points="${pts}"/>`;
+  });
+  const step = Math.max(1, Math.ceil((r.lastSlot - r.firstSlot) / 12));
+  for (let s = r.firstSlot; s < r.lastSlot; s += step) g += `<text x="${x(s)}" y="${H - 6}" text-anchor="middle">${s}</text>`;
+  g += `<line x1="${x(S.slot)}" x2="${x(S.slot)}" y1="${T}" y2="${H - B}" stroke="var(--accent)" stroke-width="2"/>`;
+  $("loadChart").innerHTML = `<svg id="loadSvg" viewBox="0 0 ${W} ${H}">${g}</svg>`;
+  const svg = $("loadSvg"); svg.onclick = ev => seekFromEvent(svg, ev, L, W - R, W);
+}
+
+function renderGantt() {
+  const r = S.run, W = 900, rowH = 20, L = 60, R = 10, T = 6, B = 22, H = T + B + r.vms.length * rowH, x = xs(r, L, W - R);
+  const xe = s => x(Math.min(s, r.lastSlot - 1) + (s >= r.lastSlot ? 0 : 0));
+  let g = "";
+  r.vms.forEach((v, i) => {
+    const yy = T + i * rowH, x0 = x(Math.max(v.startSlot, r.firstSlot)), x1 = x(Math.min(v.endSlot, r.lastSlot - 1)) ;
+    const col = v.hostId ? r._hostColor[v.hostId] : "var(--muted)";
+    g += `<text x="${L - 6}" y="${yy + 14}" text-anchor="end">${esc(v.id)}</text>` +
+      `<rect x="${x0}" y="${yy + 3}" width="${Math.max(3, x1 - x0)}" height="${rowH - 7}" rx="3" fill="${col}" opacity="${S.slot >= v.startSlot && S.slot < v.endSlot ? 1 : 0.45}"/>` +
+      `<text x="${x0 + 4}" y="${yy + 14}" style="fill:#fff;font-size:10px">${v.hostId ? esc(v.hostId) : "rejected"}</text>`;
+  });
+  const step = Math.max(1, Math.ceil((r.lastSlot - r.firstSlot) / 12));
+  for (let s = r.firstSlot; s < r.lastSlot; s += step) g += `<text x="${x(s)}" y="${H - 6}" text-anchor="middle">${s}</text>`;
+  g += `<line x1="${x(S.slot)}" x2="${x(S.slot)}" y1="${T}" y2="${H - B}" stroke="var(--accent)" stroke-width="2"/>`;
+  $("gantt").innerHTML = `<svg id="ganttSvg" viewBox="0 0 ${W} ${H}">${g}</svg>`;
+  const svg = $("ganttSvg"); svg.onclick = ev => seekFromEvent(svg, ev, L, W - R, W);
+}
+
+function renderVmChart() {
+  const r = S.run, v = r._vm[S.vm];
+  if (!v) { $("vmChart").innerHTML = ""; return; }
+  $("vmSel").value = v.id;
+  const W = 520, H = 220, L = 46, R = 10, T = 10, B = 24, n = v.actualMips.length;
+  const x = i => L + (n <= 1 ? 0 : i / (n - 1) * (W - L - R)), max = Math.max(v.capacityMips, ...v.actualMips.filter(a => a != null)), y = a => H - B - a / max * (H - T - B);
+  const startI = v.startSlot - v.historyFirstSlot;
+  let g = `<rect x="${L}" y="${T}" width="${Math.max(0, x(startI) - L)}" height="${H - T - B}" fill="var(--shade)"/><text x="${L + 4}" y="${T + 12}">到達前歷史</text>`;
+  [0, 0.5, 1].forEach(t => g += `<line x1="${L}" x2="${W - R}" y1="${y(t * max)}" y2="${y(t * max)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(t * max) + 4}" text-anchor="end">${mips(t * max)}</text>`);
+  g += `<polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${v.actualMips.map((a, i) => a == null ? "" : `${x(i).toFixed(1)},${y(a).toFixed(1)}`).join(" ")}"/>`;
+  const p = r.placements.find(q => q.vmId === v.id);
+  if (p && p.estimatedMips != null) g += `<circle cx="${x(startI)}" cy="${y(p.estimatedMips)}" r="5" fill="none" stroke="var(--warn)" stroke-width="2"/><text x="${x(startI) + 8}" y="${y(p.estimatedMips) - 6}" style="fill:var(--warn)">估計 ${mips(p.estimatedMips)}</text>`;
+  const ci = S.slot - v.historyFirstSlot;
+  if (ci >= 0 && ci < n) g += `<line x1="${x(ci)}" x2="${x(ci)}" y1="${T}" y2="${H - B}" stroke="var(--accent)" stroke-dasharray="3 3"/>`;
+  g += `<text x="${L}" y="${H - 6}">${v.historyFirstSlot}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${v.endSlot - 1}</text>`;
+  $("vmChart").innerHTML = `<svg viewBox="0 0 ${W} ${H}">${g}</svg><div class="muted">實線 = 實際需求（MIPS），紅圈 = 放置時使用的估計值</div>`;
+}
+
+function renderLog() {
+  const r = S.run, lim = (S.slot + 1) * r.slotSeconds;
+  const lines = r.events.filter(e => e.timeS < lim).map(e => `<div>${e.timeS.toFixed(1)} s · ${esc(e.event)} ${esc(e.vmId)}${e.hostId ? " @ " + esc(e.hostId) : ""}</div>`);
+  const el = $("log"); el.innerHTML = lines.join("") || '<span class="muted">尚無事件</span>'; el.scrollTop = el.scrollHeight;
+}
+
+// ---- controls -----------------------------------------------------------------------------
+function stop() { if (S.timer) clearInterval(S.timer); S.timer = null; $("play").textContent = "▶ 播放"; }
+function play() {
+  if (S.timer) return stop();
+  if (S.slot >= S.run.lastSlot - 1) S.slot = S.run.firstSlot;
+  $("play").textContent = "⏸ 暫停";
+  S.timer = setInterval(() => { if (S.slot >= S.run.lastSlot - 1) return stop(); S.slot++; render(); }, +$("speed").value);
+}
+function jumpArrival(dir) {
+  const slots = [...new Set(S.run.placements.map(p => p.slot))].sort((a, b) => a - b);
+  const t = dir > 0 ? slots.find(s => s > S.slot) : [...slots].reverse().find(s => s < S.slot);
+  if (t != null) { S.slot = t; const p = S.run.placements.find(q => q.slot === t); if (p) S.vm = p.vmId; stop(); render(); }
+}
+$("play").onclick = play;
+$("prevArr").onclick = () => jumpArrival(-1);
+$("nextArr").onclick = () => jumpArrival(1);
+$("slider").oninput = e => { S.slot = +e.target.value; stop(); render(); };
+$("speed").onchange = () => { if (S.timer) { stop(); play(); } };
+$("runSel").onchange = e => select(+e.target.value);
+$("vmSel").onchange = e => { S.vm = e.target.value; renderVmChart(); };
+
+async function readFiles(files) {
+  for (const f of files) {
+    try { loadReplay(JSON.parse(await f.text()), null); }
+    catch (err) { alert(f.name + "：" + err.message); }
+  }
+}
+$("file").onchange = e => readFiles(e.target.files);
+const drop = $("drop");
+["dragover", "dragenter"].forEach(t => document.addEventListener(t, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach(t => document.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("over"); }));
+document.addEventListener("drop", e => readFiles(e.dataTransfer.files));
+</script>
+</body>
+</html>

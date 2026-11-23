@@ -44,6 +44,11 @@ public final class Trace {
         return v;
     }
 
+    /** All workload rows of one VM (slot -> MIPS), including pre-arrival history. For replay/reporting only. */
+    public java.util.SortedMap<Integer, Double> series(String vmId) {
+        return java.util.Collections.unmodifiableSortedMap(workload.getOrDefault(vmId, new TreeMap<>()));
+    }
+
     public static Trace load(Path dir) throws IOException {
         List<HostSpec> hosts = new ArrayList<>();
         for (String[] r : rows(dir.resolve("hosts.csv"), 4))
