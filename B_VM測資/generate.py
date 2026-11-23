@@ -16,6 +16,15 @@ VMS = [
     ("vm05", 52, 90, 2, 1000, 4096),
 ]
 
+STRESS_HOSTS = [(f"h{i:02}", 4, 1000, 16384) for i in range(1, 5)]
+STRESS_ARRIVALS = (24, 27, 30, 33)
+STRESS_VMS = [
+    (f"vm{i + 1:02}", 12 + i, 56, 3, 1000, 6144) for i in range(3)
+] + [
+    (f"vm{i + 4:02}", slot, slot + 16, 1, 1000, 2048)
+    for i, slot in enumerate(STRESS_ARRIVALS)
+]
+
 
 def workload(scenario, seed):
     for index, (vm, start, end, cores, mips, _) in enumerate(VMS):
@@ -51,20 +60,55 @@ def write_csv(path, header, rows):
         writer.writerows(rows)
 
 
-def write_case(folder, scenario, seed):
+def stress_workload(scenario, seed):
+    rng = random.Random(seed)
+    # Target one of the first two arrivals while a second resident host has room.
+    # Before the spike, load-prev fills residents in descending baseline order.
+    spike_index = rng.randrange(2)
+    spike_slot = STRESS_ARRIVALS[spike_index]
+    ramp_slots = rng.choice((2, 3))
+    peak = rng.randint(2700, 2900)
+    pre_peak = rng.randint(2390, 2470)
+    for index, (vm, start, end, _, _, _) in enumerate(STRESS_VMS):
+        # Match VM demand and background noise across the paired scenarios.
+        vm_rng = random.Random(f"stress/{seed}/{vm}")
+        base = 2140 - index * 70 if index < 3 else vm_rng.randint(840, 860)
+        for slot in range(start - 12, end):
+            demand = base + vm_rng.randint(-10, 10)
+            if index == spike_index:
+                if spike_slot <= slot < spike_slot + 3:
+                    demand = peak + vm_rng_peak_offset(seed, slot)
+                elif scenario == "ramp" and spike_slot - ramp_slots <= slot < spike_slot:
+                    progress = (slot - spike_slot + ramp_slots + 1) / ramp_slots
+                    demand = round(base + (pre_peak - base) * progress)
+            yield vm, slot, demand
+
+
+def vm_rng_peak_offset(seed, slot):
+    return random.Random(f"peak/{seed}/{slot}").randint(-10, 10)
+
+
+def write_case(folder, hosts, vms, demand):
     folder.mkdir(parents=True, exist_ok=True)
-    write_csv(folder / "hosts.csv", "host_id,pes,mips_per_pe,ram_mib", HOSTS)
-    write_csv(folder / "vms.csv", "vm_id,start_slot,end_slot,pes,mips_per_pe,ram_mib", VMS)
-    write_csv(folder / "workload.csv", "vm_id,time_slot,actual_cpu_mips", workload(scenario, seed))
+    write_csv(folder / "hosts.csv", "host_id,pes,mips_per_pe,ram_mib", hosts)
+    write_csv(folder / "vms.csv", "vm_id,start_slot,end_slot,pes,mips_per_pe,ram_mib", vms)
+    write_csv(folder / "workload.csv", "vm_id,time_slot,actual_cpu_mips", demand)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seeds", nargs="+", type=int, default=[11, 22, 33])
     parser.add_argument("--output", type=Path, default=Path(__file__).resolve().parent / "data")
+    parser.add_argument("--stress", action="store_true", help="generate the two placement stress scenarios")
     args = parser.parse_args()
-    write_case(args.output / "small", "small", 0)
-    for seed in args.seeds:
-        for scenario in ("steady", "periodic", "bursty"):
-            write_case(args.output / scenario / f"seed_{seed}", scenario, seed)
+    if args.stress:
+        for seed in args.seeds:
+            for scenario in ("ramp", "sudden"):
+                folder = args.output / "stress" / scenario / f"seed_{seed}"
+                write_case(folder, STRESS_HOSTS, STRESS_VMS, stress_workload(scenario, seed))
+    else:
+        write_case(args.output / "small", HOSTS, VMS, workload("small", 0))
+        for seed in args.seeds:
+            for scenario in ("steady", "periodic", "bursty"):
+                write_case(args.output / scenario / f"seed_{seed}", HOSTS, VMS, workload(scenario, seed))
     print(args.output.resolve())
