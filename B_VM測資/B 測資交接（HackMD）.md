@@ -8,11 +8,40 @@
 | --- | --- | --- |
 | 串接與除錯 | `data/small/` | 2 台主機、5 台 VM，分批到達，CPU 需求呈階梯狀。 |
 | 合成實驗 | `data/steady/`、`data/periodic/`、`data/bursty/` | 分別為平穩、週期性、突發負載。每個情境下都有 `seed_11/`、`seed_22/`、`seed_33/`。 |
+| 放置壓力測資 | `data/stress/ramp/`、`data/stress/sudden/` | 有前兆與突發尖峰。各有種子 11、22、33。每組 4 台主機、7 台 VM，保留每台到達前 12 段歷史。 |
 | 真實負載回放 | `data/azure_v2_5vm/` | 5 台 Azure VM，每台 24 筆連續的五分鐘 CPU 紀錄。前 12 筆供預測，後 12 筆用於模擬與評分。 |
+| 擴充真實負載回放 | `data/azure_v2_50vm/` | 另外 50 台 Azure VM，分 10 批到達。每台 12 筆歷史、24 筆執行期，共 1,800 筆。三個 CSV 可直接使用同一套讀取程式。 |
 
 例如比較週期性負載、種子 11 下的四種放置策略，四次都讀 `data/periodic/seed_11/` 裡的同一組檔案。合成資料可在 `B_VM測資/` 下執行 `python generate.py --seeds 11 22 33` 重建。
 
-Azure 樣本使用官方的五分鐘平均 CPU 使用率，再乘以模擬 VM 的總 MIPS 容量換算需求。兩台主機的規格、VM 的核心數與 RAM，以及第 12 段同時到達的設定，沿用本組模擬設計。來源分檔和匿名 VM ID 對照表在 `data/azure_v2_5vm/README.md`。[Microsoft Azure VM Traces V2 資料說明](https://github.com/Azure/AzurePublicDataset/blob/master/AzurePublicDatasetV2.md)
+兩套 Azure 樣本都用官方五分鐘平均 CPU 使用率換算 MIPS。主機與 VM 規格、模擬到達與結束時間由本組設定。每組的來源分檔、選樣方式和 Azure 匿名 ID 對照表都在該組資料夾的 `README.md`。兩組的 `vm01` 對應不同 Azure VM，請連同資料夾名稱識別。[Microsoft Azure VM Traces V2 資料說明](https://github.com/Azure/AzurePublicDataset/blob/master/AzurePublicDatasetV2.md)
+
+### 50 台擴充版怎麼跑
+
+- **A** 載入 22 台四核心主機。時段 12–21 每段到達 5 台 VM，每台執行 24 段。第一批在時段 36 釋放，最後一批在時段 45 釋放。同批依 VM 編號順序放置，四種策略使用相同輸入與順序。
+- **C** 對每台 VM 按自己的 `start_slot` 回推 12 段。例如最後一批第 21 段到達，取第 9–20 段預測第 21 段。測試共 600 筆到達前歷史及 1,200 筆執行期觀測。
+- **串接驗收** 用擴充版的 `vm01`。上一時段基準在時段 12 應給 **161 MIPS**。放置後，模型回放的實際需求為 **163 MIPS**，時段 13 為 **158 MIPS**。以下文末的 5 台版案例驗收時，請切回 `data/azure_v2_5vm/`。
+
+## 合成壓力測資與驗收
+
+每台主機 4 核、每核 1,000 MIPS，85% 門檻為 3,400 MIPS。三台 3 核的常駐 VM 在時段 12、13、14 依序到達，於時段 56 離開。四台 1 核的新 VM 在時段 24、27、30、33 依序到達，各執行 16 段。兩種情境按種子配對，使用相同的背景負載與連續三段尖峰。有前兆版在尖峰前 2～3 段逐步升載，突發版維持平常波動直到尖峰開始。尖峰與前兩次新 VM 到達中的一次重疊，其他到達用來觀察背景決策。
+
+從專案根目錄重建測資並重跑其中一組：
+
+```powershell
+python .\B_VM測資\generate.py --stress --seeds 11 22 33
+.\run.ps1 -Data B_VM測資\data\stress\ramp\seed_11 -Policy load-prev -Out out\stress\ramp\seed_11\load-prev -Replay verification.json
+```
+
+六組均已用 CloudSim Plus 的 `load-prev` 實跑。每組有 **1 次可避開的高負載放置**、3 個高負載主機時段，7 台 VM 全數放置成功。下表在有前兆與突發版皆成立。備選值使用該次放置前的主機狀態，加上新 VM 的實際需求回算。
+
+| 種子 | 到達時段 / VM | 基準選到的主機與三段實際需求（MIPS） | 可行備選與三段需求（MIPS） |
+| --- | --- | --- | --- |
+| 11 | 27 / vm05 | h02，3,671 / 3,664 / 3,670 | h03，2,847 / 2,849 / 2,857 |
+| 22 | 24 / vm04 | h01，3,555 / 3,555 / 3,556 | h02，2,923 / 2,924 / 2,931 |
+| 33 | 24 / vm04 | h01，3,611 / 3,635 / 3,622 | h02，2,916 / 2,938 / 2,930 |
+
+**A、D** 用 `verification.json` 的 `placements[].candidates` 確認備選主機在放置當下符合資源限制，並對照 `host_slots.csv` 確認已選主機的回放值。**C** 要為到達的 VM 與候選主機上的既有 VM 提供目標時段預測，每筆只用該 VM 的 `t-12` 到 `t-1`。**E** 用同一份測資比較 `load-ml` 與 `load-prev` 的放置、實際負載、高負載比例、平均使用主機數與放置失敗率。表中備選負載用於事後驗收，模型成效要用 C 的預測另跑比較。
 
 ## 三個 CSV 怎麼讀
 
