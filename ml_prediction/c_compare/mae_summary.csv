@@ -1,0 +1,6 @@
+group,load_prev,multiscale,ours_delta,ours_level
+azure_peak_holdout,182.03,199.35,176.21,176.03
+azure_v2_50vm,37.15,33.31,25.16,22.71
+azure_v2_5vm,12.62,17.26,12.38,12.05
+stress_ramp,13.62,7.96,11.0,8.8
+stress_sudden,13.67,11.06,10.6,10.59

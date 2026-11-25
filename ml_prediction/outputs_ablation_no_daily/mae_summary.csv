@@ -1,0 +1,5 @@
+model,stable,periodic,bursty,all
+baseline_last_value,1.862,2.274,3.791,2.209
+ridge,1.585,1.718,4.008,1.916
+random_forest,1.15,0.979,3.219,1.355
+gbdt,1.208,1.058,3.123,1.4

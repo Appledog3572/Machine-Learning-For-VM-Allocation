@@ -1,0 +1,37 @@
+{
+  "ramp_delta": {
+    "family": "random_forest",
+    "params": {
+      "n_estimators": 80,
+      "min_samples_leaf": 5,
+      "max_features": 0.3,
+      "max_samples": 0.5
+    },
+    "val_mae": 0.48667853108453374
+  },
+  "ramp_level": {
+    "family": "gbdt",
+    "params": {
+      "max_iter": 400,
+      "learning_rate": 0.08,
+      "max_leaf_nodes": 63,
+      "min_samples_leaf": 20,
+      "l2_regularization": 10.0
+    },
+    "val_mae": 0.5081638286201587
+  },
+  "sudden_delta": {
+    "family": "ridge",
+    "params": {
+      "alpha": 1.0
+    },
+    "val_mae": 0.4788252603182667
+  },
+  "sudden_level": {
+    "family": "ridge",
+    "params": {
+      "alpha": 1.0
+    },
+    "val_mae": 0.47822616725608097
+  }
+}

@@ -1,0 +1,6 @@
+workload,ml_mae,previous_slot_mae,ml_improvement_percent,evaluated_records,model,target,trained_on
+Azure,12.046,12.617,4.52,60,random_forest,level,Azure 500 台 × 7 天
+Periodic,15.422,201.284,92.34,190,ridge,level,種子 22、33
+Steady,39.259,51.026,23.06,190,ridge,delta,種子 22、33
+Stress-Ramp,11.526,14.694,21.56,193,ridge,level,種子 22、33
+Stress-Sudden,11.092,14.756,24.83,193,ridge,level,種子 22、33

@@ -1,0 +1,11 @@
+# 大檔：見 README「沒有放進 git 的檔案」
+azure_subset/
+outputs/model.joblib
+outputs/predictions.csv
+outputs/test_predictions_detail.csv
+outputs12/models/
+# run_compare.ps1 的模擬原始輸出
+c_charts/sim/
+c_compare/sim/
+c_compare/sim_results.tgz
+__pycache__/

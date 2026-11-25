@@ -1,0 +1,119 @@
+{
+  "tag": "ablation_default_no_daily",
+  "finished_at": "2026-11-23T02:04:58",
+  "best_model": "random_forest",
+  "daily_features": false,
+  "seed": 42,
+  "n_vms": 500,
+  "n_slots": 2016,
+  "split": {
+    "train_start": 36,
+    "val_start": 1152,
+    "test_start": 1440,
+    "n_slots": 2016
+  },
+  "config": {
+    "slots_per_day": 288,
+    "k_lags": 12,
+    "roll_windows": [
+      6,
+      12,
+      36
+    ],
+    "mips_per_core": 1000,
+    "n_features": 34
+  },
+  "hyperparams": {
+    "ridge": {
+      "alpha": 1.0,
+      "copy_X": true,
+      "fit_intercept": true,
+      "max_iter": null,
+      "positive": false,
+      "random_state": null,
+      "solver": "auto",
+      "tol": 0.0001
+    },
+    "random_forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "criterion": "squared_error",
+      "max_depth": null,
+      "max_features": 0.5,
+      "max_leaf_nodes": null,
+      "max_samples": 0.3,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 20,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 80,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "gbdt": {
+      "categorical_features": "from_dtype",
+      "early_stopping": false,
+      "interaction_cst": null,
+      "l2_regularization": 1.0,
+      "learning_rate": 0.08,
+      "loss": "squared_error",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 300,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 50,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "quantile": null,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "tuning": {
+    "n_trials": {
+      "ridge": 1,
+      "gbdt": 1,
+      "random_forest": 1
+    },
+    "best_params": {
+      "ridge": {
+        "alpha": 1.0
+      },
+      "gbdt": {
+        "max_iter": 300,
+        "learning_rate": 0.08,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "l2_regularization": 1.0
+      },
+      "random_forest": {
+        "n_estimators": 80,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.3
+      }
+    }
+  },
+  "data": {
+    "cpu": "azure_subset/cpu_readings.csv",
+    "cpu_sha256": "9c655b676662e361",
+    "vms": "azure_subset/vms.csv",
+    "vms_sha256": "6b0b01f3e28b2e95"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5"
+  },
+  "seconds": 368.7
+}

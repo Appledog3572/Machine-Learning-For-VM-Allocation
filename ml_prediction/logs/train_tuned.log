@@ -1,0 +1,49 @@
+VM 500 台，2016 格（7.00 天），日週期特徵=開
+切分：訓練 [289, 1152)  驗證 [1152, 1440)  測試 [1440, 2016)
+VM 類型： {'stable': 303, 'periodic': 136, 'bursty': 61}
+樣本數：訓練 430,549  驗證 144,000  測試 288,000
+  [驗證] ridge         #0  MAE=1.8421  (0.5 秒)  {'alpha': 0.01}
+  [驗證] ridge         #1  MAE=1.8421  (0.5 秒)  {'alpha': 0.1}
+  [驗證] ridge         #2  MAE=1.8421  (0.5 秒)  {'alpha': 1.0}
+  [驗證] ridge         #3  MAE=1.8422  (0.4 秒)  {'alpha': 10.0}
+  [驗證] ridge         #4  MAE=1.8425  (0.4 秒)  {'alpha': 100.0}
+  [驗證] gbdt          #0  MAE=1.3562  (9.6 秒)  {'max_iter': 300, 'learning_rate': 0.08, 'max_leaf_nodes': 31, 'min_samples_leaf': 50, 'l2_regularization': 1.0}
+  [驗證] gbdt          #1  MAE=1.3074  (22.9 秒)  {'max_iter': 600, 'learning_rate': 0.12, 'max_leaf_nodes': 127, 'min_samples_leaf': 20, 'l2_regularization': 0.1}
+  [驗證] gbdt          #2  MAE=1.3469  (11.0 秒)  {'max_iter': 400, 'learning_rate': 0.12, 'max_leaf_nodes': 31, 'min_samples_leaf': 50, 'l2_regularization': 1.0}
+  [驗證] gbdt          #3  MAE=1.3228  (10.0 秒)  {'max_iter': 200, 'learning_rate': 0.05, 'max_leaf_nodes': 127, 'min_samples_leaf': 20, 'l2_regularization': 10.0}
+  [驗證] gbdt          #4  MAE=1.3741  (6.7 秒)  {'max_iter': 200, 'learning_rate': 0.08, 'max_leaf_nodes': 31, 'min_samples_leaf': 100, 'l2_regularization': 0.0}
+  [驗證] gbdt          #5  MAE=1.3826  (10.8 秒)  {'max_iter': 400, 'learning_rate': 0.08, 'max_leaf_nodes': 15, 'min_samples_leaf': 100, 'l2_regularization': 10.0}
+  [驗證] gbdt          #6  MAE=1.3148  (20.6 秒)  {'max_iter': 400, 'learning_rate': 0.08, 'max_leaf_nodes': 127, 'min_samples_leaf': 200, 'l2_regularization': 0.1}
+  [驗證] gbdt          #7  MAE=1.3196  (19.1 秒)  {'max_iter': 600, 'learning_rate': 0.08, 'max_leaf_nodes': 63, 'min_samples_leaf': 100, 'l2_regularization': 1.0}
+  [驗證] gbdt          #8  MAE=1.3262  (15.0 秒)  {'max_iter': 400, 'learning_rate': 0.08, 'max_leaf_nodes': 63, 'min_samples_leaf': 20, 'l2_regularization': 10.0}
+  [驗證] gbdt          #9  MAE=1.3526  (13.1 秒)  {'max_iter': 400, 'learning_rate': 0.05, 'max_leaf_nodes': 31, 'min_samples_leaf': 200, 'l2_regularization': 10.0}
+  [驗證] gbdt          #10 MAE=1.2992  (25.0 秒)  {'max_iter': 600, 'learning_rate': 0.08, 'max_leaf_nodes': 127, 'min_samples_leaf': 50, 'l2_regularization': 0.1}
+  [驗證] gbdt          #11 MAE=1.3284  (21.0 秒)  {'max_iter': 400, 'learning_rate': 0.12, 'max_leaf_nodes': 127, 'min_samples_leaf': 200, 'l2_regularization': 0.1}
+  [驗證] gbdt          #12 MAE=1.3703  (18.5 秒)  {'max_iter': 600, 'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 20, 'l2_regularization': 10.0}
+  [驗證] gbdt          #13 MAE=1.3880  (16.0 秒)  {'max_iter': 600, 'learning_rate': 0.05, 'max_leaf_nodes': 15, 'min_samples_leaf': 50, 'l2_regularization': 0.0}
+  [驗證] gbdt          #14 MAE=1.3109  (18.5 秒)  {'max_iter': 400, 'learning_rate': 0.03, 'max_leaf_nodes': 127, 'min_samples_leaf': 50, 'l2_regularization': 0.1}
+  [驗證] gbdt          #15 MAE=1.4086  (5.7 秒)  {'max_iter': 200, 'learning_rate': 0.12, 'max_leaf_nodes': 15, 'min_samples_leaf': 50, 'l2_regularization': 10.0}
+  [驗證] gbdt          #16 MAE=1.3562  (8.9 秒)  {'max_iter': 200, 'learning_rate': 0.05, 'max_leaf_nodes': 63, 'min_samples_leaf': 20, 'l2_regularization': 0.0}
+  [驗證] gbdt          #17 MAE=1.3471  (11.7 秒)  {'max_iter': 400, 'learning_rate': 0.12, 'max_leaf_nodes': 31, 'min_samples_leaf': 100, 'l2_regularization': 1.0}
+  [驗證] gbdt          #18 MAE=1.4298  (6.4 秒)  {'max_iter': 200, 'learning_rate': 0.08, 'max_leaf_nodes': 15, 'min_samples_leaf': 20, 'l2_regularization': 10.0}
+  [驗證] gbdt          #19 MAE=1.4464  (6.8 秒)  {'max_iter': 200, 'learning_rate': 0.05, 'max_leaf_nodes': 15, 'min_samples_leaf': 200, 'l2_regularization': 0.1}
+  [驗證] random_forest #0  MAE=1.3193  (114.8 秒)  {'n_estimators': 80, 'min_samples_leaf': 20, 'max_features': 0.5, 'max_samples': 0.3}
+  [驗證] random_forest #1  MAE=1.3878  (60.4 秒)  {'n_estimators': 80, 'min_samples_leaf': 50, 'max_features': 0.3, 'max_samples': 0.3}
+  [驗證] random_forest #2  MAE=1.3666  (98.5 秒)  {'n_estimators': 80, 'min_samples_leaf': 50, 'max_features': 0.5, 'max_samples': 0.3}
+  [驗證] random_forest #3  MAE=1.3554  (153.7 秒)  {'n_estimators': 80, 'min_samples_leaf': 50, 'max_features': 0.8, 'max_samples': 0.3}
+  [驗證] random_forest #4  MAE=1.3107  (74.9 秒)  {'n_estimators': 80, 'min_samples_leaf': 10, 'max_features': 0.3, 'max_samples': 0.3}
+  [驗證] random_forest #5  MAE=1.2877  (130.9 秒)  {'n_estimators': 80, 'min_samples_leaf': 5, 'max_features': 0.3, 'max_samples': 0.5}
+  [驗證] random_forest #6  MAE=1.2785  (311.8 秒)  {'n_estimators': 80, 'min_samples_leaf': 10, 'max_features': 0.8, 'max_samples': 0.5}
+  [驗證] random_forest #7  MAE=1.2999  (78.0 秒)  {'n_estimators': 80, 'min_samples_leaf': 5, 'max_features': 0.3, 'max_samples': 0.3}
+驗證集最佳模型：random_forest  {'n_estimators': 80, 'min_samples_leaf': 10, 'max_features': 0.8, 'max_samples': 0.5}
+
+測試集 MAE（使用率百分點）
+ vm_type                       stable  periodic  bursty    all
+model                                                        
+baseline_last_value            1.862     2.274   3.791  2.209
+baseline_same_time_yesterday   2.252     1.881   8.443  2.904
+ridge                          1.552     1.627   4.039  1.875
+random_forest                  1.129     0.933   3.133  1.320
+gbdt                           1.142     0.967   3.119  1.335
+
+完成，共 1772 秒。輸出在 outputs/

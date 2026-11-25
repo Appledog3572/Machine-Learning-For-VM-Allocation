@@ -1,0 +1,6 @@
+workload,ml_mae,previous_slot_mae,ml_improvement_percent,evaluated_records,model,target,features,trained_on
+Azure,8.847,12.617,29.88,60,random_forest,delta,rel+level,universal: Azure + B seeds 100-169
+Periodic,15.878,201.284,92.11,190,random_forest,delta,rel+level,universal: Azure + B seeds 100-169
+Steady,38.843,51.026,23.88,190,random_forest,delta,rel+level,universal: Azure + B seeds 100-169
+Stress-Ramp,7.535,14.694,48.72,193,random_forest,delta,rel+level,universal: Azure + B seeds 100-169
+Stress-Sudden,10.114,14.756,31.46,193,random_forest,delta,rel+level,universal: Azure + B seeds 100-169

@@ -1,0 +1,10 @@
+subset,n,method,mae_pct,under_rate,mean_under_pct
+all,287565,baseline_last_value,2.209,0.522,2.116
+all,287565,random_forest,1.32,0.317,2.035
+all,287565,"conservative_max(random_forest,last_value)",1.859,0.248,1.993
+actual>=50%,11348,baseline_last_value,6.392,0.572,8.658
+actual>=50%,11348,random_forest,6.674,0.676,8.638
+actual>=50%,11348,"conservative_max(random_forest,last_value)",5.703,0.512,8.108
+actual>=80%,3202,baseline_last_value,4.994,0.565,7.533
+actual>=80%,3202,random_forest,6.904,0.783,8.423
+actual>=80%,3202,"conservative_max(random_forest,last_value)",4.721,0.537,7.348

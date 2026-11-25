@@ -1,0 +1,6 @@
+workload,previous_slot_mae,per_workload_best,rf_universal_old,univ_ml,univ_select,trend_only,select_used_ml_share,evaluated_records,per_workload_best_impr_%,rf_universal_old_impr_%,univ_ml_impr_%,univ_select_impr_%,trend_only_impr_%
+Azure,12.617,12.046,12.133,8.847,9.079,13.515,0.55,60,4.53,3.84,29.88,28.04,-7.12
+Periodic,201.284,15.422,47.488,15.878,15.878,643.567,1.0,190,92.34,76.41,92.11,92.11,-219.73
+Steady,51.026,39.259,42.736,38.843,41.73,45.139,0.684,190,23.06,16.25,23.88,18.22,11.54
+Stress-Ramp,14.694,11.526,17.997,7.535,8.44,32.013,0.415,193,21.56,-22.48,48.72,42.56,-117.86
+Stress-Sudden,14.756,11.092,15.409,10.114,13.883,29.981,0.399,193,24.83,-4.43,31.46,5.92,-103.18

@@ -1,0 +1,6 @@
+model,stable,periodic,bursty,all
+baseline_last_value,1.862,2.274,3.791,2.209
+baseline_same_time_yesterday,2.252,1.881,8.443,2.904
+ridge,1.552,1.627,4.039,1.875
+random_forest,1.148,0.959,3.245,1.352
+gbdt,1.202,1.052,3.145,1.398

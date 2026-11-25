@@ -1,0 +1,4 @@
+family,trial,params,val_mae_pct,val_under_rate,train_sec
+ridge,0,"{""alpha"": 1.0}",1.8421325542585107,0.33799143039982193,0.5
+gbdt,0,"{""max_iter"": 300, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",1.356243165732542,0.35366990345288113,9.5
+random_forest,0,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""max_samples"": 0.3}",1.3192552850808468,0.3109749311371414,112.0
