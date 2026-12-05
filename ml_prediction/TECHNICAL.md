@@ -680,6 +680,77 @@ python alelyani_repro/plot_repro.py
 
 ---
 
+## 18. 最終方法：ML×1 放置 + 主機 ML 遷移（四種方法比較，CloudSim 驗證）（2026-12）
+
+### 18.1 比較的四種方法
+| 方法 | 放置（D 的 85% 規則用的估計值） | 遷移 |
+|---|---|---|
+| **ML×1 + 主機 ML** | ML 預測的 VM 一小時峰值（`models/universal_peak1h_d012.joblib`，×1，不乘安全係數） | 主機 ML 預測「這一格 > 85%」的機率 > τ = 0.2 就先搬 |
+| ML×1 + 等超載再遷移 | 同上 | 主機上一格負載 > 85% 才搬 |
+| ML×1 不遷移 | 同上 | 不遷移 |
+| 傳統作法（不用 ML） | 上一格實際負載 | 主機上一格負載 > 85% 才搬 |
+
+遷移的共同規則（`host_ml.py` 的 `run()`）：每台主機每格最多搬 1 台；這一格剛到的 VM、6 格內搬過的 VM 不搬；搬「搬走後主機 ≤ 85%」（主機 ML：搬走後 P ≤ τ）的 VM 中估計最小者，沒有就搬估計最大者（主機 ML：搬走後 P 最低者）；目標是 PE、RAM 夠且加入後估計 ≤ 85% 的最滿主機。Python 版遷移當格生效、不計遷移成本；CloudSim 版（`../sim_migration/`）真的做 live migration，結果逐筆相同（18.5）。
+
+### 18.2 情境（`make_type_scenarios.py`）
+每個情境 8 台主機（8 PE × 1000 MIPS、32 GB）、60 台 VM（1/2/4 PE），在 slot 12–83 陸續到達、壽命 12–48 格。8 種負載型別：真實 Azure（整體放大到平均約 62%，形狀不變）；週期、穩定、突發用 B 的產生器公式，漸升、驟升用 B 的 stress 曲線；壓力 = 加壓測資的混合曲線（`make_pressure_cases.py`）；混合 = 每台 VM 從前面 7 種隨機挑一種。各切分彼此不重疊：train 用 Azure 第 0–2 天、val 第 3 天、test1 / test2 / test3 第 4 / 5 / 6 天，B stress 曲線池的種子也分開。
+
+### 18.3 兩個模型
+- **VM 一小時峰值（放置用）**：`train_peak_clean.py` 沿用第 16 節 `univ_peak.py` 的演算法與參數重訓，Azure 只用第 0–2 天，讓第 4–6 天的測試不被模型事先看過 → `models/universal_peak1h_d012.joblib`。
+- **主機 ML（遷移用）**：預測「這台主機這一格會不會 > 85%」。一筆 = 某情境、某時段、某台主機的 22 個特徵（只用主機上各 VM 過去 12 格的實際負載與主機狀態，不用 VM 層級模型的預測），每種型別 100,000 筆（`placement_study/host_ml_train_rows.csv`）。比較 4 種模型（`placement_study/host_ml_model_metrics.csv`、`host_ml_models.png`，在 val 上算）：
+
+| 模型 | AP（全部型別） | AUC |
+|---|---|---|
+| 邏輯迴歸 | 0.496 | 0.987 |
+| **隨機森林（100 棵樹）** | **0.649** | 0.989 |
+| 梯度提升樹 | 0.641 | 0.992 |
+| 神經網路（MLP） | 0.621 | 0.991 |
+
+  採用隨機森林 → `models/host_ml_best.joblib`。CloudSim 讀的是 `cloudsim_migration_ref.py export-model` 匯出的純文字版（`sim_migration/models/host_rf.txt.gz`），Java 重算的機率與 scikit-learn 逐位元相同。
+- **門檻 τ = 0.2**：在 val 上決定，test1–3 沒有參與。`host_ml.py select` 以「遷移次數不超過等超載再遷移的 1.1 倍」為條件選出 0.3（`models/host_ml_best.json`）；在 val 上改用 ML 峰值放置比較 0.1 / 0.2 / 0.3，0.2 的高負載率比 0.3 低、遷移次數比 0.1 少約三成，所以四種方法比較時用 0.2。
+
+### 18.4 結果（CloudSim，test1–3 各 160 個情境）
+| 方法 | 高負載率 test1 / test2 / test3 | 每個情境遷移次數 | 拒絕率 | 平均使用主機數 |
+|---|---|---|---|---|
+| **ML×1 + 主機 ML** | **0.1030 / 0.1122 / 0.0815%** | 1.01 | 2.09% | 5.45 |
+| ML×1 + 等超載再遷移 | 0.1234 / 0.1375 / 0.1080% | 0.78 | 2.09% | 5.45 |
+| ML×1 不遷移 | 0.2370 / 0.2923 / 0.2161% | 0 | 2.05% | 5.44 |
+| 傳統作法 | 0.2404 / 0.2727 / 0.2277% | 1.68 | 1.78% | 5.36 |
+
+高負載率 = 實際 CPU 負載 > 85% 的（主機, 時段）佔全部（主機, 時段）的比例，8 種型別各算一次再平均。
+- 主機 ML 在三組測試資料都最低：比等超載再遷移低 17–25%、比不遷移低 57–62%、比傳統作法低 57–64%；7 種有高負載的型別裡也都最低（穩定型別四種方法都是 0）。
+- ML×1 不遷移的高負載率和傳統作法差不多，但完全不用遷移；傳統作法每個情境搬 1.68 次，比主機 ML 還多。
+- 代價：ML×1 的三種方法拒絕率比傳統作法高約 0.3 個百分點、多用約 0.08 台主機。
+- 圖與數字表：`../sim_migration/figures/`（`python tools/plot_cloudsim_results.py`）。
+
+### 18.5 CloudSim 驗證（`../sim_migration/`）
+- 480 個情境 × 4 種方法 = 1,920 次 CloudSim 模擬，與不用 CloudSim 的同一套迴圈、與 Python 的 `run()` 比對：放置、每一次遷移（時段、VM、來源、目標）與全部指標 **1,920 / 1,920 相同**，沒有遷移失敗或延遲。
+- 不開遷移時，`sim_migration` 與原本的 `sim/` 輸出逐位元相同。
+- CloudSim Plus 8.5.7 的 live migration 有三個問題（VM 搬完後不會離開、RAM 帳目、PE 狀態），以及原版模擬器在主機很滿時的兩個時段問題，處理方式見 `../sim_migration/README_migration.md`。
+
+### 18.6 重現
+```bash
+# 情境（需要 azure_subset/，見第 2 節）
+python make_type_scenarios.py --split train --n 50 --out placement_study/types
+python make_type_scenarios.py --split val   --n 12 --out placement_study/types
+for s in test1 test2 test3; do python make_type_scenarios.py --split $s --n 20 --out placement_study/types; done
+# 兩個模型
+python train_peak_clean.py --gen <gen_univ> --azure azure_subset   # → models/universal_peak1h_d012.joblib
+python host_ml.py collect --split train --n 50
+python host_ml.py collect --split val --n 12
+python host_ml.py train                                            # → models/host_ml_candidates/、host_ml_model_metrics.csv
+python host_ml.py select                                           # → models/host_ml_best.joblib
+python host_ml.py test --split test1 --n 20                        # 四種方法的 Python 結果
+# CloudSim 對照資料 → ../sim_migration/models、../sim_migration/testdata
+python cloudsim_migration_ref.py export-model
+python cloudsim_migration_ref.py data --n 20
+python cloudsim_migration_ref.py ref --jobs 2                      # 約 5 分鐘
+python cloudsim_migration_ref.py probe --n 2
+```
+接著在 repo 根目錄執行 `powershell -ExecutionPolicy Bypass -File .\sim_migration\test_migration.ps1`（約 3–5 分鐘），再在 `sim_migration` 裡執行 `python tools/plot_cloudsim_results.py`。
+
+---
+
 ## 參考文獻
 
 - Alelyani, A., Datta, A., & Hassan, G. M. (2026). A machine learning technique for optimizing virtual machine placement in data-centres. *Journal of Cloud Computing*, 15, 37.

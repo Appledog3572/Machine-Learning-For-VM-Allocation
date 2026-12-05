@@ -13,3 +13,7 @@ __pycache__/
 models/*_press.joblib
 placement_study/pressure_data/
 placement_study/pressure_train/
+# 第 18 節：可重新產生的情境、特徵與候選模型（make_type_scenarios.py、host_ml.py collect / train）
+placement_study/types/
+placement_study/*.npz
+models/host_ml_candidates/
