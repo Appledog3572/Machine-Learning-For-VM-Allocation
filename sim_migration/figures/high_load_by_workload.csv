@@ -1,0 +1,9 @@
+﻿workload,load-ml + host-ML migration,load-ml + reactive migration,load-ml (no migration),load-prev + reactive migration
+Azure (scaled),0.002352,0.002859,0.006002,0.004344
+Periodic,0.000872,0.001502,0.002631,0.003057
+Steady,0.0,0.0,0.0,0.0
+Stress-Ramp,0.000343,0.000362,0.00063,0.000477
+Stress-Sudden,0.000345,0.000402,0.00092,0.000518
+Bursty,0.001896,0.002177,0.002707,0.007713
+Pressure,0.000844,0.001067,0.003484,0.001255
+Mixed,0.001261,0.001467,0.003503,0.002392

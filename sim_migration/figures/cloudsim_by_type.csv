@@ -1,0 +1,97 @@
+﻿split,type,type_zh,method,method_zh,high_load_pct,high_load_slots,host_slots,migrations,rejected,scenarios
+test1,azure,真實 Azure,mlp1_clf,ML×1 + 主機 ML,0.15141,27,17832,42,26,20
+test1,azure,真實 Azure,mlp1_mig,ML×1 + 等超載再遷移,0.20188,36,17832,33,24,20
+test1,azure,真實 Azure,mlp1,ML×1 不遷移,0.38134,68,17832,0,28,20
+test1,azure,真實 Azure,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.31404,56,17832,48,26,20
+test1,pressure,壓力,mlp1_clf,ML×1 + 主機 ML,0.11867,21,17696,23,15,20
+test1,pressure,壓力,mlp1_mig,ML×1 + 等超載再遷移,0.12432,22,17696,16,15,20
+test1,pressure,壓力,mlp1,ML×1 不遷移,0.42382,75,17696,0,15,20
+test1,pressure,壓力,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.15823,28,17696,22,15,20
+test1,periodic,週期,mlp1_clf,ML×1 + 主機 ML,0.17315,31,17904,21,37,20
+test1,periodic,週期,mlp1_mig,ML×1 + 等超載再遷移,0.24576,44,17904,21,38,20
+test1,periodic,週期,mlp1,ML×1 不遷移,0.38539,69,17904,0,33,20
+test1,periodic,週期,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.31278,56,17904,42,26,20
+test1,bursty,突發,mlp1_clf,ML×1 + 主機 ML,0.22769,40,17568,22,31,20
+test1,bursty,突發,mlp1_mig,ML×1 + 等超載再遷移,0.24476,43,17568,22,31,20
+test1,bursty,突發,mlp1,ML×1 不遷移,0.3643,64,17568,0,31,20
+test1,bursty,突發,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.84244,148,17568,110,17,20
+test1,ramp,漸升,mlp1_clf,ML×1 + 主機 ML,0.02846,5,17568,2,20,20
+test1,ramp,漸升,mlp1_mig,ML×1 + 等超載再遷移,0.02846,5,17568,2,20,20
+test1,ramp,漸升,mlp1,ML×1 不遷移,0.03415,6,17568,0,20,20
+test1,ramp,漸升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.02846,5,17568,2,19,20
+test1,sudden,驟升,mlp1_clf,ML×1 + 主機 ML,0.01153,2,17344,7,24,20
+test1,sudden,驟升,mlp1_mig,ML×1 + 等超載再遷移,0.02306,4,17344,5,24,20
+test1,sudden,驟升,mlp1,ML×1 不遷移,0.04036,7,17344,0,24,20
+test1,sudden,驟升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.04036,7,17344,3,24,20
+test1,mixed,混合,mlp1_clf,ML×1 + 主機 ML,0.11338,20,17640,32,28,20
+test1,mixed,混合,mlp1_mig,ML×1 + 等超載再遷移,0.11905,21,17640,22,29,20
+test1,mixed,混合,mlp1,ML×1 不遷移,0.26644,47,17640,0,27,20
+test1,mixed,混合,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.22676,40,17640,33,24,20
+test1,steady,穩定,mlp1_clf,ML×1 + 主機 ML,0.0,0,17696,0,10,20
+test1,steady,穩定,mlp1_mig,ML×1 + 等超載再遷移,0.0,0,17696,0,10,20
+test1,steady,穩定,mlp1,ML×1 不遷移,0.0,0,17696,0,10,20
+test1,steady,穩定,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.0,0,17696,0,9,20
+test2,azure,真實 Azure,mlp1_clf,ML×1 + 主機 ML,0.37347,66,17672,56,42,20
+test2,azure,真實 Azure,mlp1_mig,ML×1 + 等超載再遷移,0.40742,72,17672,42,41,20
+test2,azure,真實 Azure,mlp1,ML×1 不遷移,0.89407,158,17672,0,37,20
+test2,azure,真實 Azure,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.54889,97,17672,62,42,20
+test2,pressure,壓力,mlp1_clf,ML×1 + 主機 ML,0.07816,14,17912,25,18,20
+test2,pressure,壓力,mlp1_mig,ML×1 + 等超載再遷移,0.12282,22,17912,21,17,20
+test2,pressure,壓力,mlp1,ML×1 不遷移,0.38522,69,17912,0,17,20
+test2,pressure,壓力,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.14515,26,17912,21,16,20
+test2,periodic,週期,mlp1_clf,ML×1 + 主機 ML,0.02801,5,17848,13,35,20
+test2,periodic,週期,mlp1_mig,ML×1 + 等超載再遷移,0.09525,17,17848,9,36,20
+test2,periodic,週期,mlp1,ML×1 不遷移,0.17369,31,17848,0,35,20
+test2,periodic,週期,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.30816,55,17848,38,21,20
+test2,bursty,突發,mlp1_clf,ML×1 + 主機 ML,0.18374,33,17960,28,36,20
+test2,bursty,突發,mlp1_mig,ML×1 + 等超載再遷移,0.21158,38,17960,18,36,20
+test2,bursty,突發,mlp1,ML×1 不遷移,0.22272,40,17960,0,37,20
+test2,bursty,突發,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.76837,138,17960,112,18,20
+test2,ramp,漸升,mlp1_clf,ML×1 + 主機 ML,0.04608,8,17360,11,26,20
+test2,ramp,漸升,mlp1_mig,ML×1 + 等超載再遷移,0.04608,8,17360,8,26,20
+test2,ramp,漸升,mlp1,ML×1 不遷移,0.08641,15,17360,0,26,20
+test2,ramp,漸升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.06336,11,17360,10,26,20
+test2,sudden,驟升,mlp1_clf,ML×1 + 主機 ML,0.0517,9,17408,13,16,20
+test2,sudden,驟升,mlp1_mig,ML×1 + 等超載再遷移,0.0517,9,17408,10,16,20
+test2,sudden,驟升,mlp1,ML×1 不遷移,0.12063,21,17408,0,15,20
+test2,sudden,驟升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.06893,12,17408,12,15,20
+test2,mixed,混合,mlp1_clf,ML×1 + 主機 ML,0.13661,24,17568,35,13,20
+test2,mixed,混合,mlp1_mig,ML×1 + 等超載再遷移,0.16507,29,17568,28,13,20
+test2,mixed,混合,mlp1,ML×1 不遷移,0.45537,80,17568,0,12,20
+test2,mixed,混合,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.27892,49,17568,43,12,20
+test2,steady,穩定,mlp1_clf,ML×1 + 主機 ML,0.0,0,17600,0,25,20
+test2,steady,穩定,mlp1_mig,ML×1 + 等超載再遷移,0.0,0,17600,0,25,20
+test2,steady,穩定,mlp1,ML×1 不遷移,0.0,0,17600,0,25,20
+test2,steady,穩定,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.0,0,17600,0,23,20
+test3,azure,真實 Azure,mlp1_clf,ML×1 + 主機 ML,0.18067,32,17712,49,29,20
+test3,azure,真實 Azure,mlp1_mig,ML×1 + 等超載再遷移,0.24842,44,17712,39,29,20
+test3,azure,真實 Azure,mlp1,ML×1 不遷移,0.52507,93,17712,0,29,20
+test3,azure,真實 Azure,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.44038,78,17712,60,30,20
+test3,pressure,壓力,mlp1_clf,ML×1 + 主機 ML,0.05623,10,17784,20,23,20
+test3,pressure,壓力,mlp1_mig,ML×1 + 等超載再遷移,0.0731,13,17784,10,23,20
+test3,pressure,壓力,mlp1,ML×1 不遷移,0.23617,42,17784,0,22,20
+test3,pressure,壓力,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.0731,13,17784,11,24,20
+test3,periodic,週期,mlp1_clf,ML×1 + 主機 ML,0.06033,11,18232,14,37,20
+test3,periodic,週期,mlp1_mig,ML×1 + 等超載再遷移,0.1097,20,18232,10,37,20
+test3,periodic,週期,mlp1,ML×1 不遷移,0.23036,42,18232,0,36,20
+test3,periodic,週期,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.29618,54,18232,36,20,20
+test3,bursty,突發,mlp1_clf,ML×1 + 主機 ML,0.15752,28,17776,30,33,20
+test3,bursty,突發,mlp1_mig,ML×1 + 等超載再遷移,0.19689,35,17776,20,33,20
+test3,bursty,突發,mlp1,ML×1 不遷移,0.22502,40,17776,0,33,20
+test3,bursty,突發,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.7032,125,17776,103,21,20
+test3,ramp,漸升,mlp1_clf,ML×1 + 主機 ML,0.02846,5,17568,6,21,20
+test3,ramp,漸升,mlp1_mig,ML×1 + 等超載再遷移,0.03415,6,17568,6,21,20
+test3,ramp,漸升,mlp1,ML×1 不遷移,0.06831,12,17568,0,20,20
+test3,ramp,漸升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.05123,9,17568,6,21,20
+test3,sudden,驟升,mlp1_clf,ML×1 + 主機 ML,0.04023,7,17400,10,10,20
+test3,sudden,驟升,mlp1_mig,ML×1 + 等超載再遷移,0.04598,8,17400,10,10,20
+test3,sudden,驟升,mlp1,ML×1 不遷移,0.11494,20,17400,0,10,20
+test3,sudden,驟升,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.04598,8,17400,8,10,20
+test3,mixed,混合,mlp1_clf,ML×1 + 主機 ML,0.12823,23,17936,26,32,20
+test3,mixed,混合,mlp1_mig,ML×1 + 等超載再遷移,0.15611,28,17936,22,33,20
+test3,mixed,混合,mlp1,ML×1 不遷移,0.32895,59,17936,0,32,20
+test3,mixed,混合,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.21186,38,17936,23,37,20
+test3,steady,穩定,mlp1_clf,ML×1 + 主機 ML,0.0,0,17856,0,16,20
+test3,steady,穩定,mlp1_mig,ML×1 + 等超載再遷移,0.0,0,17856,0,16,20
+test3,steady,穩定,mlp1,ML×1 不遷移,0.0,0,17856,0,16,20
+test3,steady,穩定,lp_mig,不用 ML：上一格放置 + 等超載再遷移,0.0,0,17856,0,18,20
