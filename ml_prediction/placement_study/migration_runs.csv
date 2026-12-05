@@ -1,0 +1,721 @@
+group,case,method,k,high_load_slots,host_slots,rejected,vms,migrations,avg_hosts_in_use,migrate
+B: Azure 5/50,azure_v2_5vm,first-fit,1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,best-fit,1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,prev,1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,ML (universal v2),1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,ML (trained incl. pressure type),1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,perfect next,1.0,0,24,0,5,0,2.0,False
+B: Azure 5/50,azure_v2_5vm,first-fit,1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_5vm,best-fit,1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_5vm,prev,1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_5vm,ML (universal v2),1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_5vm,ML (trained incl. pressure type),1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_5vm,perfect next,1.0,0,24,0,5,0,2.0,True
+B: Azure 5/50,azure_v2_50vm,first-fit,1.0,0,726,0,50,0,14.545454545454545,False
+B: Azure 5/50,azure_v2_50vm,best-fit,1.0,0,726,0,50,0,14.545454545454545,False
+B: Azure 5/50,azure_v2_50vm,prev,1.0,0,726,0,50,0,14.818181818181818,False
+B: Azure 5/50,azure_v2_50vm,ML (universal v2),1.0,0,726,0,50,0,14.909090909090908,False
+B: Azure 5/50,azure_v2_50vm,ML (trained incl. pressure type),1.0,0,726,0,50,0,14.909090909090908,False
+B: Azure 5/50,azure_v2_50vm,perfect next,1.0,0,726,0,50,0,15.575757575757576,False
+B: Azure 5/50,azure_v2_50vm,first-fit,1.0,0,726,0,50,0,14.545454545454545,True
+B: Azure 5/50,azure_v2_50vm,best-fit,1.0,0,726,0,50,0,14.545454545454545,True
+B: Azure 5/50,azure_v2_50vm,prev,1.0,0,726,0,50,0,14.818181818181818,True
+B: Azure 5/50,azure_v2_50vm,ML (universal v2),1.0,0,726,0,50,0,14.909090909090908,True
+B: Azure 5/50,azure_v2_50vm,ML (trained incl. pressure type),1.0,0,726,0,50,0,14.909090909090908,True
+B: Azure 5/50,azure_v2_50vm,perfect next,1.0,0,726,0,50,0,15.575757575757576,True
+B: Azure peak (12),case_01,first-fit,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,best-fit,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,prev,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,ML (universal v2),1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,ML (trained incl. pressure type),1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_01,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_01,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_01,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_01,ML (universal v2),1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_01,ML (trained incl. pressure type),1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_01,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_02,first-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,best-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,prev,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,ML (universal v2),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,ML (trained incl. pressure type),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_02,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_02,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_02,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_02,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_02,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_02,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_03,first-fit,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,best-fit,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,prev,1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,ML (universal v2),1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,ML (trained incl. pressure type),1.0,4,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_03,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_03,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_03,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_03,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_03,ML (trained incl. pressure type),1.0,4,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_03,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_04,first-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,best-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,prev,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_04,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_04,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_04,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_04,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_04,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_04,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_05,first-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,best-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,prev,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,ML (universal v2),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,ML (trained incl. pressure type),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_05,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_05,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_05,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_05,ML (universal v2),1.0,2,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_05,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_05,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_06,first-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,best-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,prev,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,ML (universal v2),1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_06,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_06,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_06,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_06,ML (universal v2),1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_06,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_06,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_07,first-fit,1.0,6,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,best-fit,1.0,6,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,prev,1.0,6,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,ML (universal v2),1.0,6,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,ML (trained incl. pressure type),1.0,6,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_07,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_07,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_07,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_07,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_07,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_07,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_08,first-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,best-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,prev,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_08,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_08,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_08,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_08,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_08,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_08,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_09,first-fit,1.0,1,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,best-fit,1.0,1,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,prev,1.0,1,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,ML (universal v2),1.0,1,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,ML (trained incl. pressure type),1.0,1,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_09,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_09,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_09,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_09,ML (universal v2),1.0,1,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_09,ML (trained incl. pressure type),1.0,1,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_09,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_10,first-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,best-fit,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,prev,1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,ML (universal v2),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,ML (trained incl. pressure type),1.0,2,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_10,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_10,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_10,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_10,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_10,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_10,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_11,first-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,best-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,prev,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_11,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_11,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_11,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_11,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_11,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_11,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Azure peak (12),case_12,first-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,best-fit,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,prev,1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,ML (universal v2),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,ML (trained incl. pressure type),1.0,3,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,perfect next,1.0,0,42,0,4,0,2.7857142857142856,False
+B: Azure peak (12),case_12,first-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_12,best-fit,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_12,prev,1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_12,ML (universal v2),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_12,ML (trained incl. pressure type),1.0,1,42,0,4,1,2.7857142857142856,True
+B: Azure peak (12),case_12,perfect next,1.0,0,42,0,4,0,2.7857142857142856,True
+B: Stress-Ramp (3),seed_44,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_44,first-fit,1.0,1,176,0,7,2,3.3636363636363638,True
+B: Stress-Ramp (3),seed_44,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Ramp (3),seed_44,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Ramp (3),seed_44,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_44,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_44,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_55,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_55,first-fit,1.0,1,176,0,7,2,3.4318181818181817,True
+B: Stress-Ramp (3),seed_55,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Ramp (3),seed_55,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Ramp (3),seed_55,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_55,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_55,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_66,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Ramp (3),seed_66,first-fit,1.0,1,176,0,7,2,3.4318181818181817,True
+B: Stress-Ramp (3),seed_66,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Ramp (3),seed_66,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Ramp (3),seed_66,ML (universal v2),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_66,ML (trained incl. pressure type),1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Ramp (3),seed_66,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Sudden (3),seed_44,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,ML (universal v2),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,ML (trained incl. pressure type),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_44,first-fit,1.0,1,176,0,7,2,3.3636363636363638,True
+B: Stress-Sudden (3),seed_44,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Sudden (3),seed_44,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_44,ML (universal v2),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_44,ML (trained incl. pressure type),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_44,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Sudden (3),seed_55,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,ML (universal v2),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,ML (trained incl. pressure type),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_55,first-fit,1.0,1,176,0,7,2,3.4318181818181817,True
+B: Stress-Sudden (3),seed_55,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Sudden (3),seed_55,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_55,ML (universal v2),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_55,ML (trained incl. pressure type),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_55,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+B: Stress-Sudden (3),seed_66,first-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,best-fit,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,prev,1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,ML (universal v2),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,ML (trained incl. pressure type),1.0,3,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,perfect next,1.0,0,176,0,7,0,3.2954545454545454,False
+B: Stress-Sudden (3),seed_66,first-fit,1.0,1,176,0,7,2,3.4318181818181817,True
+B: Stress-Sudden (3),seed_66,best-fit,1.0,1,176,0,7,2,3.2954545454545454,True
+B: Stress-Sudden (3),seed_66,prev,1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_66,ML (universal v2),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_66,ML (trained incl. pressure type),1.0,1,176,0,7,1,3.2954545454545454,True
+B: Stress-Sudden (3),seed_66,perfect next,1.0,0,176,0,7,0,3.2954545454545454,True
+Pressure,seed_1,first-fit,1.0,4,904,0,60,0,5.132743362831858,False
+Pressure,seed_1,best-fit,1.0,0,904,0,60,0,5.238938053097345,False
+Pressure,seed_1,prev,1.0,0,904,0,60,0,5.1415929203539825,False
+Pressure,seed_1,ML (universal v2),1.0,0,904,0,60,0,5.3628318584070795,False
+Pressure,seed_1,ML (trained incl. pressure type),1.0,0,904,0,60,0,5.380530973451328,False
+Pressure,seed_1,perfect next,1.0,0,904,0,60,0,5.548672566371682,False
+Pressure,seed_1,first-fit,1.0,1,904,0,60,1,5.150442477876106,True
+Pressure,seed_1,best-fit,1.0,0,904,0,60,0,5.238938053097345,True
+Pressure,seed_1,prev,1.0,0,904,0,60,0,5.1415929203539825,True
+Pressure,seed_1,ML (universal v2),1.0,0,904,0,60,0,5.3628318584070795,True
+Pressure,seed_1,ML (trained incl. pressure type),1.0,0,904,0,60,0,5.380530973451328,True
+Pressure,seed_1,perfect next,1.0,0,904,0,60,0,5.548672566371682,True
+Pressure,seed_2,first-fit,1.0,28,864,1,60,0,6.185185185185185,False
+Pressure,seed_2,best-fit,1.0,22,864,2,60,0,6.166666666666667,False
+Pressure,seed_2,prev,1.0,15,864,2,60,0,6.027777777777778,False
+Pressure,seed_2,ML (universal v2),1.0,19,864,3,60,0,6.194444444444445,False
+Pressure,seed_2,ML (trained incl. pressure type),1.0,15,864,1,60,0,6.175925925925926,False
+Pressure,seed_2,perfect next,1.0,15,864,1,60,0,6.175925925925926,False
+Pressure,seed_2,first-fit,1.0,16,864,2,60,6,6.074074074074074,True
+Pressure,seed_2,best-fit,1.0,4,864,2,60,4,6.092592592592593,True
+Pressure,seed_2,prev,1.0,4,864,2,60,2,6.203703703703703,True
+Pressure,seed_2,ML (universal v2),1.0,19,864,3,60,0,6.194444444444445,True
+Pressure,seed_2,ML (trained incl. pressure type),1.0,6,864,3,60,3,6.166666666666667,True
+Pressure,seed_2,perfect next,1.0,5,864,1,60,4,6.277777777777778,True
+Pressure,seed_3,first-fit,1.0,0,856,0,60,0,5.383177570093458,False
+Pressure,seed_3,best-fit,1.0,2,856,0,60,0,5.271028037383178,False
+Pressure,seed_3,prev,1.0,4,856,0,60,0,5.177570093457944,False
+Pressure,seed_3,ML (universal v2),1.0,1,856,0,60,0,5.4766355140186915,False
+Pressure,seed_3,ML (trained incl. pressure type),1.0,2,856,0,60,0,5.401869158878505,False
+Pressure,seed_3,perfect next,1.0,8,856,0,60,0,5.233644859813084,False
+Pressure,seed_3,first-fit,1.0,0,856,0,60,0,5.383177570093458,True
+Pressure,seed_3,best-fit,1.0,1,856,0,60,1,5.205607476635514,True
+Pressure,seed_3,prev,1.0,2,856,0,60,2,5.355140186915888,True
+Pressure,seed_3,ML (universal v2),1.0,1,856,0,60,0,5.4766355140186915,True
+Pressure,seed_3,ML (trained incl. pressure type),1.0,2,856,0,60,0,5.401869158878505,True
+Pressure,seed_3,perfect next,1.0,0,856,0,60,2,5.392523364485982,True
+Pressure,seed_4,first-fit,1.0,7,912,0,60,0,5.62280701754386,False
+Pressure,seed_4,best-fit,1.0,7,912,0,60,0,5.649122807017544,False
+Pressure,seed_4,prev,1.0,7,912,0,60,0,5.43859649122807,False
+Pressure,seed_4,ML (universal v2),1.0,7,912,0,60,0,5.447368421052632,False
+Pressure,seed_4,ML (trained incl. pressure type),1.0,7,912,0,60,0,5.271929824561403,False
+Pressure,seed_4,perfect next,1.0,7,912,0,60,0,5.271929824561403,False
+Pressure,seed_4,first-fit,1.0,2,912,0,60,2,5.350877192982456,True
+Pressure,seed_4,best-fit,1.0,2,912,0,60,2,5.4035087719298245,True
+Pressure,seed_4,prev,1.0,2,912,0,60,2,5.421052631578948,True
+Pressure,seed_4,ML (universal v2),1.0,7,912,0,60,1,5.324561403508772,True
+Pressure,seed_4,ML (trained incl. pressure type),1.0,4,912,0,60,2,5.421052631578948,True
+Pressure,seed_4,perfect next,1.0,0,912,0,60,3,5.649122807017544,True
+Pressure,seed_5,first-fit,1.0,0,848,0,60,0,5.150943396226415,False
+Pressure,seed_5,best-fit,1.0,5,848,0,60,0,5.216981132075472,False
+Pressure,seed_5,prev,1.0,11,848,0,60,0,5.056603773584905,False
+Pressure,seed_5,ML (universal v2),1.0,11,848,0,60,0,5.19811320754717,False
+Pressure,seed_5,ML (trained incl. pressure type),1.0,0,848,0,60,0,5.066037735849057,False
+Pressure,seed_5,perfect next,1.0,1,848,0,60,0,5.169811320754717,False
+Pressure,seed_5,first-fit,1.0,0,848,0,60,0,5.150943396226415,True
+Pressure,seed_5,best-fit,1.0,2,848,0,60,2,5.518867924528302,True
+Pressure,seed_5,prev,1.0,2,848,0,60,2,5.330188679245283,True
+Pressure,seed_5,ML (universal v2),1.0,6,848,0,60,1,5.339622641509434,True
+Pressure,seed_5,ML (trained incl. pressure type),1.0,0,848,0,60,0,5.066037735849057,True
+Pressure,seed_5,perfect next,1.0,0,848,0,60,1,5.339622641509434,True
+Pressure,seed_6,first-fit,1.0,2,904,0,60,0,4.752212389380531,False
+Pressure,seed_6,best-fit,1.0,0,904,0,60,0,4.646017699115045,False
+Pressure,seed_6,prev,1.0,0,904,0,60,0,4.831858407079646,False
+Pressure,seed_6,ML (universal v2),1.0,0,904,0,60,0,4.831858407079646,False
+Pressure,seed_6,ML (trained incl. pressure type),1.0,0,904,0,60,0,4.831858407079646,False
+Pressure,seed_6,perfect next,1.0,0,904,0,60,0,5.017699115044247,False
+Pressure,seed_6,first-fit,1.0,1,904,0,60,2,5.017699115044247,True
+Pressure,seed_6,best-fit,1.0,0,904,0,60,0,4.646017699115045,True
+Pressure,seed_6,prev,1.0,0,904,0,60,0,4.831858407079646,True
+Pressure,seed_6,ML (universal v2),1.0,0,904,0,60,0,4.831858407079646,True
+Pressure,seed_6,ML (trained incl. pressure type),1.0,0,904,0,60,0,4.831858407079646,True
+Pressure,seed_6,perfect next,1.0,0,904,0,60,0,5.017699115044247,True
+Pressure,seed_7,first-fit,1.0,6,904,0,60,0,5.725663716814159,False
+Pressure,seed_7,best-fit,1.0,4,904,0,60,0,5.389380530973451,False
+Pressure,seed_7,prev,1.0,7,904,0,60,0,5.522123893805309,False
+Pressure,seed_7,ML (universal v2),1.0,7,904,0,60,0,5.522123893805309,False
+Pressure,seed_7,ML (trained incl. pressure type),1.0,7,904,0,60,0,5.6371681415929205,False
+Pressure,seed_7,perfect next,1.0,7,904,0,60,0,5.6371681415929205,False
+Pressure,seed_7,first-fit,1.0,3,904,0,60,3,5.68141592920354,True
+Pressure,seed_7,best-fit,1.0,1,904,0,60,1,5.389380530973451,True
+Pressure,seed_7,prev,1.0,3,904,0,60,3,5.327433628318584,True
+Pressure,seed_7,ML (universal v2),1.0,4,904,0,60,1,5.522123893805309,True
+Pressure,seed_7,ML (trained incl. pressure type),1.0,2,904,0,60,3,5.433628318584071,True
+Pressure,seed_7,perfect next,1.0,0,904,0,60,3,5.336283185840708,True
+Pressure,seed_8,first-fit,1.0,0,840,5,60,0,5.314285714285714,False
+Pressure,seed_8,best-fit,1.0,0,840,4,60,0,5.257142857142857,False
+Pressure,seed_8,prev,1.0,1,840,4,60,0,5.6,False
+Pressure,seed_8,ML (universal v2),1.0,1,840,4,60,0,5.247619047619048,False
+Pressure,seed_8,ML (trained incl. pressure type),1.0,1,840,4,60,0,5.571428571428571,False
+Pressure,seed_8,perfect next,1.0,0,840,4,60,0,5.6,False
+Pressure,seed_8,first-fit,1.0,0,840,5,60,0,5.314285714285714,True
+Pressure,seed_8,best-fit,1.0,0,840,4,60,0,5.257142857142857,True
+Pressure,seed_8,prev,1.0,1,840,4,60,1,5.6,True
+Pressure,seed_8,ML (universal v2),1.0,1,840,4,60,0,5.247619047619048,True
+Pressure,seed_8,ML (trained incl. pressure type),1.0,1,840,4,60,0,5.571428571428571,True
+Pressure,seed_8,perfect next,1.0,0,840,4,60,0,5.6,True
+Pressure,seed_9,first-fit,1.0,2,904,2,60,0,4.84070796460177,False
+Pressure,seed_9,best-fit,1.0,0,904,2,60,0,4.946902654867257,False
+Pressure,seed_9,prev,1.0,0,904,2,60,0,4.8584070796460175,False
+Pressure,seed_9,ML (universal v2),1.0,0,904,2,60,0,4.946902654867257,False
+Pressure,seed_9,ML (trained incl. pressure type),1.0,0,904,2,60,0,4.8584070796460175,False
+Pressure,seed_9,perfect next,1.0,0,904,2,60,0,4.8584070796460175,False
+Pressure,seed_9,first-fit,1.0,1,904,2,60,1,4.84070796460177,True
+Pressure,seed_9,best-fit,1.0,0,904,2,60,0,4.946902654867257,True
+Pressure,seed_9,prev,1.0,0,904,2,60,0,4.8584070796460175,True
+Pressure,seed_9,ML (universal v2),1.0,0,904,2,60,0,4.946902654867257,True
+Pressure,seed_9,ML (trained incl. pressure type),1.0,0,904,2,60,0,4.8584070796460175,True
+Pressure,seed_9,perfect next,1.0,0,904,2,60,0,4.8584070796460175,True
+Pressure,seed_10,first-fit,1.0,3,936,0,60,0,5.119658119658119,False
+Pressure,seed_10,best-fit,1.0,3,936,0,60,0,5.119658119658119,False
+Pressure,seed_10,prev,1.0,0,936,0,60,0,5.47008547008547,False
+Pressure,seed_10,ML (universal v2),1.0,3,936,0,60,0,5.051282051282051,False
+Pressure,seed_10,ML (trained incl. pressure type),1.0,0,936,0,60,0,5.3418803418803416,False
+Pressure,seed_10,perfect next,1.0,0,936,0,60,0,5.3418803418803416,False
+Pressure,seed_10,first-fit,1.0,0,936,0,60,2,5.538461538461538,True
+Pressure,seed_10,best-fit,1.0,0,936,0,60,2,5.495726495726496,True
+Pressure,seed_10,prev,1.0,0,936,0,60,0,5.47008547008547,True
+Pressure,seed_10,ML (universal v2),1.0,3,936,0,60,0,5.051282051282051,True
+Pressure,seed_10,ML (trained incl. pressure type),1.0,0,936,0,60,0,5.3418803418803416,True
+Pressure,seed_10,perfect next,1.0,0,936,0,60,0,5.3418803418803416,True
+Pressure,seed_11,first-fit,1.0,1,920,1,60,0,4.947826086956522,False
+Pressure,seed_11,best-fit,1.0,0,920,1,60,0,4.878260869565217,False
+Pressure,seed_11,prev,1.0,1,920,1,60,0,4.973913043478261,False
+Pressure,seed_11,ML (universal v2),1.0,1,920,1,60,0,4.973913043478261,False
+Pressure,seed_11,ML (trained incl. pressure type),1.0,1,920,1,60,0,4.973913043478261,False
+Pressure,seed_11,perfect next,1.0,0,920,1,60,0,4.913043478260869,False
+Pressure,seed_11,first-fit,1.0,1,920,1,60,1,4.756521739130434,True
+Pressure,seed_11,best-fit,1.0,0,920,1,60,0,4.878260869565217,True
+Pressure,seed_11,prev,1.0,1,920,1,60,1,4.947826086956522,True
+Pressure,seed_11,ML (universal v2),1.0,1,920,1,60,0,4.973913043478261,True
+Pressure,seed_11,ML (trained incl. pressure type),1.0,1,920,1,60,0,4.973913043478261,True
+Pressure,seed_11,perfect next,1.0,0,920,1,60,0,4.913043478260869,True
+Pressure,seed_12,first-fit,1.0,0,912,0,60,0,4.385964912280702,False
+Pressure,seed_12,best-fit,1.0,1,912,0,60,0,4.394736842105263,False
+Pressure,seed_12,prev,1.0,2,912,0,60,0,4.464912280701754,False
+Pressure,seed_12,ML (universal v2),1.0,0,912,0,60,0,4.447368421052632,False
+Pressure,seed_12,ML (trained incl. pressure type),1.0,2,912,0,60,0,4.464912280701754,False
+Pressure,seed_12,perfect next,1.0,2,912,0,60,0,4.464912280701754,False
+Pressure,seed_12,first-fit,1.0,0,912,0,60,0,4.385964912280702,True
+Pressure,seed_12,best-fit,1.0,1,912,0,60,1,4.464912280701754,True
+Pressure,seed_12,prev,1.0,1,912,0,60,1,4.464912280701754,True
+Pressure,seed_12,ML (universal v2),1.0,0,912,0,60,0,4.447368421052632,True
+Pressure,seed_12,ML (trained incl. pressure type),1.0,1,912,0,60,1,4.464912280701754,True
+Pressure,seed_12,perfect next,1.0,0,912,0,60,1,4.464912280701754,True
+Pressure,seed_13,first-fit,1.0,0,856,0,60,0,5.130841121495327,False
+Pressure,seed_13,best-fit,1.0,4,856,0,60,0,5.308411214953271,False
+Pressure,seed_13,prev,1.0,0,856,0,60,0,5.327102803738318,False
+Pressure,seed_13,ML (universal v2),1.0,1,856,0,60,0,5.299065420560748,False
+Pressure,seed_13,ML (trained incl. pressure type),1.0,0,856,0,60,0,5.308411214953271,False
+Pressure,seed_13,perfect next,1.0,0,856,0,60,0,5.299065420560748,False
+Pressure,seed_13,first-fit,1.0,0,856,0,60,0,5.130841121495327,True
+Pressure,seed_13,best-fit,1.0,1,856,1,60,2,5.355140186915888,True
+Pressure,seed_13,prev,1.0,0,856,0,60,0,5.327102803738318,True
+Pressure,seed_13,ML (universal v2),1.0,1,856,0,60,0,5.299065420560748,True
+Pressure,seed_13,ML (trained incl. pressure type),1.0,0,856,0,60,0,5.308411214953271,True
+Pressure,seed_13,perfect next,1.0,0,856,0,60,0,5.299065420560748,True
+Pressure,seed_14,first-fit,1.0,0,896,0,60,0,5.348214285714286,False
+Pressure,seed_14,best-fit,1.0,0,896,0,60,0,5.375,False
+Pressure,seed_14,prev,1.0,0,896,0,60,0,5.508928571428571,False
+Pressure,seed_14,ML (universal v2),1.0,0,896,0,60,0,5.375,False
+Pressure,seed_14,ML (trained incl. pressure type),1.0,0,896,0,60,0,5.517857142857143,False
+Pressure,seed_14,perfect next,1.0,0,896,0,60,0,5.491071428571429,False
+Pressure,seed_14,first-fit,1.0,0,896,0,60,0,5.348214285714286,True
+Pressure,seed_14,best-fit,1.0,0,896,0,60,0,5.375,True
+Pressure,seed_14,prev,1.0,0,896,0,60,0,5.508928571428571,True
+Pressure,seed_14,ML (universal v2),1.0,0,896,0,60,0,5.375,True
+Pressure,seed_14,ML (trained incl. pressure type),1.0,0,896,0,60,0,5.517857142857143,True
+Pressure,seed_14,perfect next,1.0,0,896,0,60,0,5.491071428571429,True
+Pressure,seed_15,first-fit,1.0,0,832,1,60,0,5.990384615384615,False
+Pressure,seed_15,best-fit,1.0,0,832,1,60,0,5.6826923076923075,False
+Pressure,seed_15,prev,1.0,2,832,2,60,0,5.826923076923077,False
+Pressure,seed_15,ML (universal v2),1.0,0,832,2,60,0,5.788461538461538,False
+Pressure,seed_15,ML (trained incl. pressure type),1.0,0,832,2,60,0,5.788461538461538,False
+Pressure,seed_15,perfect next,1.0,0,832,2,60,0,5.644230769230769,False
+Pressure,seed_15,first-fit,1.0,0,832,1,60,0,5.990384615384615,True
+Pressure,seed_15,best-fit,1.0,0,832,2,60,1,5.730769230769231,True
+Pressure,seed_15,prev,1.0,1,832,2,60,1,5.894230769230769,True
+Pressure,seed_15,ML (universal v2),1.0,0,832,2,60,0,5.788461538461538,True
+Pressure,seed_15,ML (trained incl. pressure type),1.0,0,832,2,60,0,5.788461538461538,True
+Pressure,seed_15,perfect next,1.0,0,832,2,60,0,5.644230769230769,True
+Pressure,seed_16,first-fit,1.0,8,912,0,60,0,5.043859649122807,False
+Pressure,seed_16,best-fit,1.0,12,912,0,60,0,4.973684210526316,False
+Pressure,seed_16,prev,1.0,12,912,0,60,0,5.105263157894737,False
+Pressure,seed_16,ML (universal v2),1.0,12,912,0,60,0,4.964912280701754,False
+Pressure,seed_16,ML (trained incl. pressure type),1.0,12,912,0,60,0,5.105263157894737,False
+Pressure,seed_16,perfect next,1.0,5,912,0,60,0,5.140350877192983,False
+Pressure,seed_16,first-fit,1.0,2,912,0,60,2,5.0,True
+Pressure,seed_16,best-fit,1.0,2,912,0,60,2,4.982456140350878,True
+Pressure,seed_16,prev,1.0,2,912,0,60,2,5.298245614035087,True
+Pressure,seed_16,ML (universal v2),1.0,10,912,0,60,1,5.184210526315789,True
+Pressure,seed_16,ML (trained incl. pressure type),1.0,6,912,0,60,1,4.991228070175438,True
+Pressure,seed_16,perfect next,1.0,0,912,0,60,2,5.298245614035087,True
+Pressure,seed_17,first-fit,1.0,0,936,2,60,0,5.273504273504273,False
+Pressure,seed_17,best-fit,1.0,10,936,2,60,0,5.2905982905982905,False
+Pressure,seed_17,prev,1.0,7,936,2,60,0,5.299145299145299,False
+Pressure,seed_17,ML (universal v2),1.0,0,936,2,60,0,5.222222222222222,False
+Pressure,seed_17,ML (trained incl. pressure type),1.0,7,936,2,60,0,5.299145299145299,False
+Pressure,seed_17,perfect next,1.0,7,936,2,60,0,5.239316239316239,False
+Pressure,seed_17,first-fit,1.0,0,936,2,60,0,5.273504273504273,True
+Pressure,seed_17,best-fit,1.0,1,936,2,60,1,5.316239316239316,True
+Pressure,seed_17,prev,1.0,3,936,2,60,3,5.256410256410256,True
+Pressure,seed_17,ML (universal v2),1.0,0,936,2,60,0,5.222222222222222,True
+Pressure,seed_17,ML (trained incl. pressure type),1.0,3,936,2,60,2,5.299145299145299,True
+Pressure,seed_17,perfect next,1.0,0,936,2,60,2,5.367521367521367,True
+Pressure,seed_18,first-fit,1.0,17,848,5,60,0,5.188679245283019,False
+Pressure,seed_18,best-fit,1.0,17,848,5,60,0,5.235849056603773,False
+Pressure,seed_18,prev,1.0,18,848,5,60,0,5.179245283018868,False
+Pressure,seed_18,ML (universal v2),1.0,18,848,5,60,0,5.179245283018868,False
+Pressure,seed_18,ML (trained incl. pressure type),1.0,18,848,5,60,0,5.179245283018868,False
+Pressure,seed_18,perfect next,1.0,18,848,5,60,0,5.179245283018868,False
+Pressure,seed_18,first-fit,1.0,10,848,5,60,2,5.160377358490566,True
+Pressure,seed_18,best-fit,1.0,4,848,5,60,2,5.235849056603773,True
+Pressure,seed_18,prev,1.0,5,848,5,60,2,5.179245283018868,True
+Pressure,seed_18,ML (universal v2),1.0,14,848,5,60,2,5.216981132075472,True
+Pressure,seed_18,ML (trained incl. pressure type),1.0,5,848,5,60,2,5.179245283018868,True
+Pressure,seed_18,perfect next,1.0,3,848,5,60,3,5.216981132075472,True
+Pressure,seed_19,first-fit,1.0,9,936,1,60,0,4.9743589743589745,False
+Pressure,seed_19,best-fit,1.0,0,936,1,60,0,5.034188034188034,False
+Pressure,seed_19,prev,1.0,14,936,1,60,0,5.076923076923077,False
+Pressure,seed_19,ML (universal v2),1.0,12,936,1,60,0,5.042735042735043,False
+Pressure,seed_19,ML (trained incl. pressure type),1.0,14,936,1,60,0,5.128205128205129,False
+Pressure,seed_19,perfect next,1.0,14,936,1,60,0,5.128205128205129,False
+Pressure,seed_19,first-fit,1.0,1,936,1,60,1,4.94017094017094,True
+Pressure,seed_19,best-fit,1.0,0,936,1,60,0,5.034188034188034,True
+Pressure,seed_19,prev,1.0,2,936,1,60,2,5.076923076923077,True
+Pressure,seed_19,ML (universal v2),1.0,8,936,1,60,1,5.085470085470085,True
+Pressure,seed_19,ML (trained incl. pressure type),1.0,5,936,1,60,3,5.111111111111111,True
+Pressure,seed_19,perfect next,1.0,0,936,1,60,4,5.153846153846154,True
+Pressure,seed_20,first-fit,1.0,0,864,0,60,0,5.861111111111111,False
+Pressure,seed_20,best-fit,1.0,2,864,0,60,0,5.407407407407407,False
+Pressure,seed_20,prev,1.0,2,864,0,60,0,5.305555555555555,False
+Pressure,seed_20,ML (universal v2),1.0,2,864,0,60,0,5.648148148148148,False
+Pressure,seed_20,ML (trained incl. pressure type),1.0,5,864,0,60,0,5.546296296296297,False
+Pressure,seed_20,perfect next,1.0,5,864,0,60,0,5.546296296296297,False
+Pressure,seed_20,first-fit,1.0,0,864,0,60,0,5.861111111111111,True
+Pressure,seed_20,best-fit,1.0,1,864,0,60,1,5.453703703703703,True
+Pressure,seed_20,prev,1.0,1,864,0,60,1,5.37962962962963,True
+Pressure,seed_20,ML (universal v2),1.0,2,864,0,60,0,5.648148148148148,True
+Pressure,seed_20,ML (trained incl. pressure type),1.0,2,864,0,60,1,5.657407407407407,True
+Pressure,seed_20,perfect next,1.0,0,864,0,60,1,5.462962962962963,True
+Pressure,seed_21,first-fit,1.0,0,928,2,60,0,5.301724137931035,False
+Pressure,seed_21,best-fit,1.0,0,928,2,60,0,5.181034482758621,False
+Pressure,seed_21,prev,1.0,2,928,2,60,0,5.275862068965517,False
+Pressure,seed_21,ML (universal v2),1.0,0,928,2,60,0,5.370689655172414,False
+Pressure,seed_21,ML (trained incl. pressure type),1.0,0,928,3,60,0,5.094827586206897,False
+Pressure,seed_21,perfect next,1.0,0,928,3,60,0,5.094827586206897,False
+Pressure,seed_21,first-fit,1.0,0,928,2,60,0,5.301724137931035,True
+Pressure,seed_21,best-fit,1.0,0,928,2,60,0,5.181034482758621,True
+Pressure,seed_21,prev,1.0,1,928,3,60,1,5.293103448275862,True
+Pressure,seed_21,ML (universal v2),1.0,0,928,2,60,0,5.370689655172414,True
+Pressure,seed_21,ML (trained incl. pressure type),1.0,0,928,3,60,0,5.094827586206897,True
+Pressure,seed_21,perfect next,1.0,0,928,3,60,0,5.094827586206897,True
+Pressure,seed_22,first-fit,1.0,3,800,0,60,0,5.37,False
+Pressure,seed_22,best-fit,1.0,3,800,0,60,0,5.69,False
+Pressure,seed_22,prev,1.0,9,800,0,60,0,5.74,False
+Pressure,seed_22,ML (universal v2),1.0,9,800,0,60,0,5.77,False
+Pressure,seed_22,ML (trained incl. pressure type),1.0,8,800,0,60,0,5.82,False
+Pressure,seed_22,perfect next,1.0,9,800,0,60,0,5.5,False
+Pressure,seed_22,first-fit,1.0,2,800,0,60,2,5.31,True
+Pressure,seed_22,best-fit,1.0,2,800,0,60,2,5.73,True
+Pressure,seed_22,prev,1.0,2,800,0,60,2,5.47,True
+Pressure,seed_22,ML (universal v2),1.0,9,800,0,60,0,5.77,True
+Pressure,seed_22,ML (trained incl. pressure type),1.0,6,800,0,60,2,5.57,True
+Pressure,seed_22,perfect next,1.0,0,800,0,60,2,5.59,True
+Pressure,seed_23,first-fit,1.0,1,928,0,60,0,5.310344827586207,False
+Pressure,seed_23,best-fit,1.0,0,928,0,60,0,5.008620689655173,False
+Pressure,seed_23,prev,1.0,0,928,0,60,0,5.181034482758621,False
+Pressure,seed_23,ML (universal v2),1.0,0,928,0,60,0,5.060344827586207,False
+Pressure,seed_23,ML (trained incl. pressure type),1.0,0,928,0,60,0,5.060344827586207,False
+Pressure,seed_23,perfect next,1.0,0,928,0,60,0,5.060344827586207,False
+Pressure,seed_23,first-fit,1.0,1,928,0,60,1,5.310344827586207,True
+Pressure,seed_23,best-fit,1.0,0,928,0,60,0,5.008620689655173,True
+Pressure,seed_23,prev,1.0,0,928,0,60,0,5.181034482758621,True
+Pressure,seed_23,ML (universal v2),1.0,0,928,0,60,0,5.060344827586207,True
+Pressure,seed_23,ML (trained incl. pressure type),1.0,0,928,0,60,0,5.060344827586207,True
+Pressure,seed_23,perfect next,1.0,0,928,0,60,0,5.060344827586207,True
+Pressure,seed_24,first-fit,1.0,0,904,3,60,0,4.769911504424779,False
+Pressure,seed_24,best-fit,1.0,0,904,2,60,0,4.991150442477876,False
+Pressure,seed_24,prev,1.0,0,904,2,60,0,4.982300884955753,False
+Pressure,seed_24,ML (universal v2),1.0,0,904,2,60,0,4.982300884955753,False
+Pressure,seed_24,ML (trained incl. pressure type),1.0,0,904,2,60,0,4.982300884955753,False
+Pressure,seed_24,perfect next,1.0,0,904,2,60,0,4.982300884955753,False
+Pressure,seed_24,first-fit,1.0,0,904,3,60,0,4.769911504424779,True
+Pressure,seed_24,best-fit,1.0,0,904,2,60,0,4.991150442477876,True
+Pressure,seed_24,prev,1.0,0,904,2,60,0,4.982300884955753,True
+Pressure,seed_24,ML (universal v2),1.0,0,904,2,60,0,4.982300884955753,True
+Pressure,seed_24,ML (trained incl. pressure type),1.0,0,904,2,60,0,4.982300884955753,True
+Pressure,seed_24,perfect next,1.0,0,904,2,60,0,4.982300884955753,True
+Pressure,seed_25,first-fit,1.0,0,872,1,60,0,5.577981651376147,False
+Pressure,seed_25,best-fit,1.0,3,872,2,60,0,5.724770642201835,False
+Pressure,seed_25,prev,1.0,2,872,1,60,0,5.954128440366972,False
+Pressure,seed_25,ML (universal v2),1.0,2,872,2,60,0,5.678899082568807,False
+Pressure,seed_25,ML (trained incl. pressure type),1.0,2,872,1,60,0,6.18348623853211,False
+Pressure,seed_25,perfect next,1.0,0,872,1,60,0,5.834862385321101,False
+Pressure,seed_25,first-fit,1.0,0,872,1,60,0,5.577981651376147,True
+Pressure,seed_25,best-fit,1.0,1,872,1,60,2,5.495412844036697,True
+Pressure,seed_25,prev,1.0,1,872,1,60,1,6.110091743119266,True
+Pressure,seed_25,ML (universal v2),1.0,2,872,2,60,0,5.678899082568807,True
+Pressure,seed_25,ML (trained incl. pressure type),1.0,1,872,1,60,1,6.110091743119266,True
+Pressure,seed_25,perfect next,1.0,0,872,1,60,0,5.834862385321101,True
+Pressure,seed_26,first-fit,1.0,5,912,0,60,0,5.543859649122807,False
+Pressure,seed_26,best-fit,1.0,5,912,0,60,0,5.666666666666667,False
+Pressure,seed_26,prev,1.0,5,912,0,60,0,5.605263157894737,False
+Pressure,seed_26,ML (universal v2),1.0,5,912,0,60,0,5.649122807017544,False
+Pressure,seed_26,ML (trained incl. pressure type),1.0,8,912,0,60,0,5.62280701754386,False
+Pressure,seed_26,perfect next,1.0,8,912,0,60,0,5.43859649122807,False
+Pressure,seed_26,first-fit,1.0,1,912,0,60,1,5.5701754385964914,True
+Pressure,seed_26,best-fit,1.0,1,912,0,60,1,5.754385964912281,True
+Pressure,seed_26,prev,1.0,1,912,0,60,1,5.552631578947368,True
+Pressure,seed_26,ML (universal v2),1.0,5,912,0,60,0,5.649122807017544,True
+Pressure,seed_26,ML (trained incl. pressure type),1.0,3,912,0,60,2,5.614035087719298,True
+Pressure,seed_26,perfect next,1.0,0,912,0,60,1,5.666666666666667,True
+Pressure,seed_27,first-fit,1.0,0,936,0,60,0,5.145299145299146,False
+Pressure,seed_27,best-fit,1.0,0,936,0,60,0,5.076923076923077,False
+Pressure,seed_27,prev,1.0,1,936,0,60,0,5.076923076923077,False
+Pressure,seed_27,ML (universal v2),1.0,1,936,0,60,0,5.076923076923077,False
+Pressure,seed_27,ML (trained incl. pressure type),1.0,1,936,0,60,0,5.119658119658119,False
+Pressure,seed_27,perfect next,1.0,2,936,0,60,0,4.957264957264957,False
+Pressure,seed_27,first-fit,1.0,0,936,0,60,0,5.145299145299146,True
+Pressure,seed_27,best-fit,1.0,0,936,0,60,0,5.076923076923077,True
+Pressure,seed_27,prev,1.0,1,936,0,60,1,5.264957264957265,True
+Pressure,seed_27,ML (universal v2),1.0,1,936,0,60,0,5.076923076923077,True
+Pressure,seed_27,ML (trained incl. pressure type),1.0,1,936,0,60,0,5.119658119658119,True
+Pressure,seed_27,perfect next,1.0,0,936,0,60,1,5.0256410256410255,True
+Pressure,seed_28,first-fit,1.0,0,896,2,60,0,5.428571428571429,False
+Pressure,seed_28,best-fit,1.0,3,896,1,60,0,5.473214285714286,False
+Pressure,seed_28,prev,1.0,2,896,1,60,0,5.383928571428571,False
+Pressure,seed_28,ML (universal v2),1.0,2,896,1,60,0,5.383928571428571,False
+Pressure,seed_28,ML (trained incl. pressure type),1.0,2,896,1,60,0,5.383928571428571,False
+Pressure,seed_28,perfect next,1.0,2,896,1,60,0,5.383928571428571,False
+Pressure,seed_28,first-fit,1.0,0,896,2,60,0,5.428571428571429,True
+Pressure,seed_28,best-fit,1.0,1,896,1,60,3,5.428571428571429,True
+Pressure,seed_28,prev,1.0,1,896,1,60,1,5.383928571428571,True
+Pressure,seed_28,ML (universal v2),1.0,2,896,1,60,0,5.383928571428571,True
+Pressure,seed_28,ML (trained incl. pressure type),1.0,0,896,1,60,1,5.383928571428571,True
+Pressure,seed_28,perfect next,1.0,0,896,1,60,1,5.383928571428571,True
+Pressure,seed_29,first-fit,1.0,4,864,3,60,0,5.75,False
+Pressure,seed_29,best-fit,1.0,4,864,4,60,0,5.527777777777778,False
+Pressure,seed_29,prev,1.0,4,864,3,60,0,5.5,False
+Pressure,seed_29,ML (universal v2),1.0,4,864,3,60,0,5.481481481481482,False
+Pressure,seed_29,ML (trained incl. pressure type),1.0,4,864,3,60,0,5.564814814814815,False
+Pressure,seed_29,perfect next,1.0,4,864,3,60,0,5.564814814814815,False
+Pressure,seed_29,first-fit,1.0,1,864,3,60,1,5.75,True
+Pressure,seed_29,best-fit,1.0,2,864,4,60,2,5.703703703703703,True
+Pressure,seed_29,prev,1.0,1,864,3,60,1,5.62037037037037,True
+Pressure,seed_29,ML (universal v2),1.0,4,864,3,60,0,5.481481481481482,True
+Pressure,seed_29,ML (trained incl. pressure type),1.0,1,864,3,60,1,5.537037037037037,True
+Pressure,seed_29,perfect next,1.0,0,864,3,60,2,5.62962962962963,True
+Pressure,seed_30,first-fit,1.0,1,816,0,60,0,5.588235294117647,False
+Pressure,seed_30,best-fit,1.0,6,816,0,60,0,5.715686274509804,False
+Pressure,seed_30,prev,1.0,1,816,1,60,0,5.529411764705882,False
+Pressure,seed_30,ML (universal v2),1.0,6,816,1,60,0,5.617647058823529,False
+Pressure,seed_30,ML (trained incl. pressure type),1.0,6,816,1,60,0,5.450980392156863,False
+Pressure,seed_30,perfect next,1.0,1,816,1,60,0,5.431372549019608,False
+Pressure,seed_30,first-fit,1.0,1,816,0,60,0,5.588235294117647,True
+Pressure,seed_30,best-fit,1.0,1,816,0,60,1,5.882352941176471,True
+Pressure,seed_30,prev,1.0,1,816,1,60,0,5.529411764705882,True
+Pressure,seed_30,ML (universal v2),1.0,6,816,1,60,0,5.617647058823529,True
+Pressure,seed_30,ML (trained incl. pressure type),1.0,6,816,1,60,0,5.450980392156863,True
+Pressure,seed_30,perfect next,1.0,0,816,1,60,1,5.431372549019608,True
+Pressure,seed_31,first-fit,1.0,7,888,1,60,0,5.117117117117117,False
+Pressure,seed_31,best-fit,1.0,5,888,1,60,0,5.693693693693693,False
+Pressure,seed_31,prev,1.0,5,888,1,60,0,5.612612612612613,False
+Pressure,seed_31,ML (universal v2),1.0,8,888,1,60,0,5.594594594594595,False
+Pressure,seed_31,ML (trained incl. pressure type),1.0,11,888,1,60,0,5.63063063063063,False
+Pressure,seed_31,perfect next,1.0,1,888,1,60,0,5.675675675675675,False
+Pressure,seed_31,first-fit,1.0,3,888,1,60,3,5.171171171171171,True
+Pressure,seed_31,best-fit,1.0,1,888,1,60,2,5.594594594594595,True
+Pressure,seed_31,prev,1.0,3,888,1,60,3,5.5675675675675675,True
+Pressure,seed_31,ML (universal v2),1.0,8,888,1,60,0,5.594594594594595,True
+Pressure,seed_31,ML (trained incl. pressure type),1.0,4,888,1,60,3,5.486486486486487,True
+Pressure,seed_31,perfect next,1.0,0,888,1,60,1,5.486486486486487,True
+Pressure,seed_32,first-fit,1.0,5,896,0,60,0,5.6875,False
+Pressure,seed_32,best-fit,1.0,0,896,0,60,0,5.651785714285714,False
+Pressure,seed_32,prev,1.0,0,896,0,60,0,5.482142857142857,False
+Pressure,seed_32,ML (universal v2),1.0,0,896,0,60,0,5.482142857142857,False
+Pressure,seed_32,ML (trained incl. pressure type),1.0,0,896,0,60,0,5.482142857142857,False
+Pressure,seed_32,perfect next,1.0,0,896,0,60,0,5.482142857142857,False
+Pressure,seed_32,first-fit,1.0,1,896,0,60,1,5.6875,True
+Pressure,seed_32,best-fit,1.0,0,896,0,60,0,5.651785714285714,True
+Pressure,seed_32,prev,1.0,0,896,0,60,0,5.482142857142857,True
+Pressure,seed_32,ML (universal v2),1.0,0,896,0,60,0,5.482142857142857,True
+Pressure,seed_32,ML (trained incl. pressure type),1.0,0,896,0,60,0,5.482142857142857,True
+Pressure,seed_32,perfect next,1.0,0,896,0,60,0,5.482142857142857,True
+Pressure,seed_33,first-fit,1.0,4,912,0,60,0,5.2894736842105265,False
+Pressure,seed_33,best-fit,1.0,9,912,0,60,0,5.280701754385965,False
+Pressure,seed_33,prev,1.0,9,912,0,60,0,5.280701754385965,False
+Pressure,seed_33,ML (universal v2),1.0,4,912,0,60,0,5.12280701754386,False
+Pressure,seed_33,ML (trained incl. pressure type),1.0,9,912,0,60,0,5.298245614035087,False
+Pressure,seed_33,perfect next,1.0,9,912,0,60,0,5.298245614035087,False
+Pressure,seed_33,first-fit,1.0,2,912,0,60,4,5.175438596491228,True
+Pressure,seed_33,best-fit,1.0,1,912,0,60,3,5.2105263157894735,True
+Pressure,seed_33,prev,1.0,1,912,0,60,1,5.149122807017544,True
+Pressure,seed_33,ML (universal v2),1.0,4,912,0,60,0,5.12280701754386,True
+Pressure,seed_33,ML (trained incl. pressure type),1.0,0,912,0,60,1,5.359649122807017,True
+Pressure,seed_33,perfect next,1.0,0,912,0,60,1,5.149122807017544,True
+Pressure,seed_34,first-fit,1.0,1,920,0,60,0,5.6173913043478265,False
+Pressure,seed_34,best-fit,1.0,0,920,0,60,0,5.417391304347826,False
+Pressure,seed_34,prev,1.0,0,920,0,60,0,5.643478260869565,False
+Pressure,seed_34,ML (universal v2),1.0,2,920,0,60,0,5.478260869565218,False
+Pressure,seed_34,ML (trained incl. pressure type),1.0,1,920,0,60,0,5.6347826086956525,False
+Pressure,seed_34,perfect next,1.0,0,920,0,60,0,5.469565217391304,False
+Pressure,seed_34,first-fit,1.0,1,920,0,60,0,5.6173913043478265,True
+Pressure,seed_34,best-fit,1.0,0,920,0,60,0,5.417391304347826,True
+Pressure,seed_34,prev,1.0,0,920,0,60,0,5.643478260869565,True
+Pressure,seed_34,ML (universal v2),1.0,2,920,0,60,0,5.478260869565218,True
+Pressure,seed_34,ML (trained incl. pressure type),1.0,1,920,0,60,0,5.6347826086956525,True
+Pressure,seed_34,perfect next,1.0,0,920,0,60,0,5.469565217391304,True
+Pressure,seed_35,first-fit,1.0,0,864,0,60,0,5.361111111111111,False
+Pressure,seed_35,best-fit,1.0,0,864,0,60,0,5.212962962962963,False
+Pressure,seed_35,prev,1.0,0,864,0,60,0,5.083333333333333,False
+Pressure,seed_35,ML (universal v2),1.0,0,864,0,60,0,5.555555555555555,False
+Pressure,seed_35,ML (trained incl. pressure type),1.0,0,864,0,60,0,5.62962962962963,False
+Pressure,seed_35,perfect next,1.0,0,864,0,60,0,5.546296296296297,False
+Pressure,seed_35,first-fit,1.0,0,864,0,60,0,5.361111111111111,True
+Pressure,seed_35,best-fit,1.0,0,864,0,60,0,5.212962962962963,True
+Pressure,seed_35,prev,1.0,0,864,0,60,0,5.083333333333333,True
+Pressure,seed_35,ML (universal v2),1.0,0,864,0,60,0,5.555555555555555,True
+Pressure,seed_35,ML (trained incl. pressure type),1.0,0,864,0,60,0,5.62962962962963,True
+Pressure,seed_35,perfect next,1.0,0,864,0,60,0,5.546296296296297,True
+Pressure,seed_36,first-fit,1.0,5,888,3,60,0,4.927927927927928,False
+Pressure,seed_36,best-fit,1.0,5,888,3,60,0,5.603603603603603,False
+Pressure,seed_36,prev,1.0,5,888,3,60,0,5.7207207207207205,False
+Pressure,seed_36,ML (universal v2),1.0,5,888,3,60,0,5.36036036036036,False
+Pressure,seed_36,ML (trained incl. pressure type),1.0,5,888,3,60,0,5.621621621621622,False
+Pressure,seed_36,perfect next,1.0,5,888,3,60,0,5.621621621621622,False
+Pressure,seed_36,first-fit,1.0,3,888,3,60,1,5.009009009009009,True
+Pressure,seed_36,best-fit,1.0,2,888,3,60,1,5.603603603603603,True
+Pressure,seed_36,prev,1.0,2,888,3,60,1,5.648648648648648,True
+Pressure,seed_36,ML (universal v2),1.0,5,888,3,60,0,5.36036036036036,True
+Pressure,seed_36,ML (trained incl. pressure type),1.0,2,888,3,60,1,5.504504504504505,True
+Pressure,seed_36,perfect next,1.0,1,888,3,60,1,5.504504504504505,True
+Pressure,seed_37,first-fit,1.0,13,840,0,60,0,5.628571428571429,False
+Pressure,seed_37,best-fit,1.0,13,840,0,60,0,5.6,False
+Pressure,seed_37,prev,1.0,13,840,0,60,0,5.666666666666667,False
+Pressure,seed_37,ML (universal v2),1.0,13,840,0,60,0,5.695238095238095,False
+Pressure,seed_37,ML (trained incl. pressure type),1.0,13,840,0,60,0,5.666666666666667,False
+Pressure,seed_37,perfect next,1.0,13,840,0,60,0,5.666666666666667,False
+Pressure,seed_37,first-fit,1.0,2,840,0,60,2,5.466666666666667,True
+Pressure,seed_37,best-fit,1.0,2,840,0,60,3,5.742857142857143,True
+Pressure,seed_37,prev,1.0,3,840,0,60,3,5.123809523809523,True
+Pressure,seed_37,ML (universal v2),1.0,9,840,0,60,1,5.780952380952381,True
+Pressure,seed_37,ML (trained incl. pressure type),1.0,2,840,0,60,1,5.904761904761905,True
+Pressure,seed_37,perfect next,1.0,0,840,0,60,2,5.485714285714286,True
+Pressure,seed_38,first-fit,1.0,0,880,4,60,0,4.8090909090909095,False
+Pressure,seed_38,best-fit,1.0,0,880,4,60,0,5.027272727272727,False
+Pressure,seed_38,prev,1.0,1,880,4,60,0,5.109090909090909,False
+Pressure,seed_38,ML (universal v2),1.0,1,880,4,60,0,5.0181818181818185,False
+Pressure,seed_38,ML (trained incl. pressure type),1.0,1,880,4,60,0,4.872727272727273,False
+Pressure,seed_38,perfect next,1.0,2,880,4,60,0,4.927272727272728,False
+Pressure,seed_38,first-fit,1.0,0,880,4,60,0,4.8090909090909095,True
+Pressure,seed_38,best-fit,1.0,0,880,4,60,0,5.027272727272727,True
+Pressure,seed_38,prev,1.0,1,880,4,60,1,4.945454545454545,True
+Pressure,seed_38,ML (universal v2),1.0,1,880,4,60,0,5.0181818181818185,True
+Pressure,seed_38,ML (trained incl. pressure type),1.0,1,880,4,60,0,4.872727272727273,True
+Pressure,seed_38,perfect next,1.0,0,880,4,60,2,4.954545454545454,True
+Pressure,seed_39,first-fit,1.0,0,880,0,60,0,5.081818181818182,False
+Pressure,seed_39,best-fit,1.0,0,880,0,60,0,5.2,False
+Pressure,seed_39,prev,1.0,0,880,0,60,0,5.472727272727273,False
+Pressure,seed_39,ML (universal v2),1.0,0,880,0,60,0,5.490909090909091,False
+Pressure,seed_39,ML (trained incl. pressure type),1.0,1,880,0,60,0,5.045454545454546,False
+Pressure,seed_39,perfect next,1.0,1,880,0,60,0,5.045454545454546,False
+Pressure,seed_39,first-fit,1.0,0,880,0,60,0,5.081818181818182,True
+Pressure,seed_39,best-fit,1.0,0,880,0,60,0,5.2,True
+Pressure,seed_39,prev,1.0,0,880,0,60,0,5.472727272727273,True
+Pressure,seed_39,ML (universal v2),1.0,0,880,0,60,0,5.490909090909091,True
+Pressure,seed_39,ML (trained incl. pressure type),1.0,0,880,0,60,1,5.045454545454546,True
+Pressure,seed_39,perfect next,1.0,0,880,0,60,1,5.045454545454546,True
+Pressure,seed_40,first-fit,1.0,10,896,0,60,0,4.883928571428571,False
+Pressure,seed_40,best-fit,1.0,8,896,0,60,0,4.839285714285714,False
+Pressure,seed_40,prev,1.0,6,896,0,60,0,4.875,False
+Pressure,seed_40,ML (universal v2),1.0,6,896,0,60,0,4.875,False
+Pressure,seed_40,ML (trained incl. pressure type),1.0,8,896,0,60,0,4.758928571428571,False
+Pressure,seed_40,perfect next,1.0,0,896,0,60,0,4.642857142857143,False
+Pressure,seed_40,first-fit,1.0,1,896,0,60,1,4.982142857142857,True
+Pressure,seed_40,best-fit,1.0,1,896,0,60,1,4.9375,True
+Pressure,seed_40,prev,1.0,1,896,0,60,1,4.991071428571429,True
+Pressure,seed_40,ML (universal v2),1.0,6,896,0,60,0,4.875,True
+Pressure,seed_40,ML (trained incl. pressure type),1.0,1,896,0,60,1,4.857142857142857,True
+Pressure,seed_40,perfect next,1.0,0,896,0,60,0,4.642857142857143,True

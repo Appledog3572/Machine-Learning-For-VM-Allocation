@@ -30,6 +30,8 @@ CloudSim 高負載比例：Stress-Ramp 只有通用模型降到 0，其餘負載
 
 已知限制：遇到訓練時完全沒看過的負載型態，表現大多只接近「沿用上一格」（留一類測試，TECHNICAL.md 15.3）。
 
+放置效果的整體結論（第 16、17 節）：預測準確度明顯勝過上一格，但在「只做初始放置」的規則下，只有負載有前兆時才轉成更好的放置；一般負載下與 first-fit、best-fit 相近。加入遷移後完美預測仍有很大空間，只看過去一小時的模型取不到。Alelyani 的省電效果來自集中放置，其分類器的作用是降低超載；與我們的一小時最高值預測合併時超載最少。
+
 ## 資料夾內容
 
 | 路徑 | 內容 |
@@ -41,6 +43,10 @@ CloudSim 高負載比例：Stress-Ramp 只有通用模型降到 0，其餘負載
 | `make_team_comparison.py`、`plot_team_comparison.py` | 與同學 multiscale 的全組比較 → `c_compare/` |
 | `make_chart_predictions.py`、`make_rf_comparison.py`、`plot_charts.py`、`plot_rf.py`、`plot_univ.py` | 同學三張圖格式的比較 → `c_charts/` |
 | `make_azure_subset.py` | 下載並抽取 Azure V2 子集 |
+| `univ_peak.py` | 「一小時最高值」通用模型（TECHNICAL.md 第 16 節） |
+| `sim_py.py`、`mig_py.py` | 放置規則的 Python 複本（與 CloudSim 逐筆一致）；可開啟遷移的版本 |
+| `make_pressure_cases.py`、`placement_study.py`、`plot_placement_study.py` | 加壓測資、上限分析、取捨曲線、遷移實驗 → `placement_study/` |
+| `alelyani_repro/` | Alelyani (2026) 改編重現：分類器、整合模擬（耗電、SLA）、消融實驗（第 17 節） |
 | `c_charts/`、`c_compare/` | 預測檔、MAE、模擬摘要（`sim_summary.csv`）與圖 |
 | `outputs/`、`outputs12/`、`outputs_ablation_*/` | 各次訓練的調參紀錄與結果（不含大檔） |
 | `logs/` | 訓練過程紀錄 |

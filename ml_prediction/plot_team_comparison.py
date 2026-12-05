@@ -21,12 +21,13 @@ import pandas as pd
 from plots import setup_fonts, INK, INK2, GRID
 
 # 參考調色盤（依固定順序指派，顏色跟著方法走）
-COL = {"load-prev": "#eb6834", "ml-multiscale": "#1baf7a", "ml-ours-delta": "#eda100", "ml-ours-level": "#2a78d6"}
+COL = {"load-prev": "#eb6834", "ml-multiscale": "#1baf7a", "ml-ours-delta": "#eda100", "ml-ours-level": "#2a78d6",
+       "ml-univ": "#e87ba4"}
 LAB = {"load-prev": "沿用上一格", "ml-multiscale": "同學 multiscale",
-       "ml-ours-delta": "我們 delta", "ml-ours-level": "我們 level"}
-METHODS = list(COL)
+       "ml-ours-delta": "我們 delta", "ml-ours-level": "我們 level", "ml-univ": "我們 通用模型"}
+METHODS = list(COL)   # 沒有模擬結果的方法會在 main() 裡自動略過
 MAE_KEY = {"load-prev": "load_prev", "ml-multiscale": "multiscale",
-           "ml-ours-delta": "ours_delta", "ml-ours-level": "ours_level"}
+           "ml-ours-delta": "ours_delta", "ml-ours-level": "ours_level", "ml-univ": "univ_ml"}
 GROUP_ZH = {"stress_ramp": "stress ramp\n（有前兆）", "stress_sudden": "stress sudden\n（突發）",
             "azure_peak_holdout": "Azure 尖峰留出\n（12 組）", "azure_v2_50vm": "Azure 50 台", "azure_v2_5vm": "Azure 5 台"}
 
@@ -52,10 +53,10 @@ def load_sim(base):
 
 def bar_group(ax, groups, values, ylabel, fmt):
     x = np.arange(len(groups))
-    w = 0.2
+    w = 0.8 / len(METHODS)
     for i, m in enumerate(METHODS):
         v = [values[g][m] for g in groups]
-        bars = ax.bar(x + (i - 1.5) * w, v, w * 0.92, color=COL[m], label=LAB[m])
+        bars = ax.bar(x + (i - (len(METHODS) - 1) / 2) * w, v, w * 0.92, color=COL[m], label=LAB[m])
         for b, val in zip(bars, v):
             ax.text(b.get_x() + b.get_width() / 2, max(val, 0), fmt(val), ha="center",
                     va="bottom", fontsize=8, color=INK)
@@ -73,6 +74,8 @@ def main():
     setup_fonts()
 
     s = load_sim(args.base)
+    global METHODS
+    METHODS = [m for m in METHODS if m in set(s.method)]
     s.to_csv(os.path.join(args.base, "sim_summary.csv"), index=False)
     agg = s.groupby(["group", "method"]).agg(high=("high_load_slots", "sum"), slots=("host_slots", "sum"),
                                              rejected=("rejected", "sum"), hosts=("avg_hosts_in_use", "mean"))
@@ -91,10 +94,10 @@ def main():
     # ---- 圖 1：高負載主機時段數
     groups = ["stress_ramp", "stress_sudden", "azure_peak_holdout"]
     vals = {g: {m: int(agg.loc[(g, m), "high"]) for m in METHODS} for g in groups}
-    fig, ax = plt.subplots(figsize=(7.6, 4))
+    fig, ax = plt.subplots(figsize=(9, 4))
     bar_group(ax, groups, vals, "超過 85% 的主機時段數（越少越好）", lambda v: f"{v}")
     ax.set_title("CloudSim Plus 模擬：高負載主機時段", color=INK, loc="left", fontsize=12)
-    ax.legend(frameon=False, ncol=4, loc="upper left", bbox_to_anchor=(0, -0.2), fontsize=9)
+    ax.legend(frameon=False, ncol=len(METHODS), loc="upper left", bbox_to_anchor=(0, -0.2), fontsize=9)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     fig.text(0.01, 0.01, "註：first-fit、best-fit 與「沿用上一格」結果相同；Azure 5 台、50 台各方法皆為 0。",
              fontsize=8.5, color=INK2)
@@ -105,10 +108,10 @@ def main():
     groups2 = ["azure_v2_5vm", "azure_v2_50vm", "azure_peak_holdout", "stress_ramp", "stress_sudden"]
     rel = {g: {m: (mae_g.loc[g, MAE_KEY[m]] / mae_g.loc[g, "load_prev"] - 1) * 100 for m in METHODS} for g in groups2}
     fig, ax = plt.subplots(figsize=(8.6, 4.2))
-    x = np.arange(len(groups2)); w = 0.26
-    for i, m in enumerate(METHODS[1:]):
+    x = np.arange(len(groups2)); ml = METHODS[1:]; w = 0.8 / len(ml)
+    for i, m in enumerate(ml):
         v = [rel[g][m] for g in groups2]
-        bars = ax.bar(x + (i - 1) * w, v, w * 0.92, color=COL[m], label=LAB[m])
+        bars = ax.bar(x + (i - (len(ml) - 1) / 2) * w, v, w * 0.92, color=COL[m], label=LAB[m])
         for b, val in zip(bars, v):
             ax.text(b.get_x() + b.get_width() / 2, val, f"{val:+.0f}%", ha="center",
                     va="bottom" if val >= 0 else "top", fontsize=8, color=INK)
@@ -117,7 +120,7 @@ def main():
     ax.grid(axis="x", visible=False)
     ax.set_ylabel("MAE 相對「沿用上一格」的變化（%）\n負值 = 比較準")
     ax.set_title("預測誤差（全執行期 MAE）", color=INK, loc="left", fontsize=12)
-    ax.legend(frameon=False, ncol=3, loc="upper left", bbox_to_anchor=(0, -0.2), fontsize=9)
+    ax.legend(frameon=False, ncol=len(ml), loc="upper left", bbox_to_anchor=(0, -0.2), fontsize=9)
     fig.tight_layout()
     fig.savefig(os.path.join(fig_dir, "mae_relative.png"), dpi=180)
     plt.close(fig)

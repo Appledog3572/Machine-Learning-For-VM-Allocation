@@ -1,0 +1,37 @@
+group,method,k,high,slots,rej,vms,mig,hosts,high_load_pct,reject_pct
+Pressure,perfect next,1.0,9,35504,37,2400,42,5.3285,0.0253,1.5417
+Pressure,prev (reactive),0.9,173,35504,37,2400,5,5.33,0.4873,1.5417
+Pressure,ML next (universal v2),0.9,163,35504,39,2400,0,5.3241,0.4591,1.625
+Pressure,ML peak 1h (universal),0.9,170,35504,37,2400,2,5.3365,0.4788,1.5417
+Pressure,ML next (trained incl. pressure type),0.9,186,35504,38,2400,1,5.3377,0.5239,1.5833
+Pressure,ML peak 1h (trained incl. pressure type),0.9,159,35504,38,2400,4,5.3342,0.4478,1.5833
+Pressure,prev (reactive),0.95,122,35504,38,2400,17,5.3311,0.3436,1.5833
+Pressure,ML next (universal v2),0.95,158,35504,39,2400,4,5.323,0.445,1.625
+Pressure,ML peak 1h (universal),0.95,120,35504,37,2400,30,5.3114,0.338,1.5417
+Pressure,ML next (trained incl. pressure type),0.95,142,35504,38,2400,10,5.3318,0.4,1.5833
+Pressure,ML peak 1h (trained incl. pressure type),0.95,68,35504,39,2400,27,5.3146,0.1915,1.625
+Pressure,prev (reactive),1.0,50,35504,38,2400,43,5.3342,0.1408,1.5833
+Pressure,ML next (universal v2),1.0,141,35504,39,2400,8,5.3342,0.3971,1.625
+Pressure,ML peak 1h (universal),1.0,45,35504,40,2400,108,5.3374,0.1267,1.6667
+Pressure,ML next (trained incl. pressure type),1.0,67,35504,39,2400,33,5.3366,0.1887,1.625
+Pressure,ML peak 1h (trained incl. pressure type),1.0,15,35504,43,2400,119,5.3346,0.0422,1.7917
+Pressure,prev (reactive),1.05,22,35504,39,2400,100,5.3456,0.062,1.625
+Pressure,ML next (universal v2),1.05,103,35504,38,2400,28,5.3191,0.2901,1.5833
+Pressure,ML peak 1h (universal),1.05,37,35504,41,2400,262,5.4113,0.1042,1.7083
+Pressure,ML next (trained incl. pressure type),1.05,19,35504,38,2400,80,5.306,0.0535,1.5833
+Pressure,ML peak 1h (trained incl. pressure type),1.05,11,35504,41,2400,254,5.3988,0.031,1.7083
+Pressure,prev (reactive),1.1,9,35504,39,2400,192,5.3923,0.0253,1.625
+Pressure,ML next (universal v2),1.1,69,35504,38,2400,86,5.3566,0.1943,1.5833
+Pressure,ML peak 1h (universal),1.1,10,35504,45,2400,444,5.4712,0.0282,1.875
+Pressure,ML next (trained incl. pressure type),1.1,15,35504,36,2400,165,5.3846,0.0422,1.5
+Pressure,ML peak 1h (trained incl. pressure type),1.1,14,35504,45,2400,394,5.4483,0.0394,1.875
+Pressure,prev (reactive),1.15,7,35504,46,2400,302,5.3386,0.0197,1.9167
+Pressure,ML next (universal v2),1.15,37,35504,44,2400,163,5.3308,0.1042,1.8333
+Pressure,ML peak 1h (universal),1.15,13,35504,50,2400,632,5.4697,0.0366,2.0833
+Pressure,ML next (trained incl. pressure type),1.15,7,35504,41,2400,266,5.3846,0.0197,1.7083
+Pressure,ML peak 1h (trained incl. pressure type),1.15,9,35504,48,2400,563,5.5265,0.0253,2.0
+Pressure,prev (reactive),1.2,7,35504,44,2400,447,5.4785,0.0197,1.8333
+Pressure,ML next (universal v2),1.2,24,35504,45,2400,304,5.3798,0.0676,1.875
+Pressure,ML peak 1h (universal),1.2,7,35504,53,2400,832,5.5364,0.0197,2.2083
+Pressure,ML next (trained incl. pressure type),1.2,14,35504,49,2400,406,5.4531,0.0394,2.0417
+Pressure,ML peak 1h (trained incl. pressure type),1.2,4,35504,58,2400,754,5.5765,0.0113,2.4167

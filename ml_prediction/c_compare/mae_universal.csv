@@ -1,0 +1,6 @@
+workload,ml_mae,previous_slot_mae,ml_improvement_percent
+azure_v2_5vm,8.847,12.617,29.88
+azure_v2_50vm,23.824,37.146,35.86
+azure_peak_holdout,174.308,182.034,4.24
+stress_ramp,7.475,13.617,45.11
+stress_sudden,9.833,13.668,28.06

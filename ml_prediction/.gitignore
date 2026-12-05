@@ -9,3 +9,7 @@ c_charts/sim/
 c_compare/sim/
 c_compare/sim_results.tgz
 __pycache__/
+# 可重新產生的模型與測資（placement_study.py train-press、make_pressure_cases.py）
+models/*_press.joblib
+placement_study/pressure_data/
+placement_study/pressure_train/
