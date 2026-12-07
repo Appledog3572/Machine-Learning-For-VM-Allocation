@@ -4,6 +4,7 @@ Writes work/verify/<n>/ (placements, moves, expected metrics) and jobs.tsv for j
 """
 import json
 import os
+import sys
 from concurrent.futures import ProcessPoolExecutor
 
 import pandas as pd
@@ -36,10 +37,14 @@ def one(arg):
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    s = pd.read_csv(os.path.join(M.HERE, "results", "test_summary.csv"))
-    cfgs = json.load(open(os.path.join(M.HERE, "results", "all_configs.json")))
     cases = M.test_cases("test2") + M.test_cases("test3")
-    args = [(n, row.method, cfgs[row.config], c) for n, row in enumerate(s.itertuples()) for c in cases]
+    if len(sys.argv) > 1:       # a json file {label: cfg}
+        ms = list(json.load(open(sys.argv[1])).items())
+    else:
+        s = pd.read_csv(os.path.join(M.HERE, "results", "test_summary.csv"))
+        cfgs = json.load(open(os.path.join(M.HERE, "results", "all_configs.json")))
+        ms = [(row.method, cfgs[row.config]) for row in s.itertuples()]
+    args = [(n, label, cfg, c) for n, (label, cfg) in enumerate(ms) for c in cases]
     with ProcessPoolExecutor(14) as ex:
         lines = list(ex.map(one, args, chunksize=4))
     open(os.path.join(OUT, "jobs.tsv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")

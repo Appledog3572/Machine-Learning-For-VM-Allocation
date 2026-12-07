@@ -87,6 +87,9 @@ def summarize(df, by=("method",)):
     n = df.groupby(keys).size()
     a = g.groupby(keys)[["high_pct", "high_ov10_pct", "high_ov25_pct"]].mean()
     t = df.groupby(keys)[["migrations", "gib", "rejected", "vms", "high"]].sum()
+    for col in ("energy_kwh", "cons_moves", "boots"):
+        if col in df:
+            a[col.replace("_kwh", "") + "_per_case"] = df.groupby(keys)[col].mean()
     a["mig_per_case"] = t.migrations / n
     a["gib_per_case"] = t.gib / n
     a["reject_pct"] = 100 * t.rejected / t.vms

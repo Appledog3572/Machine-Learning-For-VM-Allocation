@@ -22,6 +22,7 @@ THR = 0.85
 SCEN = os.path.join(REPO, "sim_migration", "testdata", "scenarios")
 TYPES = HM.MT.TYPES
 OVERHEADS = (0.1, 0.25)
+P_IDLE, P_MAX, SLOT_H = 93.7, 135.0, 5 / 60
 
 
 def test_cases(split, lo=0, hi=20):
@@ -82,7 +83,8 @@ class Case:
 
 def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
     """cfg keys: place (estimator, k), trig ('est' | 'risk' | 'off'), mest (estimator, k), level (trigger line),
-    tau, target_tau (risk model must also accept the migration target), pick ('est' | 'ram'), cooldown, max_moves.
+    tau, target_tau (risk model must also accept the migration target), pick ('est' | 'ram'), cooldown, max_moves,
+    cons (underload line for consolidation, None = off), cons_hosts (hosts emptied per slot, default 1).
     model: callable(list of (members, host_index), slot) -> risk in [0,1]."""
     c, x = case, case.ctx
     pk, pkk = cfg.get("place", ("pkc", 1.0))
@@ -93,6 +95,7 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
     trig, level = cfg.get("trig", "est"), cfg.get("level", THR)
     tau, ttau = cfg.get("tau", 0.2), cfg.get("target_tau")
     pick, cooldown, max_moves = cfg.get("pick", "est"), cfg.get("cooldown", 6), cfg.get("max_moves", 1)
+    cons, cons_hosts = cfg.get("cons"), cfg.get("cons_hosts", 1)
     H = [dict(id=h.host_id, i=i, cap=float(h.pes * h.mips_per_pe), pes=int(h.pes), free_pes=int(h.pes),
               free_ram=int(h.ram_mib), res=[]) for i, h in enumerate(x.hosts.itertuples())]
     first, last = int(c.start.min()), int(c.end.max())
@@ -100,7 +103,9 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
     for i in sorted(range(c.n), key=lambda i: c.start[i]):
         arrivals.setdefault(int(c.start[i]), []).append(i)
     last_move = {}
-    rejected = migrations = high = total = used = 0
+    rejected = migrations = high = total = used = cons_moves = cons_hosts_off = boots = 0
+    energy = 0.0
+    was_on = [False] * len(H)
     gib = 0.0
     high_ov = [0] * len(OVERHEADS)
     act = c.X
@@ -124,12 +129,12 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
     def risk(combos, s):
         return model(c, [([c.ids[v] for v in m], h) for m, h in combos], s)
 
-    def pick_target(v, s, exclude=None, guard=False):
+    def pick_target(v, s, exclude=None, guard=False, only=None):
         j = s - c.s0
         if nominal:
             best = None
             for h in H:
-                if h is exclude or not fits(h, v):
+                if h is exclude or not fits(h, v) or (only is not None and not only(h)):
                     continue
                 f = h["free_pes"]
                 if (best is None or (pk == "nom-best" and f < best["free_pes"])
@@ -140,7 +145,7 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
             return best, best
         cand, low, low_r = [], None, float("inf")
         for h in H:
-            if h is exclude or not fits(h, v):
+            if h is exclude or not fits(h, v) or (only is not None and not only(h)):
                 continue
             r = load(EP, h, j, extra=v) / h["cap"]
             cand.append((h, r))
@@ -207,6 +212,44 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
                         gib += c.ram[v] / 1024
                         if moves_out is not None:
                             moves_out.append((s, c.ids[v], h["id"], dst["id"]))
+        if cons is not None:
+            touched = {a for _, a, _ in moved} | {b for _, _, b in moved}
+
+            def triggers(h):
+                """Would this host fire the strategy's own overload rule? (no-migration strategies: prev > 85%)"""
+                if trig == "risk":
+                    return risk([(h["res"], h)], s)[0] > tau
+                return load(EM, h, j) / h["cap"] > (level if trig == "est" else THR)
+
+            occ = sorted((h for h in H if h["res"] and h["i"] not in touched), key=lambda h: load(EM, h, j))
+            done = 0
+            for src in occ:
+                if done >= cons_hosts or load(EM, src, j) / src["cap"] >= cons:
+                    break
+                vs = list(src["res"])
+                if any(s - last_move.get(r, -99) < cooldown or c.start[r] >= s for r in vs):
+                    continue
+                plan = []
+                for v in sorted(vs, key=lambda r: -EM[r, j]):
+                    dst, _ = pick_target(v, s, exclude=src, guard=ttau is not None,
+                                         only=lambda h: bool(h["res"]) and h is not src)
+                    if dst is None:
+                        break
+                    remove(src, v); add(dst, v); plan.append((v, dst))
+                    if triggers(dst):
+                        break
+                else:
+                    for v, dst in plan:
+                        last_move[v] = s
+                        moved.append((v, src["i"], dst["i"]))
+                        migrations += 1; cons_moves += 1
+                        gib += c.ram[v] / 1024
+                        if moves_out is not None:
+                            moves_out.append((s, c.ids[v], src["id"], dst["id"]))
+                    cons_hosts_off += 1; done += 1
+                    continue
+                for v, dst in reversed(plan):      # could not empty the host: undo
+                    remove(dst, v); add(src, v)
         extra = np.zeros(len(H))
         for v, a, b in moved:
             extra[a] += act[v, j]; extra[b] += act[v, j]
@@ -218,7 +261,13 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
             for n, alpha in enumerate(OVERHEADS):
                 high_ov[n] += d + alpha * extra[h["i"]] > THR * h["cap"]
             total += 1
-            used += bool(h["res"])
+            on = bool(h["res"])
+            used += on
+            boots += on and not was_on[h["i"]]
+            was_on[h["i"]] = on
+            if on:      # linear SPECpower model (HP ProLiant ML110 G5: 93.7 W idle, 135 W full), 5-minute slot
+                energy += (P_IDLE + (P_MAX - P_IDLE) * min(1.0, d / h["cap"])) * SLOT_H / 1000
     return dict(vms=c.n, rejected=rejected, migrations=migrations, host_slots=total, high=int(high),
                 high_ov10=int(high_ov[0]), high_ov25=int(high_ov[1]), gib=gib,
-                hosts=used / max(1, last - first))
+                hosts=used / max(1, last - first), energy_kwh=energy, cons_moves=cons_moves,
+                cons_hosts_off=cons_hosts_off, boots=boots)
