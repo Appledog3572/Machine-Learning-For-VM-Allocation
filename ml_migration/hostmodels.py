@@ -1,9 +1,8 @@
 """New host-risk models and VM-peak models.
 
-Training data (never test2/test3):
-  synthetic  6 types x 100 scenarios from the team generator, split 'train' (B stress pools of the train split)
-  azure/mixed  test1 seeds 0-9 only (azure_subset is not in git, so this is all the real data available here)
-Usage: python hostmodels.py scenarios | collect | train | dagger <model> | vm
+Training data: the team's train split (Azure days 0-2, 8 types x 50 scenarios, TECHNICAL.md 18.6); val and
+test1-3 are never used for fitting.
+Usage: python hostmodels.py collect | train | dagger <model> <tau> | vm
 """
 import os
 import sys
@@ -16,28 +15,14 @@ import numpy as np
 import pandas as pd
 
 import msim as M
-from grid import split_test1
 
 MT = M.HM.MT
 WORK = os.path.join(M.HERE, "work")
 MODELS = os.path.join(M.HERE, "models")
-SYN = ["pressure", "periodic", "steady", "bursty", "ramp", "sudden"]
-N_SYN = 100
 
 
 def train_cases():
-    syn = [("train", t, os.path.join(WORK, "train", t, f"seed_{s}")) for t in SYN for s in MT.seeds_for(t, "train", N_SYN)]
-    return syn + split_test1()[0]
-
-
-def make_scenarios():
-    class Src:                      # MT.Sources without Azure
-        split = "train"
-        days = (0, 3)
-        pools = {k: MT.b_stress_pool(k, MT.SPLITS["train"][2], MT.SPLITS["train"][3]) for k in ("ramp", "sudden")}
-    for t in SYN:
-        for s in MT.seeds_for(t, "train", N_SYN):
-            MT.make(t, s, os.path.join(WORK, "train", t, f"seed_{s}"), Src)
+    return M.test_cases("train")
 
 
 def rich(case, members, s, h):
@@ -223,11 +208,9 @@ def vm():
     os.makedirs(MODELS, exist_ok=True)
     cases = train_cases()
     parts = [_windows(f) for _, _, f in cases]
-    real = [p for p, c in zip(parts, cases) if c[0] != "train"]
-    parts += real * 4                                     # the little real data there is, weighted up
     W, y = np.vstack([p[0] for p in parts]), np.concatenate([p[1] for p in parts])
     F = vm_features(W)
-    out_cases = [c for s in ("test1", "test2", "test3") for c in M.test_cases(s)]
+    out_cases = [c for s in ("val", "test1", "test2", "test3") for c in M.test_cases(s)]
     for q in (0.5, 0.7, 0.9):
         m = lgb.train(dict(objective="quantile", alpha=q, learning_rate=0.05, num_leaves=63, min_data_in_leaf=100,
                            seed=7, verbosity=-1, num_threads=14), lgb.Dataset(F, y - W[:, -1]), 400)
@@ -247,9 +230,7 @@ def vm():
 
 if __name__ == "__main__":
     what = sys.argv[1]
-    if what == "scenarios":
-        make_scenarios()
-    elif what == "collect":
+    if what == "collect":
         collect(BEHAVIOUR, os.path.join(WORK, "host_rows.npy"))
     elif what == "train":
         train()

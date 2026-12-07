@@ -37,7 +37,7 @@ def one(arg):
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    cases = M.test_cases("test2") + M.test_cases("test3")
+    cases = [c for sp in ("test1", "test2", "test3") for c in M.test_cases(sp)]
     if len(sys.argv) > 1:       # a json file {label: cfg}
         ms = list(json.load(open(sys.argv[1])).items())
     else:

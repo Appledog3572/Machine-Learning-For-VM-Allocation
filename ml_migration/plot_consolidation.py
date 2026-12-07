@@ -11,7 +11,7 @@ d = pd.read_csv("results/consolidation_summary.csv")
 zh = {"first-fit": "first-fit", "first-fit + migration": "first-fit+遷移", "best-fit": "best-fit",
       "best-fit + migration": "best-fit+遷移", "worst-fit": "worst-fit", "worst-fit + migration": "worst-fit+遷移",
       "traditional load-prev + migration": "傳統(C基準)", "C final: ML placement + host RF": "C最終(ML)",
-      "rule-only max12 + migration": "純規則max12", "rule placement + LightGBM migration": "規則放置+LightGBM"}
+      "best rule-only (val)": "純規則最佳", "best new ML (val)": "新方法最佳"}
 order = ["off", "0.2", "0.3", "0.4", "0.5"]
 fig, ax = plt.subplots(figsize=(11, 6.5))
 cm = plt.get_cmap("tab10")
@@ -22,6 +22,6 @@ for i, (name, g) in enumerate(d.groupby("strategy", sort=False)):
     ax.scatter(g.energy_per_case.iloc[:1], g.high_pct.iloc[:1], color=cm(i), s=70, marker="s", edgecolor="k",
                label=zh[name])
 ax.set_xlabel("每場景耗電 kWh（越左越省）"); ax.set_ylabel("高負載 %（越低越好）")
-ax.set_title("低負載整併：方塊 = 不整併，點 = 整併門檻 0.2→0.5（test2+test3，320 場景）")
+ax.set_title("低負載整併：方塊 = 不整併，點 = 整併門檻 0.2→0.5（test1–3，480 場景）")
 ax.legend(fontsize=9, ncol=2); ax.grid(alpha=.3)
 plt.tight_layout(); plt.savefig("results/consolidation.png", dpi=130)

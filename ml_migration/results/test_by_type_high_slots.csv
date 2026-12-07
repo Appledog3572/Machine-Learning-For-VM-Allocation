@@ -1,10 +1,10 @@
 method,azure,bursty,mixed,periodic,pressure,ramp,steady,sudden
-traditional (team baseline),175,263,87,109,39,20,0,20
-team final: ML placement + host RF,98,61,47,16,24,13,0,16
-best rule-only,68,63,61,27,34,23,0,17
-"best rule-only, no migration",193,326,145,40,111,31,0,24
-best ML placement + rule migration (team VM model),72,56,47,26,35,11,0,14
-best rule placement + ML migration,58,47,55,26,19,11,0,16
-"best of team models, knobs retuned",91,65,49,23,40,12,0,13
-best new (this experiment),58,47,55,26,19,11,0,16
-"lowest overload on validation, any cost",64,66,37,33,18,4,0,14
+traditional (team baseline),231,411,127,165,67,25,0,27
+team final: ML placement + host RF,125,101,67,47,45,18,0,18
+best rule-only,144,330,83,38,97,18,0,26
+"best rule-only, no migration",245,520,132,220,175,29,0,36
+best ML placement + rule migration (team VM model),152,116,78,81,57,19,0,21
+best rule placement + ML migration,130,298,73,26,54,13,0,19
+"best of team models, knobs retuned",125,101,67,47,45,18,0,18
+best new (this experiment),107,92,71,39,37,11,0,23
+"lowest overload on validation, any cost",47,79,43,29,31,3,0,0

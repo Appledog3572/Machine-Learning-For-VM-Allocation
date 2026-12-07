@@ -1,7 +1,7 @@
 """Fairness check: sweep rule-based (no ML) estimators and the team's ML pieces over the same knobs.
 
-Validation = test1 without the azure/mixed seeds reserved for training new models (140 scenarios).
-Report     = test2 + test3 (320 scenarios), never used to pick anything.
+Validation = the team's val split (Azure day 3, 8 types x 12 = 96 scenarios, TECHNICAL.md 18.6).
+Report     = test1-3 (480 scenarios), never used to pick anything.
 """
 import json
 import os
@@ -10,12 +10,6 @@ import pandas as pd
 
 import msim as M
 import run as R
-
-
-def split_test1():
-    cases = M.test_cases("test1")
-    reserved = [c for i, c in enumerate(cases) if c[1] in ("azure", "mixed") and i % 20 < 10]
-    return reserved, [c for c in cases if c not in reserved]
 
 
 PLACE = ([("prev", k) for k in (1.0, 1.1, 1.2, 1.3, 1.45)] + [("max3", 1.0), ("max3", 1.15)] +
@@ -38,7 +32,7 @@ def methods():
 
 if __name__ == "__main__":
     os.makedirs(os.path.join(M.HERE, "results"), exist_ok=True)
-    _, val = split_test1()
+    val = M.test_cases("val")
     ms = methods()
     df = R.run(ms, val)
     s = R.summarize(df)

@@ -80,13 +80,16 @@ def run(methods, cases, jobs=14):
 def summarize(df, by=("method",)):
     """High-load % = per split and data type (sum high / sum host-slots), then averaged, as the team reports it."""
     keys = list(by)
-    g = df.groupby(keys + ["split", "type"])[["high", "high_ov10", "high_ov25", "host_slots", "migrations", "gib",
+    g = df.groupby(keys + [k for k in ("split", "type") if k not in keys])[["high", "high_ov10", "high_ov25", "host_slots", "migrations", "gib",
                                               "rejected", "vms"]].sum()
     for col in ("high", "high_ov10", "high_ov25"):
         g[col + "_pct"] = 100 * g[col] / g.host_slots
     n = df.groupby(keys).size()
     a = g.groupby(keys)[["high_pct", "high_ov10_pct", "high_ov25_pct"]].mean()
     t = df.groupby(keys)[["migrations", "gib", "rejected", "vms", "high"]].sum()
+    for col in ("slatah", "pdm", "slav"):
+        if col in df:
+            a[col] = df.groupby(keys)[col].mean()
     for col in ("energy_kwh", "cons_moves", "boots"):
         if col in df:
             a[col.replace("_kwh", "") + "_per_case"] = df.groupby(keys)[col].mean()

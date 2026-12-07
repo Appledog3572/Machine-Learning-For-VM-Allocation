@@ -1,19 +1,17 @@
-"""Classic bin-packing baselines vs. the other methods on test2+test3 (320 scenarios)."""
+"""Classic bin-packing baselines vs. the other methods on test1-3 (480 scenarios)."""
 import json, os
 import pandas as pd
 import msim as M, run as R
 from evaluate import RES, boot
+from consolidation import chosen
 def main():
     cfgs = json.load(open(os.path.join(RES, "all_configs.json")))
     ms = []
     for k in ("first", "best", "worst"):
         ms.append((f"{k}-fit, no migration", dict(place=(f"nom-{k}", 1.0), trig="off")))
         ms.append((f"{k}-fit + threshold migration", dict(place=(f"nom-{k}", 1.0), trig="est", mest=("prev", 1.0))))
-    ms.append(("traditional load-prev + migration", cfgs["prevx1.0 | rule prev>0.85"]))
-    ms.append(("C final: ML placement + host RF", cfgs["pkcx1.0 | hostRF tau=0.2"]))
-    ms.append(("rule-only max12 + migration", cfgs["max12x1.0 | rule prev>0.85"]))
-    ms.append(("rule placement + LightGBM migration", cfgs["rule-place | lgb22 tau=0.1 | min-RAM"]))
-    cases = M.test_cases("test2") + M.test_cases("test3")
+    ms += chosen(cfgs)
+    cases = [c for sp in ("test1", "test2", "test3") for c in M.test_cases(sp)]
     df = R.run(ms, cases)
     s = R.summarize(df).set_index("method").loc[[m for m, _ in ms]]
     wide = df.pivot_table(index=["split", "case", "type"], columns="method", values="high")

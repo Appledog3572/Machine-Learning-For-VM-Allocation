@@ -1,4 +1,4 @@
-"""Select on validation, report on test2+test3.
+"""Select on the team's val split (96 scenarios), report on test1-3 (480 scenarios), as in TECHNICAL.md 18.
 
 Matched cost: a config is eligible only if, on validation, it migrates no more often and rejects no more VMs
 (+0.05 pp) than the team's method (ML x1 placement + host RF, tau 0.2).
@@ -13,7 +13,6 @@ import pandas as pd
 
 import msim as M
 import run as R
-from grid import split_test1
 
 RES = os.path.join(M.HERE, "results")
 TEAM = "pkcx1.0 | hostRF tau=0.2"
@@ -31,7 +30,7 @@ def eligible(val, b):
 
 
 def search():
-    _, cases = split_test1()
+    cases = M.test_cases("val")
     cfgs = json.load(open(os.path.join(RES, "grid_configs.json")))
     val = pd.read_csv(os.path.join(RES, "grid_validation.csv"))
     b = budget(val)
@@ -117,7 +116,7 @@ def report():
             chosen[k] = e.iloc[0].method
     # unconstrained best, to show what extra cost buys
     chosen["lowest overload on validation, any cost"] = val.sort_values("high_pct").iloc[0].method
-    cases = M.test_cases("test2") + M.test_cases("test3")
+    cases = [c for sp in ("test1", "test2", "test3") for c in M.test_cases(sp)]
     ms = [(label, cfgs[m]) for label, m in chosen.items()]
     df = R.run(ms, cases)
     df.to_csv(os.path.join(RES, "test_cases.csv"), index=False)
@@ -134,6 +133,10 @@ def report():
     s.reset_index().to_csv(os.path.join(RES, "test_summary.csv"), index=False)
     pd.set_option("display.width", 250)
     print(s.round(4).to_string())
+    bys = R.summarize(df, by=("method", "split")).pivot(index="method", columns="split",
+                                                       values=["high_pct", "mig_per_case"]).loc[list(chosen)]
+    bys.to_csv(os.path.join(RES, "test_by_split.csv"))
+    print(bys.round(4).to_string())
     t = R.summarize(df.assign(split="t23"), by=("method", "type"))
     bt = df.groupby(["method", "type"]).high.sum().unstack().loc[list(chosen)]
     bt.to_csv(os.path.join(RES, "test_by_type_high_slots.csv"))

@@ -1,22 +1,25 @@
-budget: 0.779 migrations/scenario, reject <= 1.955%; best rule-only: max12x1.0 | rule prev>0.85
+budget: 1.146 migrations/scenario, reject <= 1.977%; best rule-only: max3x1.15 | rule trend>0.9
 -- models: best eligible
-                      method  high_pct  mig_per_case  reject_pct  gib_per_case
-  rule-place | lgb22 tau=0.1  0.074274      0.692857    1.952381      3.114286
- rule-place | dagger tau=0.1  0.075697      0.635714    1.940476      2.942857
-    rule-place | lgb tau=0.1  0.082070      0.650000    1.940476      3.185714
-rule-place | dagger tau=0.15  0.082821      0.535714    1.940476      2.642857
- rule-place | lgb22 tau=0.15  0.085681      0.564286    1.952381      2.671429
-   rule-place | q97 tau=0.88  0.086279      0.614286    1.940476      3.000000
+                    method  high_pct  mig_per_case  reject_pct  gib_per_case
+  pkc-place | lgb tau=0.15  0.090342      1.125000    1.909722      5.395833
+ pkc-place | lgb22 tau=0.2  0.095026      1.062500    1.909722      4.979167
+   pkc-place | lgb tau=0.2  0.098532      1.031250    1.892361      5.062500
+pkc-place | dagger tau=0.2  0.098589      0.979167    1.909722      4.645833
+   pkc-place | mlp tau=0.3  0.100918      0.958333    1.927083      4.833333
+  pkc-place | q97 tau=0.88  0.100920      1.135417    1.892361      5.500000
 -- rules: best eligible
-                                          method  high_pct  mig_per_case  reject_pct  gib_per_case
-            rule-place | lgb22 tau=0.1 | min-RAM  0.074274      0.685714    1.952381      3.057143
-rule-place | lgb22 tau=0.1 | min-RAM target<=0.3  0.074274      0.685714    1.952381      3.057143
-          rule-place | lgb22 tau=0.1 | cooldown3  0.074274      0.692857    1.952381      3.114286
-        rule-place | lgb22 tau=0.1 | target<=0.3  0.074274      0.692857    1.952381      3.114286
-        rule-place | lgb22 tau=0.1 | target<=0.6  0.074274      0.692857    1.952381      3.114286
-        rule-place | lgb22 tau=0.1 | target<=0.1  0.074981      0.692857    1.952381      3.114286
+                                        method  high_pct  mig_per_case  reject_pct  gib_per_case
+             pkc-place | lgb tau=0.15 | 2moves  0.090342         1.125    1.909722      5.395833
+          pkc-place | lgb tau=0.15 | cooldown3  0.090342         1.125    1.909722      5.395833
+            pkc-place | lgb tau=0.15 | min-RAM  0.090342         1.125    1.909722      5.333333
+pkc-place | lgb tau=0.15 | min-RAM target<=0.3  0.090342         1.125    1.909722      5.333333
+        pkc-place | lgb tau=0.15 | target<=0.3  0.090342         1.125    1.909722      5.395833
+        pkc-place | lgb tau=0.15 | target<=0.6  0.090342         1.125    1.909722      5.395833
 -- placement: best eligible
-                     method  high_pct  mig_per_case  reject_pct  gib_per_case
- vmq70x1.0 | rule prev>0.85  0.085795      0.385714    1.952381      2.028571
-vmq70x0.95 | rule prev>0.85  0.119930      0.592857    1.892857      2.957143
-vmq50x0.95 | rule prev>0.85  0.123530      0.714286    1.940476      3.000000
+                                                 method  high_pct  mig_per_case  reject_pct  gib_per_case
+   pkc-place | lgb tau=0.15 | 2moves || place vmq50x1.0  0.087886      1.104167    1.944444      4.687500
+pkc-place | lgb tau=0.15 | cooldown3 || place vmq50x1.0  0.089047      1.093750    1.961806      4.604167
+            pkc-place | lgb tau=0.15 || place vmq50x1.0  0.089047      1.093750    1.961806      4.604167
+                             vmq50x1.0 | rule prev>0.85  0.105502      0.802083    1.961806      3.750000
+                            vmq70x0.95 | rule prev>0.85  0.121872      1.000000    1.927083      4.166667
+                            vmq50x0.95 | rule prev>0.85  0.145086      1.114583    1.909722      4.604167
