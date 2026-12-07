@@ -13,7 +13,7 @@ import pandas as pd
 import msim as M
 import run as R
 
-RES = os.path.join(M.HERE, "results")
+RES = M.RES
 LINES = (None, 0.2, 0.3, 0.4, 0.5)
 
 

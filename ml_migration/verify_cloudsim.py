@@ -12,7 +12,7 @@ import pandas as pd
 import msim as M
 import run as R
 
-OUT = os.path.join(M.HERE, "work", "verify")
+OUT = os.path.join(M.WORK, "verify")
 
 
 def one(arg):
@@ -41,8 +41,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:       # a json file {label: cfg}
         ms = list(json.load(open(sys.argv[1])).items())
     else:
-        s = pd.read_csv(os.path.join(M.HERE, "results", "test_summary.csv"))
-        cfgs = json.load(open(os.path.join(M.HERE, "results", "all_configs.json")))
+        s = pd.read_csv(os.path.join(M.RES, "test_summary.csv"))
+        cfgs = json.load(open(os.path.join(M.RES, "all_configs.json")))
         ms = [(row.method, cfgs[row.config]) for row in s.itertuples()]
     args = [(n, label, cfg, c) for n, (label, cfg) in enumerate(ms) for c in cases]
     with ProcessPoolExecutor(14) as ex:

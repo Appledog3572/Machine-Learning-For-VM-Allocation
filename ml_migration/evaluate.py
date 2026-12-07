@@ -14,7 +14,7 @@ import pandas as pd
 import msim as M
 import run as R
 
-RES = os.path.join(M.HERE, "results")
+RES = M.RES
 TEAM = "pkcx1.0 | hostRF tau=0.2"
 NEW = ["lgb22", "lgb", "q90", "q97", "mlp", "dagger"]
 
@@ -142,6 +142,8 @@ def report():
     bt.to_csv(os.path.join(RES, "test_by_type_high_slots.csv"))
     print(bt.to_string())
     # post-hoc curves on test: best overload reachable per migration budget, by family
+    if M.EXP:       # 383 configs x 2400 scenarios would take ~9 h; not needed for the extension
+        return
     allm = [(m, c) for m, c in cfgs.items()]
     cur = R.summarize(R.run(allm, cases))
     cur.to_csv(os.path.join(RES, "test_all_configs_posthoc.csv"), index=False)

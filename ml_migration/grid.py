@@ -31,11 +31,11 @@ def methods():
 
 
 if __name__ == "__main__":
-    os.makedirs(os.path.join(M.HERE, "results"), exist_ok=True)
+    os.makedirs(M.RES, exist_ok=True)
     val = M.test_cases("val")
     ms = methods()
     df = R.run(ms, val)
     s = R.summarize(df)
-    s.to_csv(os.path.join(M.HERE, "results", "grid_validation.csv"), index=False)
-    json.dump(dict(ms), open(os.path.join(M.HERE, "results", "grid_configs.json"), "w"))
+    s.to_csv(os.path.join(M.RES, "grid_validation.csv"), index=False)
+    json.dump(dict(ms), open(os.path.join(M.RES, "grid_configs.json"), "w"))
     print(len(ms), "configs x", len(val), "scenarios done")

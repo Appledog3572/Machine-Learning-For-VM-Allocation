@@ -15,7 +15,7 @@ import pandas as pd
 import msim as M
 import run as R
 
-RES = os.path.join(M.HERE, "results")
+RES = M.RES
 MIG = {"trig": "est", "mest": ["now", 1.0], "level": 0.85}
 CFGS = {}
 for p in ("fut12", "now"):

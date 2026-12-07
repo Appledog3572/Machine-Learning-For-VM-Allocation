@@ -17,8 +17,8 @@ import pandas as pd
 import msim as M
 
 MT = M.HM.MT
-WORK = os.path.join(M.HERE, "work")
-MODELS = os.path.join(M.HERE, "models")
+WORK = M.WORK
+MODELS = M.MODELS
 
 
 def train_cases():
@@ -118,7 +118,7 @@ def collect(policies, out):
         print(f"  {name:9s} rows {int((t == i).sum()):7d} overload {int(pos[t == i].sum()):6d}")
 
 
-def balanced(data, per_type=120_000, seed=42):
+def balanced(data, per_type=120_000 * M.SCALE, seed=42):
     rng = np.random.default_rng(seed)
     t = data[:, -1].astype(int)
     sel = []
@@ -179,7 +179,7 @@ def dagger(base, tau):
     extra = os.path.join(WORK, "host_rows_dagger.npy")
     collect([dict(place=("prev", 1.0), trig="risk", model=base, tau=tau),
              dict(place=("max12", 0.95), trig="risk", model=base, tau=tau)], extra)
-    X, r = balanced(np.vstack([np.load(os.path.join(WORK, "host_rows.npy")), np.load(extra)]), per_type=150_000)
+    X, r = balanced(np.vstack([np.load(os.path.join(WORK, "host_rows.npy")), np.load(extra)]), per_type=150_000 * M.SCALE)
     joblib.dump(fit_boost(X, r, "binary"), os.path.join(MODELS, "dagger"), compress=3)
     print("saved dagger", len(X))
 

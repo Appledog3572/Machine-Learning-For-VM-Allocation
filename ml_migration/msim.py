@@ -14,12 +14,23 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
-sys.path.insert(0, os.path.join(REPO, "ml_prediction"))
+# MSIM_EXP unset: the documented experiment (TECHNICAL.md 18; 500 Azure VMs, test1-3 = sim_migration/testdata).
+# MSIM_EXP=big: the 5000-VM extension (big.py). Everything lives under work/big/ (a copy of the team's ml_prediction
+# scripts with its own azure_subset, models and scenarios); results go to results_big/.
+EXP = os.environ.get("MSIM_EXP", "")
+if EXP:
+    BIG = os.path.join(HERE, "work", EXP)
+    MLP = os.path.join(BIG, "mlp")
+    WORK, MODELS, RES = os.path.join(BIG, "work"), os.path.join(BIG, "models"), os.path.join(HERE, "results_" + EXP)
+else:
+    MLP = os.path.join(REPO, "ml_prediction")
+    WORK, MODELS, RES = os.path.join(HERE, "work"), os.path.join(HERE, "models"), os.path.join(HERE, "results")
+sys.path.insert(0, MLP)
 import host_ml as HM  # noqa: E402  (team code: features, scenario types)
 
 warnings.filterwarnings("ignore")
 THR = 0.85
-SCEN = os.path.join(REPO, "sim_migration", "testdata", "scenarios")
+SCEN = os.path.join(MLP, "placement_study", "types") if EXP else os.path.join(REPO, "sim_migration", "testdata", "scenarios")
 TYPES = HM.MT.TYPES
 OVERHEADS = (0.1, 0.25)
 SLOT_H = 5 / 60
@@ -34,8 +45,11 @@ def power(u):
     return G5[i] + (G5[i + 1] - G5[i]) * (u - i)
 
 
-TYPES_DIR = os.path.join(REPO, "ml_prediction", "placement_study", "types")   # train / val scenarios (TECHNICAL.md 18.6)
-N_SPLIT = {"train": 50, "val": 12, "test1": 20, "test2": 20, "test3": 20}
+TYPES_DIR = os.path.join(MLP, "placement_study", "types")   # train / val scenarios (TECHNICAL.md 18.6)
+N_SPLIT = (dict(zip(("train", "val", "test1", "test2", "test3"),
+                    map(int, os.environ.get("MSIM_N", "250,60,100,100,100").split(",")))) if EXP else
+           {"train": 50, "val": 12, "test1": 20, "test2": 20, "test3": 20})
+SCALE = max(1, N_SPLIT["train"] // 50)     # training-row caps grow with the number of training scenarios
 
 
 def test_cases(split, lo=0, hi=None):
@@ -83,7 +97,7 @@ class Case:
             E = np.max(np.stack([P[:, k:k + X.shape[1]] for k in range(12)]), axis=0)
         elif kind.startswith("vmq"):       # new VM-peak models (hostmodels.py vm)
             split, typ, name = os.path.normpath(self.folder).split(os.sep)[-3:]
-            E = np.load(os.path.join(HERE, "work", kind, f"{split}_{typ}_{name}.npz"))["E"]
+            E = np.load(os.path.join(WORK, kind, f"{split}_{typ}_{name}.npz"))["E"]
         else:
             for j in range(12, X.shape[1]):
                 w = X[:, j - 12:j]

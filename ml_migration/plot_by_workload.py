@@ -2,6 +2,8 @@
 import matplotlib
 import numpy as np
 import pandas as pd
+import os
+RES = "results_" + os.environ["MSIM_EXP"] if os.environ.get("MSIM_EXP") else "results"
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -16,10 +18,10 @@ METHODS = [   # (method name in the results, legend label, colour)
 TYPES = [("azure", "Azure (scaled)"), ("periodic", "Periodic"), ("steady", "Steady"), ("ramp", "Stress-Ramp"),
          ("sudden", "Stress-Sudden"), ("bursty", "Bursty"), ("pressure", "Pressure"), ("mixed", "Mixed")]
 
-df = pd.concat([pd.read_csv("results/test_cases.csv"), pd.read_csv("results/oracle_cases.csv")])
+df = pd.concat([pd.read_csv(f"{RES}/test_cases.csv"), pd.read_csv(f"{RES}/oracle_cases.csv")])
 g = df.groupby(["method", "type", "split"])[["high", "host_slots"]].sum()
 ratio = (g.high / g.host_slots).groupby(["method", "type"]).mean()      # mean of the 3 test sets
-ratio.unstack().to_csv("results/by_workload_ratio.csv")
+ratio.unstack().to_csv(f"{RES}/by_workload_ratio.csv")
 
 plt.rcParams["font.family"] = "sans-serif"
 fig, ax = plt.subplots(figsize=(15, 7))
@@ -42,5 +44,5 @@ notes = ("load-ml = place by the team's ML-predicted 1-hour VM peak; VM-quantile
          "Python slot simulator, replayed in CloudSim Plus with identical results. Steady: no high-load slots.")
 fig.text(0.01, 0.005, notes, fontsize=9, color="#555", va="bottom")
 plt.tight_layout(rect=(0, 0.11, 1, 1))
-plt.savefig("results/by_workload.png", dpi=130)
+plt.savefig(f"{RES}/by_workload.png", dpi=130)
 print(ratio.unstack().loc[[m for m, _, _ in METHODS], [t for t, _ in TYPES]].round(5).to_string())

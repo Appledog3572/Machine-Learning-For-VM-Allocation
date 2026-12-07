@@ -17,15 +17,29 @@ _CASES, _MODELS = {}, {}
 def get_model(name):
     if name not in _MODELS:
         if name == "team_rf":
-            clf = joblib.load(os.path.join(M.REPO, "ml_prediction", "models", "host_ml_best.joblib"))
+            clf = joblib.load(os.path.join(M.MLP, "models", "host_ml_best.joblib"))
+            if not hasattr(clf, "estimators_"):    # host_ml.py select may pick another model family (extension runs)
+                _MODELS[name] = SkModel(clf)
+                return _MODELS[name]
             clf.n_jobs = 1
             trees = [(t.tree_.feature, t.tree_.threshold, t.tree_.children_left, t.tree_.children_right,
                       t.tree_.value[:, 0, 1] / t.tree_.value[:, 0, :].sum(1)) for t in clf.estimators_]
             _MODELS[name] = FastForest(trees)
         else:
             import hostmodels
-            _MODELS[name] = hostmodels.load(os.path.join(M.HERE, "models", name))
+            _MODELS[name] = hostmodels.load(os.path.join(M.MODELS, name))
     return _MODELS[name]
+
+
+class SkModel:
+    """Any scikit-learn classifier on the team's 22 host features."""
+
+    def __init__(self, clf):
+        self.clf = clf
+
+    def __call__(self, case, combos, s):
+        F = np.asarray([case.ctx.feats(m, s, h["cap"], h["pes"]) for m, h in combos], dtype=float)
+        return self.clf.predict_proba(F)[:, 1]
 
 
 class FastForest:

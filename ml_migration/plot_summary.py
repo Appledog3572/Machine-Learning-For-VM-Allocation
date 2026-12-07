@@ -1,6 +1,8 @@
 import matplotlib
 import numpy as np
 import pandas as pd
+import os
+RES = "results_" + os.environ["MSIM_EXP"] if os.environ.get("MSIM_EXP") else "results"
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
@@ -22,17 +24,17 @@ fits = {"first-fit, no migration": "first-fit", "first-fit + threshold migration
         "best-fit, no migration": "best-fit", "best-fit + threshold migration": "best-fit+遷移",
         "worst-fit, no migration": "worst-fit", "worst-fit + threshold migration": "worst-fit+遷移"}
 
-bys = pd.read_csv("results/test_by_split.csv", header=[0, 1], index_col=0)
+bys = pd.read_csv(f"{RES}/test_by_split.csv", header=[0, 1], index_col=0)
 bys = bys[bys.index.isin(names)]            # drops "team models retuned" (same config as C final)
-ob = pd.read_csv("results/oracle_by_split.csv", header=[0, 1], index_col=0)
+ob = pd.read_csv(f"{RES}/oracle_by_split.csv", header=[0, 1], index_col=0)
 bys = pd.concat([bys, ob[ob.index.isin(oracle)]])
 names = {**names, **oracle}
 hp = bys["high_pct"].rename(index=names)
-s = pd.read_csv("results/test_summary.csv")
-o = pd.read_csv("results/oracle_summary.csv")
+s = pd.read_csv(f"{RES}/test_summary.csv")
+o = pd.read_csv(f"{RES}/oracle_summary.csv")
 s = pd.concat([s, o])
 s = s[s.method.isin(names)].assign(n=lambda d: d.method.map(names))
-b = pd.read_csv("results/baselines_summary.csv")
+b = pd.read_csv(f"{RES}/baselines_summary.csv")
 b = b[b.method.isin(fits)].assign(n=lambda d: d.method.map(fits))
 
 fig, ax = plt.subplots(1, 2, figsize=(15, 6))
@@ -52,4 +54,4 @@ ax[1].set_xscale("log"); ax[1].grid(alpha=.3)
 ax[1].xaxis.set_major_formatter(matplotlib.ticker.FormatStrFormatter("%g"))
 ax[1].set_xlabel("遷移次數/場景（對數軸；不遷移畫在 0.05）"); ax[1].set_ylabel("高負載 %")
 ax[1].set_title("成本 vs 效果（test1–3 合計 480 場景；三角形 = 經典放置）")
-plt.tight_layout(); plt.savefig("results/summary.png", dpi=130)
+plt.tight_layout(); plt.savefig(f"{RES}/summary.png", dpi=130)

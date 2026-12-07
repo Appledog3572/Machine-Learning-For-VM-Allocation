@@ -17,7 +17,7 @@ import pandas as pd
 
 import msim as M
 
-MLP = os.path.join(M.REPO, "ml_prediction")
+MLP = M.MLP
 PY = sys.executable
 
 
@@ -66,7 +66,8 @@ def _pred(folder):
 
 
 def preds():
-    folders = [c[2] for sp in ("train", "val") for c in M.test_cases(sp)]
+    splits = ("train", "val", "test1", "test2", "test3") if M.EXP else ("train", "val")
+    folders = [c[2] for sp in splits for c in M.test_cases(sp)]
     with ProcessPoolExecutor(14) as ex:
         print(sum(ex.map(_pred, folders, chunksize=4)), "prediction rows in", len(folders), "scenarios")
 
