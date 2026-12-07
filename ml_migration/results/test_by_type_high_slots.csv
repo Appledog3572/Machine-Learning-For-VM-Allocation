@@ -7,4 +7,4 @@ best ML placement + rule migration (team VM model),152,116,78,81,57,19,0,21
 best rule placement + ML migration,130,298,73,26,54,13,0,19
 "best of team models, knobs retuned",125,101,67,47,45,18,0,18
 best new (this experiment),107,92,71,39,37,11,0,23
-"lowest overload on validation, any cost",47,79,43,29,31,3,0,0
+"no migration limit (lowest on validation)",47,79,43,29,31,3,0,0

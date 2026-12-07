@@ -8,5 +8,5 @@ cp java/VerifyMain.java work/jv/src/main/java/vmalloc/
 patch work/jv/src/main/java/vmalloc/Migrator.java java/Migrator.patch
 javac -d work/jv/classes -cp "../sim_migration/target/dependency/*" work/jv/src/main/java/vmalloc/*.java
 py -3.13 verify_cloudsim.py
-java -cp "work/jv/classes;../sim_migration/target/dependency/*" vmalloc.VerifyMain work/verify/jobs.tsv
+java -cp "work/jv/classes;../sim_migration/target/dependency/*" vmalloc.VerifyMain work/verify/jobs.tsv 2>&1 | grep -a VERIFY   # CloudSim logs are GBs
 ```

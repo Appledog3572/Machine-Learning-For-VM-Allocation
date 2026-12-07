@@ -115,7 +115,7 @@ def report():
         if len(e):
             chosen[k] = e.iloc[0].method
     # unconstrained best, to show what extra cost buys
-    chosen["lowest overload on validation, any cost"] = val.sort_values("high_pct").iloc[0].method
+    chosen["no migration limit (lowest on validation)"] = val.sort_values("high_pct").iloc[0].method
     cases = [c for sp in ("test1", "test2", "test3") for c in M.test_cases(sp)]
     ms = [(label, cfgs[m]) for label, m in chosen.items()]
     df = R.run(ms, cases)

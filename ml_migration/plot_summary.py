@@ -16,15 +16,21 @@ names = {"traditional (team baseline)": "傳統(C基準)",
          "best ML placement + rule migration (team VM model)": "C的ML放置+規則遷移",
          "best rule placement + ML migration": "規則放置+新LightGBM遷移",
          "best new (this experiment)": "新方法最佳(val)",
-         "lowest overload on validation, any cost": "不限成本最低"}
+         "no migration limit (lowest on validation)": "不限遷移次數(val最低)"}
+oracle = {"oracle fut12 placement + oracle migration": "oracle:預知未來(參考)"}
 fits = {"first-fit, no migration": "first-fit", "first-fit + threshold migration": "first-fit+遷移",
         "best-fit, no migration": "best-fit", "best-fit + threshold migration": "best-fit+遷移",
         "worst-fit, no migration": "worst-fit", "worst-fit + threshold migration": "worst-fit+遷移"}
 
 bys = pd.read_csv("results/test_by_split.csv", header=[0, 1], index_col=0)
 bys = bys[bys.index.isin(names)]            # drops "team models retuned" (same config as C final)
+ob = pd.read_csv("results/oracle_by_split.csv", header=[0, 1], index_col=0)
+bys = pd.concat([bys, ob[ob.index.isin(oracle)]])
+names = {**names, **oracle}
 hp = bys["high_pct"].rename(index=names)
 s = pd.read_csv("results/test_summary.csv")
+o = pd.read_csv("results/oracle_summary.csv")
+s = pd.concat([s, o])
 s = s[s.method.isin(names)].assign(n=lambda d: d.method.map(names))
 b = pd.read_csv("results/baselines_summary.csv")
 b = b[b.method.isin(fits)].assign(n=lambda d: d.method.map(fits))

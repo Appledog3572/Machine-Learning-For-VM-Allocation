@@ -32,7 +32,8 @@
 | 純規則，不遷移 | 前 3 格最大值 ×1.15 | 無 | 否 |
 | 規則放置 + 新 ML 遷移 | 前 3 格最大值 ×1.15 | 新 LightGBM host 模型 >0.3 | 僅遷移 |
 | **新方法最佳（val 選出）** | 新 LightGBM VM 峰值分位數模型（q50）×1 | 新 LightGBM host 模型 >0.15，每格最多 2 輪 | 是 |
-| 不限成本最低（參考） | C 的 VM 模型 ×1.1 | 主機上一格 >70% | 僅放置 |
+| 不限遷移次數（val 最低） | C 的 VM 模型 ×1.1 | 主機上一格 >70% | 僅放置 |
+| oracle（參考，不可實現） | VM 未來 1 小時的**實際**峰值 | 本格**實際**負載 >85% | — |
 | first / best / worst-fit | 不估計，只看空閒 PE | 不遷移 / 上一格 >85% | 否 |
 
 「C 的模型重新調參」在 val 上選回 C 原設定（τ=0.2），與 C 最終法相同。
@@ -51,7 +52,8 @@
 | 純規則，不遷移 | 0.311 | 0.342 | 0.301 | 0.318 | 0 | 1.91 | 5.43 | +936 [+785,+1093] |
 | 規則放置 + 新 ML 遷移 | 0.121 | 0.178 | 0.133 | 0.144 | 0.97 | 1.93 | 5.44 | +192 [+100,+287] |
 | **新方法最佳** | **0.072** | 0.113 | 0.083 | **0.089** | 0.89 | 2.16 | 5.45 | −41 [−103,+18] |
-| 不限成本最低（參考） | 0.049 | 0.061 | 0.053 | 0.054 | 22.3 | 2.48 | 5.63 | −189 [−262,−121] |
+| 不限遷移次數（val 最低） | 0.049 | 0.061 | 0.053 | 0.054 | 22.3 | 2.48 | 5.63 | −189 [−262,−121] |
+| oracle（參考） | 0.038 | 0.031 | 0.028 | 0.032 | 0.23 | 2.17 | 5.46 | — |
 
 傳統與 C 最終法在 test1–3 的數字與 C 的文件完全一致。
 
@@ -59,7 +61,8 @@
 1. **ML 有實質貢獻。** 在同樣遷移成本下，最好的純規則比 C 最終法多 315 個高負載 host-slot（CI 不含 0，141 場變差、80 場變好）。舊版「規則與 ML 打平」來自舊切分（以 test1 挑選），在正確協定下不成立。規則參數也會過度貼合驗證集：純規則最佳在 val 上好，到 test 明顯退步。
 2. **兩個 ML 元件都有用。** 只換放置（C 的 ML 放置 + 規則遷移）比 C 最終法多 +103；只換遷移（規則放置 + 新 ML 遷移）比純規則最佳少 −123 [−185,−63]。
 3. **新方法最佳**比 C 最終法少 41 個高負載 slot、遷移少 12%，但 CI 含 0：test1 明顯較好，test2/3 打平；拒絕率高 0.06 pp。可說「不比 C 差、可能略好」，不能說顯著優於 C。
-4. 不限成本時，主機上一格 >70% 就遷移可再壓低約 45%，代價是遷移變 22 倍。
+4. 不限遷移次數時（val 上高負載最低的設定），主機上一格 >70% 就遷移可再壓低約 45%，代價是遷移變 22 倍。這只是搜尋範圍內的最低，不是理論下限。
+5. **oracle**（`oracle.py`）用同一套規則，但放置用 VM 未來 1 小時的實際峰值、遷移看本格實際負載，代表「預測完全準確」時的參考：高負載 0.032%，只需 0.23 次遷移。它仍不是嚴格下限（受同一套規則限制：剛到的 VM 不搬、找不到 ≤85% 的目標等；periodic 型甚至略高於「不限遷移次數」），但顯示 C 最終法（0.099%）與新方法（0.089%）離完美預測還有約 3 倍空間，主要差在 azure、bursty、pressure、mixed。其他 oracle 變體（只預知本格、放寬冷卻與每格遷移數、不遷移）見 `results/oracle_summary.csv`。
 
 ## 5. 與經典放置演算法比較（`baselines.py`，test1–3，480 場景）
 first/best/worst-fit 依空閒 PE 放置（與 `sim/Policies.java` 同義），另附「上一格 >85% 遷移」版本。
@@ -100,9 +103,11 @@ worst-fit 的低高負載是多開約 1.2 台主機（+22%）、多耗電 17%、
 
 完整表格 `results/consolidation_summary.csv`，圖 `results/consolidation.png`、`results/summary.png`。
 
+依負載型別分組的高負載比例（格式同組員的 CloudSim 圖，長條 = test1/2/3 平均）：`results/by_workload.png`，數值 `results/by_workload_ratio.csv`。傳統與 C 最終法的數值與組員圖一致。
+
 ## 7. 正確性驗證
 - `check.py`：`msim.py` 重現 C 的四種方法，1920/1920 場景指標與每一次遷移完全相同。
-- `verify_cloudsim.py` + `java/`：把方法的放置與每次遷移（含整併）重放進 CloudSim Plus 的 live migration，35 組（§4 的 9 種方法、6 種經典放置、10 種策略 × 整併 0.2/0.4）× test1–3 480 場景，16800/16800 的拒絕數、主機時段、高負載數與遷移次數與 Python 模擬完全一致（`work/verify_redo.json`，執行方式見 `java/README.md`，參數檔用 `py -3.13 verify_cloudsim.py work/verify_redo.json`）。
+- `verify_cloudsim.py` + `java/`：把方法的放置與每次遷移（含整併）重放進 CloudSim Plus 的 live migration，35 組（§4 的 9 種方法、6 種經典放置、10 種策略 × 整併 0.2/0.4）× test1–3 480 場景，16800/16800；oracle 3 組 1440/1440； 的拒絕數、主機時段、高負載數與遷移次數與 Python 模擬完全一致（`work/verify_redo.json`，執行方式見 `java/README.md`，參數檔用 `py -3.13 verify_cloudsim.py work/verify_redo.json`）。
 
 ## 8. 嘗試過、未被選上的
 - host 模型：只用 22 特徵的 LightGBM、分位數 host 模型（q90/q97）、MLP、DAgger（以模型自己驅動遷移時走到的狀態重訓，120 萬筆）。
@@ -116,7 +121,7 @@ worst-fit 的低高負載是多開約 1.2 台主機（+22%）、多耗電 17%、
 - 只用了 Azure 500 台 VM（與 C 相同）。已另外抽好 5000 台（`ml_experiments/work/azure_v2/azure_subset_5000`），尚未使用。
 
 ## 檔案與重現
-`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py` 作圖。
+`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`oracle.py` 預知未來參考；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py`、`plot_by_workload.py` 作圖。
 
 ```
 py -3.13 prep_scenarios.py subset <azure_subset_5000>   # 或直接用既有 azure_subset
@@ -125,6 +130,6 @@ py -3.13 prep_scenarios.py make
 py -3.13 prep_scenarios.py preds
 py -3.13 hostmodels.py collect && py -3.13 hostmodels.py train && py -3.13 hostmodels.py dagger lgb 0.1 && py -3.13 hostmodels.py vm
 py -3.13 grid.py && py -3.13 evaluate.py search && py -3.13 evaluate.py report
-py -3.13 baselines.py && py -3.13 consolidation.py
-py -3.13 plot_summary.py && py -3.13 plot_consolidation.py
+py -3.13 baselines.py && py -3.13 consolidation.py && py -3.13 oracle.py
+py -3.13 plot_summary.py && py -3.13 plot_consolidation.py && py -3.13 plot_by_workload.py
 ```

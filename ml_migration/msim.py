@@ -66,7 +66,8 @@ class Case:
         self._est = {}
 
     def est(self, kind):
-        """Estimator matrix E[vm, slot - s0] (MIPS). Every value uses only slots < slot."""
+        """Estimator matrix E[vm, slot - s0] (MIPS). Every value uses only slots < slot, except the oracle
+        estimators 'now' and 'fut12' (oracle.py), which read the future on purpose."""
         if kind in self._est:
             return self._est[kind]
         X = self.X
@@ -75,6 +76,11 @@ class Case:
             p = pd.read_csv(os.path.join(self.folder, "pred_pkc100.csv"))
             idx = {v: i for i, v in enumerate(self.ids)}
             E[p.vm_id.map(idx).to_numpy(), p.target_time_slot.to_numpy() - self.s0] = p.predicted_cpu_mips.to_numpy()
+        elif kind == "now":    # ORACLE: the actual load of this very slot (reference only, uses the future)
+            E = X.copy()
+        elif kind == "fut12":  # ORACLE: the actual peak of this slot and the next 11 (what pkc tries to predict)
+            P = np.concatenate([X, np.zeros((X.shape[0], 11))], axis=1)
+            E = np.max(np.stack([P[:, k:k + X.shape[1]] for k in range(12)]), axis=0)
         elif kind.startswith("vmq"):       # new VM-peak models (hostmodels.py vm)
             split, typ, name = os.path.normpath(self.folder).split(os.sep)[-3:]
             E = np.load(os.path.join(HERE, "work", kind, f"{split}_{typ}_{name}.npz"))["E"]
