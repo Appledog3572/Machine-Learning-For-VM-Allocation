@@ -50,6 +50,7 @@ N_SPLIT = (dict(zip(("train", "val", "test1", "test2", "test3"),
                     map(int, os.environ.get("MSIM_N", "250,60,100,100,100").split(",")))) if EXP else
            {"train": 50, "val": 12, "test1": 20, "test2": 20, "test3": 20})
 SCALE = max(1, N_SPLIT["train"] // 50)     # training-row caps grow with the number of training scenarios
+JOBS = int(os.environ.get("MSIM_JOBS", "14"))   # worker processes / threads (lower = cooler laptop)
 
 
 def test_cases(split, lo=0, hi=None):

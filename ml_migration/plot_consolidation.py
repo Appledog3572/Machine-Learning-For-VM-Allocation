@@ -10,6 +10,7 @@ for f in ("Microsoft JhengHei", "Microsoft YaHei"):
         plt.rcParams["font.sans-serif"] = [f]; break
 plt.rcParams["axes.unicode_minus"] = False
 d = pd.read_csv(f"{RES}/consolidation_summary.csv")
+N_ALL = len(pd.read_csv(f"{RES}/consolidation_cases.csv", usecols=["split", "type", "case"]).drop_duplicates())
 zh = {"first-fit": "first-fit", "first-fit + migration": "first-fit+遷移", "best-fit": "best-fit",
       "best-fit + migration": "best-fit+遷移", "worst-fit": "worst-fit", "worst-fit + migration": "worst-fit+遷移",
       "traditional load-prev + migration": "傳統(C基準)", "C final: ML placement + host RF": "C最終(ML)",
@@ -24,6 +25,6 @@ for i, (name, g) in enumerate(d.groupby("strategy", sort=False)):
     ax.scatter(g.energy_per_case.iloc[:1], g.high_pct.iloc[:1], color=cm(i), s=70, marker="s", edgecolor="k",
                label=zh[name])
 ax.set_xlabel("每場景耗電 kWh（越左越省）"); ax.set_ylabel("高負載 %（越低越好）")
-ax.set_title("低負載整併：方塊 = 不整併，點 = 整併門檻 0.2→0.5（test1–3，480 場景）")
+ax.set_title(f"低負載整併：方塊 = 不整併，點 = 整併門檻 0.2→0.5（test1–3，{N_ALL} 場景）")
 ax.legend(fontsize=9, ncol=2); ax.grid(alpha=.3)
 plt.tight_layout(); plt.savefig(f"{RES}/consolidation.png", dpi=130)

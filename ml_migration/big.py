@@ -2,7 +2,7 @@
 
 Same protocol as TECHNICAL.md 18 (train = Azure days 0-2, val = day 3, test1/2/3 = days 4/5/6; selection on val only),
 but the Azure pool is 5000 VMs (make_azure_subset.py --vms 5000) instead of 500 and every split is 5x larger:
-train 250, val 60, test1-3 100 scenarios per type. Both the team's models (VM 1-hour peak GBDT, host RF) and the new
+train 250, val 60, test1-3 100 scenarios per type. Both the team's models (VM 1-hour peak GBDT, host classifier chosen by host_ml.py select) and the new
 models are retrained on the new train split with their own scripts; training-row caps are scaled by 5.
 
 Everything lives in work/big/ (mlp = copy of ml_prediction scripts + models, azure_subset, scenarios) and
@@ -25,7 +25,8 @@ SRC5000 = os.path.join(os.path.dirname(os.path.dirname(HERE)), "azure_v2", "azur
 PY = sys.executable
 N = ({"train": 4, "val": 2, "test1": 2, "test2": 2, "test3": 2} if EXP == "smoke" else
      {"train": 250, "val": 60, "test1": 100, "test2": 100, "test3": 100})
-ENV = dict(os.environ, MSIM_EXP=EXP, MSIM_N=",".join(map(str, N.values())), PYTHONIOENCODING="utf-8")
+JOBS = int(os.environ.get("MSIM_JOBS", "14"))
+ENV = dict(os.environ, MSIM_EXP=EXP, MSIM_JOBS=str(JOBS), MSIM_N=",".join(map(str, N.values())), PYTHONIOENCODING="utf-8")
 
 C_TRAIN = """
 import numpy as np, host_ml as H
@@ -33,7 +34,7 @@ orig = H.model_zoo
 def zoo():
     z = orig()
     for m in z.values():
-        if hasattr(m, "n_jobs"): m.n_jobs = 14
+        if hasattr(m, "n_jobs"): m.n_jobs = int(H.os.environ.get("MSIM_JOBS", "14"))
     return z
 H.model_zoo = zoo
 tr = np.load(H.os.path.join(H.OUT, "host_ml_train.npz"))["data"]
@@ -130,12 +131,14 @@ def main():
     sh("c_vm_model", [[PY, "train_peak_clean.py", "--gen", GEN, "--azure", "azure_subset"]],
        cwd=MLP)
     sh("preds", [[PY, "prep_scenarios.py", "preds"]])
-    sh("c_host_model", [[PY, "host_ml.py", "collect", "--split", "train", "--n", str(N["train"]), "--jobs", "14"],
-                        [PY, "host_ml.py", "collect", "--split", "val", "--n", str(N["val"]), "--jobs", "14"],
+    sh("c_host_model", [[PY, "host_ml.py", "collect", "--split", "train", "--n", str(N["train"]), "--jobs", str(JOBS)],
+                        [PY, "host_ml.py", "collect", "--split", "val", "--n", str(N["val"]), "--jobs", str(JOBS)],
                         [PY, "-c", C_TRAIN],
-                        [PY, "host_ml.py", "select", "--n", str(N["val"]), "--jobs", "14"]], cwd=MLP)
-    sh("new_models", [[PY, "hostmodels.py", "collect"], [PY, "hostmodels.py", "train"],
-                      [PY, "hostmodels.py", "dagger", "lgb", "0.1"], [PY, "hostmodels.py", "vm"]])
+                        [PY, "host_ml.py", "select", "--n", str(N["val"]), "--jobs", str(JOBS)]], cwd=MLP)
+    sh("new_collect", [[PY, "hostmodels.py", "collect"]])
+    sh("new_train", [[PY, "hostmodels.py", "train"]])
+    sh("new_dagger", [[PY, "hostmodels.py", "dagger", "lgb", "0.1"]])
+    sh("new_vm", [[PY, "hostmodels.py", "vm"]])
     sh("grid", [[PY, "grid.py"]])
     sh("search", [[PY, "evaluate.py", "search"]])
     sh("report", [[PY, "evaluate.py", "report"]])

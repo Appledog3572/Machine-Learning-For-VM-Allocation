@@ -45,7 +45,7 @@ if __name__ == "__main__":
         cfgs = json.load(open(os.path.join(M.RES, "all_configs.json")))
         ms = [(row.method, cfgs[row.config]) for row in s.itertuples()]
     args = [(n, label, cfg, c) for n, (label, cfg) in enumerate(ms) for c in cases]
-    with ProcessPoolExecutor(14) as ex:
+    with ProcessPoolExecutor(M.JOBS) as ex:
         lines = list(ex.map(one, args, chunksize=4))
     open(os.path.join(OUT, "jobs.tsv"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
     print(len(lines), "jobs written")

@@ -84,9 +84,9 @@ def _one(arg):
     return out
 
 
-def run(methods, cases, jobs=14):
+def run(methods, cases, jobs=None):
     """methods: list of (name, cfg)."""
-    with ProcessPoolExecutor(jobs) as ex:
+    with ProcessPoolExecutor(jobs or M.JOBS) as ex:
         res = [r for o in ex.map(_one, [(c, methods) for c in cases]) for r in o]
     return pd.DataFrame(res)
 

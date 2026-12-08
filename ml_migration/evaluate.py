@@ -1,7 +1,7 @@
 """Select on the team's val split (96 scenarios), report on test1-3 (480 scenarios), as in TECHNICAL.md 18.
 
 Matched cost: a config is eligible only if, on validation, it migrates no more often and rejects no more VMs
-(+0.05 pp) than the team's method (ML x1 placement + host RF, tau 0.2).
+(+0.05 pp) than the team's method (ML x1 placement + host classifier, tau 0.2; TECHNICAL.md 18.3 picks 0.2 on val).
 Usage: python evaluate.py search | report
 """
 import json

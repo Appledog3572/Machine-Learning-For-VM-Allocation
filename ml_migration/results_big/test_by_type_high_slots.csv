@@ -1,0 +1,10 @@
+method,azure,bursty,mixed,periodic,pressure,ramp,steady,sudden
+traditional (team baseline),744,1975,517,828,396,138,0,107
+team final: ML placement + host RF,549,465,279,196,275,66,0,96
+best rule-only,368,445,279,235,396,137,0,98
+"best rule-only, no migration",1126,568,541,352,1113,262,0,214
+best ML placement + rule migration (team VM model),578,507,350,423,393,130,0,98
+best rule placement + ML migration,341,374,228,193,251,67,0,96
+"best of team models, knobs retuned",549,465,279,196,275,66,0,96
+best new (this experiment),339,377,166,182,182,51,0,86
+no migration limit (lowest on validation),222,289,101,150,133,21,0,57

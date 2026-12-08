@@ -68,7 +68,7 @@ def _pred(folder):
 def preds():
     splits = ("train", "val", "test1", "test2", "test3") if M.EXP else ("train", "val")
     folders = [c[2] for sp in splits for c in M.test_cases(sp)]
-    with ProcessPoolExecutor(14) as ex:
+    with ProcessPoolExecutor(M.JOBS) as ex:
         print(sum(ex.map(_pred, folders, chunksize=4)), "prediction rows in", len(folders), "scenarios")
 
 

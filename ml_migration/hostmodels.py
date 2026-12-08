@@ -109,7 +109,7 @@ def _collect(arg):
 
 def collect(policies, out):
     args = [(n, c, policies) for n, c in enumerate(train_cases())]
-    with ProcessPoolExecutor(14) as ex:
+    with ProcessPoolExecutor(M.JOBS) as ex:
         data = np.vstack(list(ex.map(_collect, args)))
     np.save(out, data)
     t = data[:, -1].astype(int)
@@ -132,7 +132,7 @@ def balanced(data, per_type=120_000 * M.SCALE, seed=42):
 
 def fit_boost(X, ratio, kind, q=None):
     p = dict(learning_rate=0.03, num_leaves=63, min_data_in_leaf=100, feature_fraction=0.8, bagging_fraction=0.8,
-             bagging_freq=1, lambda_l2=1.0, seed=7, verbosity=-1, num_threads=14)
+             bagging_freq=1, lambda_l2=1.0, seed=7, verbosity=-1, num_threads=M.JOBS)
     if kind == "quantile":
         p.update(objective="quantile", alpha=q)
         return dict(kind=kind, model=lgb.train(p, lgb.Dataset(X, ratio - X[:, 0]), 600))
@@ -213,7 +213,7 @@ def vm():
     out_cases = [c for s in ("val", "test1", "test2", "test3") for c in M.test_cases(s)]
     for q in (0.5, 0.7, 0.9):
         m = lgb.train(dict(objective="quantile", alpha=q, learning_rate=0.05, num_leaves=63, min_data_in_leaf=100,
-                           seed=7, verbosity=-1, num_threads=14), lgb.Dataset(F, y - W[:, -1]), 400)
+                           seed=7, verbosity=-1, num_threads=M.JOBS), lgb.Dataset(F, y - W[:, -1]), 400)
         for split, t, folder in out_cases:
             c = M.Case(folder)
             U = c.X / c.cap[:, None]
