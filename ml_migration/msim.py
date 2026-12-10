@@ -118,7 +118,7 @@ class Case:
         return E
 
 
-def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
+def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None, place_out=None):
     """cfg keys: place (estimator, k), trig ('est' | 'risk' | 'off'), mest (estimator, k), level (trigger line),
     tau, target_tau (risk model must also accept the migration target), pick ('est' | 'ram'), cooldown, max_moves,
     cons (underload line for consolidation, None = off), cons_hosts (hosts emptied per slot, default 1).
@@ -208,6 +208,11 @@ def simulate(case, cfg, model=None, log=None, rng=None, moves_out=None):
         for v in arrivals.get(s, []):
             best, low = pick_target(v, s)
             choice = best or low
+            if place_out is not None:      # dashboard replay: the candidates as the placement rule saw them
+                cands = [(h["id"], (h["pes"] - h["free_pes"]) * h["cap"] / h["pes"],
+                          None if nominal else load(EP, h, j, extra=v)) for h in H if fits(h, v)]
+                place_out.append((s, c.ids[v], None if choice is None else choice["id"],
+                                  None if nominal else float(EP[v, j]), cands))
             if choice is None:
                 rejected += 1
             else:

@@ -18,6 +18,11 @@
   }
 }
 * { box-sizing: border-box; }
+select, input[type=file], label { max-width: 100%; }
+.controls { min-width: 0; max-width: 100%; }
+.controls > * { min-width: 0; max-width: 100%; }
+#runSel { flex: 1 1 260px; }
+.panel { overflow-x: auto; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.5 system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; }
 header, main { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
 header { padding-top: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
@@ -53,6 +58,7 @@ tr.chosen td { font-weight: 700; background: var(--shade); }
 .over85 { color: var(--warn); }
 svg { width: 100%; height: auto; display: block; }
 svg text { fill: var(--muted); font-size: 11px; }
+#hosts, #decisions { max-height: 560px; overflow: auto; }
 .log { max-height: 190px; overflow: auto; font-size: 12px; }
 .log div { padding: 1px 0; }
 .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); margin-top: 4px; }
@@ -75,6 +81,8 @@ svg text { fill: var(--muted); font-size: 11px; }
       <button id="play">▶ 播放</button>
       <button id="prevArr" title="上一個有 VM 到達的時段">⏮ 到達</button>
       <button id="nextArr" title="下一個有 VM 到達的時段">到達 ⏭</button>
+      <button id="prevMig" title="上一個有遷移的時段" hidden>⏮ 遷移</button>
+      <button id="nextMig" title="下一個有遷移的時段" hidden>遷移 ⏭</button>
       <input id="slider" type="range">
       <span class="mono" id="slotLabel"></span>
       <select id="speed"><option value="800">0.5×</option><option value="400" selected>1×</option><option value="150">2.5×</option><option value="50">8×</option></select>
@@ -108,17 +116,24 @@ function validate(d) {
 }
 function loadReplay(d, name) {
   validate(d);
-  d._name = name || (d.policy + " · " + d.data);
-  d._hostColor = {}; d.hosts.forEach((h, i) => d._hostColor[h.id] = "var(" + HOST_VARS[i % HOST_VARS.length] + ")");
+  d._name = d.policy + " · " + d.data + (name ? " · " + name : "");
+  d._hostColor = {}; d.hosts.forEach((h, i) => d._hostColor[h.id] = d.hosts.length <= HOST_VARS.length ? "var(" + HOST_VARS[i] + ")"
+    : `hsl(${Math.round(i * 137.508) % 360} ${i % 2 ? 70 : 55}% ${i % 3 === 2 ? 40 : 55}%)`);
   d._vm = {}; d.vms.forEach(v => d._vm[v.id] = v);
+  d.migrations = d.migrations || [];          // optional: runs with live migration
+  d._moves = {}; d.migrations.forEach(m => (d._moves[m.vmId] = d._moves[m.vmId] || []).push(m));
+  Object.values(d._moves).forEach(a => a.sort((p, q) => p.slot - q.slot));
   S.runs.push(d); select(S.runs.length - 1);
 }
 window.loadReplay = loadReplay;   // also usable from the browser console
 
 function select(i) {
-  stop(); S.run = S.runs[i]; S.slot = S.run.firstSlot;
-  S.vm = S.run.vms.length ? S.run.vms[0].id : null;
+  stop();
+  const prev = S.run; S.run = S.runs[i];
+  const same = prev && prev.data === S.run.data && prev.firstSlot === S.run.firstSlot && prev.lastSlot === S.run.lastSlot;
+  if (!same) { S.slot = S.run.firstSlot; S.vm = S.run.vms.length ? S.run.vms[0].id : null; }
   $("drop").hidden = true; $("app").hidden = false;
+  $("prevMig").hidden = $("nextMig").hidden = !S.run.migrations.length;
   const sel = $("runSel"); sel.hidden = S.runs.length < 2;
   sel.innerHTML = S.runs.map((r, k) => `<option value="${k}" ${k === i ? "selected" : ""}>${esc(r._name)}</option>`).join("");
   const sl = $("slider"); sl.min = S.run.firstSlot; sl.max = S.run.lastSlot - 1; sl.value = S.slot;
@@ -128,21 +143,26 @@ function select(i) {
 }
 
 function vmActual(v, s) { const x = v.actualMips[s - v.historyFirstSlot]; return x == null ? null : x; }
-function residents(host, s) { return S.run.vms.filter(v => v.hostId === host && v.startSlot <= s && s < v.endSlot); }
+// host of a VM during slot s (after that slot's migrations)
+function hostAt(v, s, r = S.run) { let h = v.hostId; for (const m of r._moves[v.id] || []) if (m.slot <= s) h = m.toHost; return h; }
+function residents(host, s) { return S.run.vms.filter(v => hostAt(v, s) === host && v.startSlot <= s && s < v.endSlot); }
 
 function renderSummary() {
   const r = S.run, m = r.summary;
   $("runTitle").textContent = r._name;
   const c = (v, l) => `<div class="card"><b>${esc(v)}</b><span>${esc(l)}</span></div>`;
   $("cards").innerHTML = c(r.policy, "策略") + c(m.vms, "VM 數") + c(m.rejected + "（" + pct(m.failureRate) + "）", "放置失敗") +
-    c(pct(m.highLoadRatio), "高負載比例 (>" + Math.round(r.threshold * 100) + "%)") + c(m.avgHostsInUse.toFixed(2), "平均使用主機數");
+    c(pct(m.highLoadRatio), "高負載比例 (>" + Math.round(r.threshold * 100) + "%)") + c(m.avgHostsInUse.toFixed(2), "平均使用主機數") +
+    (m.migrations != null ? c(m.migrations, "遷移次數") : "") + (m.highLoadSlots != null ? c(m.highLoadSlots, "高負載主機時段") : "");
 }
 function renderCompare() {
   $("comparePanel").hidden = S.runs.length < 2;
   if (S.runs.length < 2) return;
   const rows = S.runs.map(r => `<tr><td>${esc(r._name)}</td><td>${r.summary.vms}</td><td>${pct(r.summary.failureRate)}</td>` +
-    `<td>${pct(r.summary.highLoadRatio)}</td><td>${r.summary.avgHostsInUse.toFixed(2)}</td></tr>`).join("");
-  $("compare").innerHTML = `<table><tr><th>紀錄</th><th>VM 數</th><th>失敗率</th><th>高負載比例</th><th>平均使用主機數</th></tr>${rows}</table>`;
+    `<td>${pct(r.summary.highLoadRatio)}</td><td>${r.summary.highLoadSlots ?? "—"}</td><td>${r.summary.migrations ?? "—"}</td>` +
+    `<td>${r.summary.avgHostsInUse.toFixed(2)}</td></tr>`).join("");
+  $("compare").innerHTML = `<table><tr><th>紀錄</th><th>VM 數</th><th>失敗率</th><th>高負載比例</th><th>高負載主機時段</th><th>遷移次數</th>` +
+    `<th>平均使用主機數</th></tr>${rows}</table>`;
 }
 
 function render() {
@@ -165,9 +185,15 @@ function renderHosts() {
 }
 
 function renderDecisions() {
-  const r = S.run, s = S.slot, ps = r.placements.filter(p => p.slot === s);
-  if (!ps.length) { $("decisions").innerHTML = '<span class="muted">此時段沒有 VM 到達。可用「到達 ⏭」跳到下一次放置。</span>'; return; }
-  $("decisions").innerHTML = ps.map(p => {
+  const r = S.run, s = S.slot, ps = r.placements.filter(p => p.slot === s), ms = r.migrations.filter(m => m.slot === s);
+  const migHtml = ms.length ? `<div style="margin-bottom:10px"><b>本時段遷移</b><table><tr><th>VM</th><th>從</th><th>到</th></tr>` +
+    ms.map(m => `<tr><td>${esc(m.vmId)}</td><td>${esc(m.fromHost)}</td><td>${esc(m.toHost)}</td></tr>`).join("") + `</table></div>` : "";
+  if (!ps.length) {
+    $("decisions").innerHTML = migHtml + '<span class="muted">此時段沒有 VM 到達。可用「到達 ⏭」跳到下一次放置' +
+      (r.migrations.length ? "、「遷移 ⏭」跳到下一次遷移" : "") + "。</span>";
+    return;
+  }
+  $("decisions").innerHTML = migHtml + ps.map(p => {
     const v = r._vm[p.vmId], actual = v ? vmActual(v, s) : null, hasEst = p.estimatedMips != null;
     const rows = p.candidates.map(c => {
       const h = r.hosts.find(x => x.id === c.hostId), ratio = c.estimatedLoadMips == null ? null : c.estimatedLoadMips / h.capacityMips;
@@ -198,7 +224,10 @@ function renderLoadChart() {
   g += `<line x1="${L}" x2="${W - R}" y1="${y(r.threshold)}" y2="${y(r.threshold)}" stroke="var(--thr)" stroke-dasharray="5 4"/>`;
   r.hosts.forEach(h => {
     const d = r.hostSlots[h.id]?.demandMips || [];
-    const pts = d.map((v, i) => `${x(r.firstSlot + i).toFixed(1)},${y(v / h.capacityMips).toFixed(1)}`).join(" ");
+    const pts = d.map((v, i) => {
+      const yy = y(v / h.capacityMips).toFixed(1), s0 = r.firstSlot + i;
+      return `${x(s0).toFixed(1)},${yy} ${x(Math.min(s0 + 1, r.lastSlot - 1)).toFixed(1)},${yy}`;
+    }).join(" ");
     g += `<polyline fill="none" stroke="${r._hostColor[h.id]}" stroke-width="2" points="${pts}"/>`;
   });
   const step = Math.max(1, Math.ceil((r.lastSlot - r.firstSlot) / 12));
@@ -213,11 +242,19 @@ function renderGantt() {
   const xe = s => x(Math.min(s, r.lastSlot - 1) + (s >= r.lastSlot ? 0 : 0));
   let g = "";
   r.vms.forEach((v, i) => {
-    const yy = T + i * rowH, x0 = x(Math.max(v.startSlot, r.firstSlot)), x1 = x(Math.min(v.endSlot, r.lastSlot - 1)) ;
-    const col = v.hostId ? r._hostColor[v.hostId] : "var(--muted)";
-    g += `<text x="${L - 6}" y="${yy + 14}" text-anchor="end">${esc(v.id)}</text>` +
-      `<rect x="${x0}" y="${yy + 3}" width="${Math.max(3, x1 - x0)}" height="${rowH - 7}" rx="3" fill="${col}" opacity="${S.slot >= v.startSlot && S.slot < v.endSlot ? 1 : 0.45}"/>` +
-      `<text x="${x0 + 4}" y="${yy + 14}" style="fill:#fff;font-size:10px">${v.hostId ? esc(v.hostId) : "rejected"}</text>`;
+    const yy = T + i * rowH, op = S.slot >= v.startSlot && S.slot < v.endSlot ? 1 : 0.45;
+    g += `<text x="${L - 6}" y="${yy + 14}" text-anchor="end">${esc(v.id)}</text>`;
+    // one bar per stay on a host; a migration starts a new bar
+    const stays = [], ms = r._moves[v.id] || [];
+    let from = v.startSlot, h = v.hostId;
+    ms.forEach(m => { stays.push([from, m.slot, h]); from = m.slot; h = m.toHost; });
+    stays.push([from, v.endSlot, h]);
+    stays.forEach(([a, b, hh], k) => {
+      const x0 = x(Math.max(a, r.firstSlot)), x1 = x(Math.min(b, r.lastSlot - 1));
+      g += `<rect x="${x0}" y="${yy + 3}" width="${Math.max(3, x1 - x0)}" height="${rowH - 7}" rx="3" fill="${hh ? r._hostColor[hh] : "var(--muted)"}" opacity="${op}"/>` +
+        `<text x="${x0 + 4}" y="${yy + 14}" style="fill:#fff;font-size:10px">${hh ? esc(hh) : "rejected"}</text>` +
+        (k ? `<path d="M${x0} ${yy + 1} l-4 -4 h8 z" fill="var(--warn)"/>` : "");
+    });
   });
   const step = Math.max(1, Math.ceil((r.lastSlot - r.firstSlot) / 12));
   for (let s = r.firstSlot; s < r.lastSlot; s += step) g += `<text x="${x(s)}" y="${H - 6}" text-anchor="middle">${s}</text>`;
@@ -263,9 +300,16 @@ function jumpArrival(dir) {
   const t = dir > 0 ? slots.find(s => s > S.slot) : [...slots].reverse().find(s => s < S.slot);
   if (t != null) { S.slot = t; const p = S.run.placements.find(q => q.slot === t); if (p) S.vm = p.vmId; stop(); render(); }
 }
+function jumpMigration(dir) {
+  const slots = [...new Set(S.run.migrations.map(m => m.slot))].sort((a, b) => a - b);
+  const t = dir > 0 ? slots.find(s => s > S.slot) : [...slots].reverse().find(s => s < S.slot);
+  if (t != null) { S.slot = t; S.vm = S.run.migrations.find(m => m.slot === t).vmId; stop(); render(); }
+}
 $("play").onclick = play;
 $("prevArr").onclick = () => jumpArrival(-1);
 $("nextArr").onclick = () => jumpArrival(1);
+$("prevMig").onclick = () => jumpMigration(-1);
+$("nextMig").onclick = () => jumpMigration(1);
 $("slider").oninput = e => { S.slot = +e.target.value; stop(); render(); };
 $("speed").onchange = () => { if (S.timer) { stop(); play(); } };
 $("runSel").onchange = e => select(+e.target.value);
@@ -273,15 +317,31 @@ $("vmSel").onchange = e => { S.vm = e.target.value; renderVmChart(); };
 
 async function readFiles(files) {
   for (const f of files) {
-    try { loadReplay(JSON.parse(await f.text()), null); }
+    try { loadReplay(JSON.parse(await f.text()), f.name); }
     catch (err) { alert(f.name + "：" + err.message); }
   }
 }
-$("file").onchange = e => readFiles(e.target.files);
+$("file").onchange = async e => { await readFiles([...e.target.files]); e.target.value = ""; };
 const drop = $("drop");
 ["dragover", "dragenter"].forEach(t => document.addEventListener(t, e => { e.preventDefault(); drop.classList.add("over"); }));
 ["dragleave", "drop"].forEach(t => document.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("over"); }));
 document.addEventListener("drop", e => readFiles(e.dataTransfer.files));
+
+// ?load=<url of a replay.json, or of index.json listing replay files next to it>[,<more>] (needs an http server)
+(async () => {
+  const q = new URLSearchParams(location.search).get("load");
+  if (!q) return;
+  for (const u of q.split(",")) {
+    try {
+      const j = await (await fetch(u)).json();
+      if (Array.isArray(j)) {
+        const base = new URL(u, location.href);
+        for (const f of j) loadReplay(await (await fetch(new URL(f, base))).json(), f);
+      } else loadReplay(j, u.split("/").pop());
+    } catch (err) { alert(u + "：" + err.message); }
+  }
+  if (S.runs.length) select(0);
+})();
 </script>
 </body>
 </html>

@@ -112,6 +112,8 @@ worst-fit 的低高負載是多開約 1.2 台主機（+22%）、多耗電 17%、
 
 依負載型別分組的高負載比例（格式同組員的 CloudSim 圖，長條 = test1/2/3 平均）：`results/by_workload.png`，數值 `results/by_workload_ratio.csv`。傳統與 C 最終法的數值與組員圖一致。
 
+`summary.png` 與 `by_workload.png`（500 台與 5000 台兩版）只畫 C 最終法、新方法、非 ML 的方法（傳統、純規則、first/best/worst-fit）和 oracle 參考；其他 ML 組合（C 的 ML 放置 + 規則遷移、規則放置 + ML 遷移）和「不限遷移次數」（用到 ML 預測）只列在表格與 `test_summary.csv`。
+
 ## 7. 正確性驗證
 - `check.py`：`msim.py` 重現 C 的四種方法，1920/1920 場景指標與每一次遷移完全相同。
 - `verify_cloudsim.py` + `java/`：把方法的放置與每次遷移（含整併）重放進 CloudSim Plus 的 live migration，35 組（§4 的 9 種方法、6 種經典放置、10 種策略 × 整併 0.2/0.4）× test1–3 480 場景，16800/16800；oracle 3 組 1440/1440； 的拒絕數、主機時段、高負載數與遷移次數與 Python 模擬完全一致（`work/verify_redo.json`，執行方式見 `java/README.md`，參數檔用 `py -3.13 verify_cloudsim.py work/verify_redo.json`）。
@@ -219,8 +221,20 @@ worst-fit 的低高負載是多開約 1.2 台主機（+22%）、多耗電 17%、
 
 整併 0.3–0.5 未重放。5000 台版本不產生 `test_all_configs_posthoc.csv`。
 
+### 10.5 Dashboard 回放
+`MSIM_EXP=big py -3.13 replay.py` 把 C 最終法與新方法最佳在 8 個場景上的過程寫成 dashboard 的 replay.json（`results_big/replay/`），每種負載型別各一個場景。
+- 挑的是兩法高負載差最大的場景，用來看差異發生在哪裡，**不代表一般情況**；整體比較以 10.1 為準。
+- 每個檔案的高負載主機時段數都與模擬器結果核對過。
+- `dashboard/index.html` 支援遷移：
+  - 主機上的 VM、甘特圖、決策面板與比較表都依遷移更新。
+  - 有「⏮ 遷移 / 遷移 ⏭」跳轉。
+  - 可用 `?load=` 直接載入。
+- 從專案根目錄起 `python -m http.server 8765` 後開啟：
+  `http://localhost:8765/dashboard/index.html?load=/ml_migration/results_big/replay/index.json`
+  （若從主 checkout 起伺服器，路徑前加 `/ml_experiments/work/cbranch`）。
+
 ## 檔案與重現
-`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`oracle.py` 預知未來參考；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py`、`plot_by_workload.py` 作圖；`big.py` 5000 台擴大版的完整流程（§10）。
+`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`oracle.py` 預知未來參考；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py`、`plot_by_workload.py` 作圖；`big.py` 5000 台擴大版的完整流程（§10）；`replay.py` dashboard 回放（§10.5）。
 
 ```
 py -3.13 prep_scenarios.py subset <azure_subset_5000>   # 或直接用既有 azure_subset
