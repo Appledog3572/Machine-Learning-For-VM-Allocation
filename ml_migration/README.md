@@ -2,6 +2,8 @@
 
 對象：`origin/task-c-ml-prediction`（75c8849，尚未 merge 到 main）。分支 `task-a-migration-study`。所有數字皆可由本資料夾腳本重現。
 
+第一次看這個專案，先讀 [METHOD.md](METHOD.md)：每個方法在做什麼、新方法改了什麼、資料從哪來、怎麼訓練與挑選。
+
 > 本版依 `ml_prediction/TECHNICAL.md` §18 的資料切分**全部重做**。舊版（以 test1 訓練/挑選、test2+3 報告）的結論「純規則與 ML 打平」來自舊切分，不能沿用。在正確協定下，純規則是否輸給 ML 取決於允許的拒絕率，見 §4 結論 1 與 §10.2。
 
 ## 1. 實驗協定（照 TECHNICAL.md §18）
@@ -234,7 +236,7 @@ worst-fit 的低高負載是多開約 1.2 台主機（+22%）、多耗電 17%、
   （若從主 checkout 起伺服器，路徑前加 `/ml_experiments/work/cbranch`）。
 
 ## 檔案與重現
-`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`oracle.py` 預知未來參考；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py`、`plot_by_workload.py` 作圖；`big.py` 5000 台擴大版的完整流程（§10）；`replay.py` dashboard 回放（§10.5）。
+`msim.py` 模擬器；`run.py` 平行執行/彙總；`prep_scenarios.py` 重建資料（subset / check / make / preds）；`hostmodels.py` 新模型訓練；`grid.py` 規則網格；`evaluate.py search|report` 挑選與測試報告；`baselines.py` 經典放置；`oracle.py` 預知未來參考；`consolidation.py` 整併；`verify_cloudsim.py` + `java/README.md` CloudSim 重放；`plot_summary.py`、`plot_consolidation.py`、`plot_by_workload.py` 作圖；`big.py` 5000 台擴大版的完整流程（§10）；`replay.py` dashboard 回放（§10.5）；`slides/build_deck.js` 產生英文簡報 `slides/vm_overload_prediction.pptx`（需要 Node 與 pptxgenjs，執行方式見檔案開頭）。
 
 ```
 py -3.13 prep_scenarios.py subset <azure_subset_5000>   # 或直接用既有 azure_subset
