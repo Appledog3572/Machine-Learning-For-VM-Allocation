@@ -1,0 +1,94 @@
+[     2s] 訓練筆數：Azure 50,000、Periodic 11,400、Steady 11,400、Bursty 11,400、Stress-Ramp 11,580、Stress-Sudden 11,580
+[     3s] abs       ridge         #0 平均 MAE/上一格 0.9695  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[     3s] abs       ridge         #1 平均 MAE/上一格 0.9695  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[     4s] abs       ridge         #2 平均 MAE/上一格 0.9694  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[     4s] abs       ridge         #3 平均 MAE/上一格 0.9690  Azure=1.059 Period=0.274 Steady=0.866 Bursty=0.948 Stress=1.377 Stress=1.290
+[     4s] abs       ridge         #4 平均 MAE/上一格 0.9690  Azure=1.039 Period=0.275 Steady=0.869 Bursty=0.947 Stress=1.386 Stress=1.299
+[     7s] abs       gbdt          #0 平均 MAE/上一格 0.6435  Azure=0.716 Period=0.102 Steady=0.790 Bursty=0.875 Stress=0.645 Stress=0.732
+[    17s] abs       gbdt          #1 平均 MAE/上一格 0.6538  Azure=0.677 Period=0.090 Steady=0.791 Bursty=0.890 Stress=0.669 Stress=0.805
+[    21s] abs       gbdt          #2 平均 MAE/上一格 0.6420  Azure=0.706 Period=0.101 Steady=0.787 Bursty=0.891 Stress=0.632 Stress=0.736
+[    24s] abs       gbdt          #3 平均 MAE/上一格 0.6314  Azure=0.702 Period=0.101 Steady=0.787 Bursty=0.865 Stress=0.615 Stress=0.718
+[    27s] abs       gbdt          #4 平均 MAE/上一格 0.6466  Azure=0.719 Period=0.103 Steady=0.789 Bursty=0.873 Stress=0.657 Stress=0.739
+[    30s] abs       gbdt          #5 平均 MAE/上一格 0.6583  Azure=0.728 Period=0.106 Steady=0.791 Bursty=0.872 Stress=0.686 Stress=0.768
+[    42s] abs       gbdt          #6 平均 MAE/上一格 0.6521  Azure=0.680 Period=0.099 Steady=0.784 Bursty=0.896 Stress=0.668 Stress=0.785
+[    50s] abs       gbdt          #7 平均 MAE/上一格 0.6362  Azure=0.685 Period=0.095 Steady=0.784 Bursty=0.900 Stress=0.615 Stress=0.738
+[    72s] abs       random_forest #0 平均 MAE/上一格 0.6269  Azure=0.701 Period=0.087 Steady=0.783 Bursty=0.859 Stress=0.616 Stress=0.714
+[    81s] abs       random_forest #1 平均 MAE/上一格 0.6639  Azure=0.748 Period=0.101 Steady=0.784 Bursty=0.886 Stress=0.724 Stress=0.741
+[    90s] abs       random_forest #2 平均 MAE/上一格 0.6383  Azure=0.713 Period=0.090 Steady=0.783 Bursty=0.869 Stress=0.655 Stress=0.719
+[   146s] abs       random_forest #3 平均 MAE/上一格 0.6221  Azure=0.688 Period=0.085 Steady=0.782 Bursty=0.860 Stress=0.598 Stress=0.720
+[   189s] abs       random_forest #4 平均 MAE/上一格 0.6205  Azure=0.666 Period=0.084 Steady=0.782 Bursty=0.860 Stress=0.599 Stress=0.732
+[   189s] rel       ridge         #0 平均 MAE/上一格 1.0031  Azure=1.057 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.482 Stress=1.393
+[   190s] rel       ridge         #1 平均 MAE/上一格 1.0031  Azure=1.057 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.482 Stress=1.393
+[   190s] rel       ridge         #2 平均 MAE/上一格 1.0031  Azure=1.056 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.482 Stress=1.393
+[   190s] rel       ridge         #3 平均 MAE/上一格 1.0025  Azure=1.055 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.481 Stress=1.392
+[   191s] rel       ridge         #4 平均 MAE/上一格 0.9982  Azure=1.048 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.471 Stress=1.383
+[   194s] rel       gbdt          #0 平均 MAE/上一格 0.6919  Azure=0.726 Period=0.102 Steady=0.808 Bursty=0.880 Stress=0.840 Stress=0.796
+[   204s] rel       gbdt          #1 平均 MAE/上一格 0.6661  Azure=0.685 Period=0.091 Steady=0.799 Bursty=0.910 Stress=0.717 Stress=0.794
+[   209s] rel       gbdt          #2 平均 MAE/上一格 0.6764  Azure=0.713 Period=0.101 Steady=0.807 Bursty=0.885 Stress=0.775 Stress=0.777
+[   213s] rel       gbdt          #3 平均 MAE/上一格 0.6724  Azure=0.713 Period=0.098 Steady=0.801 Bursty=0.867 Stress=0.775 Stress=0.780
+[   216s] rel       gbdt          #4 平均 MAE/上一格 0.6964  Azure=0.733 Period=0.103 Steady=0.804 Bursty=0.867 Stress=0.866 Stress=0.805
+[   219s] rel       gbdt          #5 平均 MAE/上一格 0.7023  Azure=0.739 Period=0.106 Steady=0.808 Bursty=0.874 Stress=0.867 Stress=0.820
+[   232s] rel       gbdt          #6 平均 MAE/上一格 0.6641  Azure=0.683 Period=0.107 Steady=0.803 Bursty=0.889 Stress=0.720 Stress=0.782
+[   242s] rel       gbdt          #7 平均 MAE/上一格 0.6593  Azure=0.694 Period=0.102 Steady=0.797 Bursty=0.890 Stress=0.704 Stress=0.768
+[   266s] rel       random_forest #0 平均 MAE/上一格 0.6648  Azure=0.705 Period=0.089 Steady=0.786 Bursty=0.870 Stress=0.772 Stress=0.767
+[   274s] rel       random_forest #1 平均 MAE/上一格 0.7214  Azure=0.746 Period=0.107 Steady=0.789 Bursty=0.894 Stress=0.932 Stress=0.861
+[   284s] rel       random_forest #2 平均 MAE/上一格 0.6789  Azure=0.721 Period=0.093 Steady=0.787 Bursty=0.876 Stress=0.815 Stress=0.781
+[   341s] rel       random_forest #3 平均 MAE/上一格 0.6488  Azure=0.691 Period=0.087 Steady=0.788 Bursty=0.865 Stress=0.722 Stress=0.739
+[   383s] rel       random_forest #4 平均 MAE/上一格 0.6390  Azure=0.674 Period=0.086 Steady=0.789 Bursty=0.866 Stress=0.688 Stress=0.732
+[   384s] rel+level ridge         #0 平均 MAE/上一格 0.9695  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[   384s] rel+level ridge         #1 平均 MAE/上一格 0.9695  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[   384s] rel+level ridge         #2 平均 MAE/上一格 0.9695  Azure=1.063 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.376 Stress=1.290
+[   384s] rel+level ridge         #3 平均 MAE/上一格 0.9695  Azure=1.062 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.377 Stress=1.291
+[   385s] rel+level ridge         #4 平均 MAE/上一格 0.9701  Azure=1.053 Period=0.274 Steady=0.865 Bursty=0.948 Stress=1.383 Stress=1.297
+[   388s] rel+level gbdt          #0 平均 MAE/上一格 0.6508  Azure=0.714 Period=0.102 Steady=0.796 Bursty=0.865 Stress=0.679 Stress=0.749
+[   398s] rel+level gbdt          #1 平均 MAE/上一格 0.6483  Azure=0.672 Period=0.092 Steady=0.793 Bursty=0.900 Stress=0.652 Stress=0.781
+[   403s] rel+level gbdt          #2 平均 MAE/上一格 0.6449  Azure=0.696 Period=0.102 Steady=0.797 Bursty=0.890 Stress=0.652 Stress=0.732
+[   407s] rel+level gbdt          #3 平均 MAE/上一格 0.6389  Azure=0.701 Period=0.097 Steady=0.796 Bursty=0.865 Stress=0.648 Stress=0.727
+[   410s] rel+level gbdt          #4 平均 MAE/上一格 0.6625  Azure=0.725 Period=0.101 Steady=0.801 Bursty=0.866 Stress=0.727 Stress=0.755
+[   415s] rel+level gbdt          #5 平均 MAE/上一格 0.6634  Azure=0.725 Period=0.105 Steady=0.807 Bursty=0.869 Stress=0.721 Stress=0.754
+[   428s] rel+level gbdt          #6 平均 MAE/上一格 0.6353  Azure=0.670 Period=0.105 Steady=0.786 Bursty=0.883 Stress=0.623 Stress=0.744
+[   436s] rel+level gbdt          #7 平均 MAE/上一格 0.6356  Azure=0.675 Period=0.100 Steady=0.789 Bursty=0.885 Stress=0.627 Stress=0.737
+[   462s] rel+level random_forest #0 平均 MAE/上一格 0.6318  Azure=0.688 Period=0.088 Steady=0.784 Bursty=0.867 Stress=0.646 Stress=0.718
+[   471s] rel+level random_forest #1 平均 MAE/上一格 0.6996  Azure=0.735 Period=0.104 Steady=0.789 Bursty=0.890 Stress=0.854 Stress=0.825
+[   481s] rel+level random_forest #2 平均 MAE/上一格 0.6556  Azure=0.708 Period=0.091 Steady=0.782 Bursty=0.875 Stress=0.725 Stress=0.753
+[   542s] rel+level random_forest #3 平均 MAE/上一格 0.6190  Azure=0.674 Period=0.087 Steady=0.780 Bursty=0.862 Stress=0.604 Stress=0.708
+[   592s] rel+level random_forest #4 平均 MAE/上一格 0.6166  Azure=0.659 Period=0.085 Steady=0.780 Bursty=0.862 Stress=0.598 Stress=0.716
+[   592s] 最佳：rel+level / random_forest {'n_estimators': 80, 'min_samples_leaf': 5, 'max_features': 0.5, 'max_samples': 0.5}（平均 0.6166）
+/home/claude/cml/univ.py:242: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  sdf["mean_ratio"] = sdf[SOURCES].mean(1)
+[   652s] 線上選擇（驗證，MAE/上一格）：
+      setting  Azure  Periodic  Steady  Bursty  Stress-Ramp  Stress-Sudden  mean_ratio
+      ML only 0.6586    0.0853  0.7803  0.8618       0.5976         0.7160      0.6166
+    hard, k=3 0.6681    0.0853  0.8671  1.0081       0.6450         0.8644      0.6897
+weighted, k=3 0.7658    0.2894  0.8225  1.0115       0.8005         0.9027      0.7654
+    hard, k=6 0.6511    0.0853  0.8467  0.9638       0.6380         0.8744      0.6765
+weighted, k=6 0.7653    0.2521  0.8189  0.9849       0.8280         0.9382      0.7646
+[   716s] 最終模型 136,920 筆；線上選擇 (6, 'hard')
+[   717s] 圖用測資（MIPS MAE）：
+     workload  previous_slot_mae  per_workload_best  rf_universal_old  univ_ml  univ_select  trend_only  select_used_ml_share  evaluated_records  per_workload_best_impr_%  rf_universal_old_impr_%  univ_ml_impr_%  univ_select_impr_%  trend_only_impr_%
+        Azure             12.617             12.046            12.133    8.847        9.079      13.515                 0.550                 60                      4.53                     3.84           29.88               28.04              -7.12
+     Periodic            201.284             15.422            47.488   15.878       15.878     643.567                 1.000                190                     92.34                    76.41           92.11               92.11            -219.73
+       Steady             51.026             39.259            42.736   38.843       41.730      45.139                 0.684                190                     23.06                    16.25           23.88               18.22              11.54
+  Stress-Ramp             14.694             11.526            17.997    7.535        8.440      32.013                 0.415                193                     21.56                   -22.48           48.72               42.56            -117.86
+Stress-Sudden             14.756             11.092            15.409   10.114       13.883      29.981                 0.399                193                     24.83                    -4.43           31.46                5.92            -103.18
+[   718s] 所有未見過的測資（合併）：
+     workload  n_cases  records    prev  univ_ml  univ_select  ml_impr_pct  select_impr_pct
+        Azure        2     1260  35.978   23.111       22.839        35.76            36.52
+     Periodic        3      570 203.095   17.765       17.765        91.25            91.25
+       Steady        3      570  51.082   40.411       43.235        20.89            15.36
+       Bursty        3      570 270.839  242.782      270.101        10.36             0.27
+  Stress-Ramp        6     1158  13.552    7.650        8.081        43.55            40.37
+Stress-Sudden        6     1158  13.590    9.819       12.902        27.75             5.06
+[   736s] 留一類 Azure: 上一格 35.978  ML 35.776  選擇 33.725
+[   798s] 留一類 Periodic: 上一格 203.095  ML 190.115  選擇 212.864
+[   856s] 留一類 Steady: 上一格 51.082  ML 43.939  選擇 45.045
+[   911s] 留一類 Stress-Ramp: 上一格 13.552  ML 14.871  選擇 13.769
+[   965s] 留一類 Stress-Sudden: 上一格 13.590  ML 11.011  選擇 13.841
+[   965s] 留一類測試：
+     held_out    prev  seen_ml  unseen_ml  seen_select  unseen_select  unseen_ml_impr_pct  unseen_select_impr_pct
+        Azure  35.978   23.111     35.776       22.839         33.725                0.56                    6.26
+     Periodic 203.095   17.765    190.115       17.765        212.864                6.39                   -4.81
+       Steady  51.082   40.411     43.939       43.235         45.045               13.98                   11.82
+  Stress-Ramp  13.552    7.650     14.871        8.081         13.769               -9.73                   -1.60
+Stress-Sudden  13.590    9.819     11.011       12.902         13.841               18.98                   -1.85
+[   965s] 完成

@@ -1,0 +1,27 @@
+--- ../sim_migration/src/main/java/vmalloc/Migrator.java	2026-12-06 09:38:16.589724600 +0800
++++ work/jv/src/main/java/vmalloc/Migrator.java	2026-12-06 10:21:30.150661400 +0800
+@@ -63,6 +63,8 @@
+         }
+     }
+ 
++    static Map<Integer, List<Move>> script;
++
+     private final Config cfg;
+     private final DemandEstimator targetEstimator; // null: use e()
+     private final Trace trace;
+@@ -128,6 +130,15 @@
+     /** Decides this slot's moves and applies them to the book-keeping. */
+     public List<Move> decide(int s) {
+         if (cfg == null) return List.of();
++        if (script != null) { // verification build: apply externally decided moves
++            List<Move> given = script.getOrDefault(s, List.of());
++            for (Move m : given) {
++                remove(byId.get(m.fromHost()), m.vmId());
++                add(byId.get(m.toHost()), m.vmId());
++                lastMove.put(m.vmId(), s);
++            }
++            return given;
++        }
+         List<HostState> over = cfg.mode() == Mode.THRESHOLD ? overByEstimate(s) : overByClassifier(s);
+         List<Move> moves = new ArrayList<>();
+         for (HostState h : over) {

@@ -1,0 +1,55 @@
+features,family,trial,params,mean_ratio,Azure_ratio,Periodic_ratio,Steady_ratio,Bursty_ratio,Stress-Ramp_ratio,Stress-Sudden_ratio,sec
+abs,ridge,0,"{""alpha"": 0.01}",0.9695,1.0631,0.274,0.865,0.9483,1.3762,1.2902,0.6
+abs,ridge,1,"{""alpha"": 0.1}",0.9695,1.063,0.274,0.865,0.9483,1.3762,1.2902,0.3
+abs,ridge,2,"{""alpha"": 1.0}",0.9694,1.0626,0.274,0.8651,0.9482,1.3763,1.2901,0.3
+abs,ridge,3,"{""alpha"": 10.0}",0.969,1.059,0.2738,0.8657,0.9478,1.3773,1.2901,0.3
+abs,ridge,4,"{""alpha"": 100.0}",0.969,1.0385,0.2748,0.869,0.9469,1.3863,1.2986,0.3
+abs,gbdt,0,"{""max_iter"": 300, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.6435,0.7164,0.1021,0.79,0.8751,0.6452,0.732,3.0
+abs,gbdt,1,"{""max_iter"": 600, ""learning_rate"": 0.12, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 0.1}",0.6538,0.6772,0.0901,0.791,0.8905,0.6692,0.8046,9.7
+abs,gbdt,2,"{""max_iter"": 400, ""learning_rate"": 0.12, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.642,0.7057,0.1009,0.7868,0.8907,0.6324,0.7355,3.8
+abs,gbdt,3,"{""max_iter"": 200, ""learning_rate"": 0.05, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 10.0}",0.6314,0.702,0.1007,0.7868,0.8654,0.6151,0.7182,3.9
+abs,gbdt,4,"{""max_iter"": 200, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 100, ""l2_regularization"": 0.0}",0.6466,0.7192,0.1028,0.7889,0.8727,0.6569,0.7389,2.3
+abs,gbdt,5,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 100, ""l2_regularization"": 10.0}",0.6583,0.7275,0.1064,0.7907,0.8716,0.6859,0.7678,3.3
+abs,gbdt,6,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 200, ""l2_regularization"": 0.1}",0.6521,0.6802,0.0987,0.7842,0.8965,0.6676,0.7853,12.4
+abs,gbdt,7,"{""max_iter"": 600, ""learning_rate"": 0.08, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 100, ""l2_regularization"": 1.0}",0.6362,0.6851,0.0953,0.7836,0.8999,0.6152,0.738,7.8
+abs,random_forest,0,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""max_samples"": 0.3}",0.6269,0.7011,0.0875,0.7831,0.8594,0.6159,0.7143,21.7
+abs,random_forest,1,"{""n_estimators"": 80, ""min_samples_leaf"": 50, ""max_features"": 0.3, ""max_samples"": 0.2}",0.6639,0.7484,0.1007,0.7839,0.8856,0.7239,0.7406,8.8
+abs,random_forest,2,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.3, ""max_samples"": 0.2}",0.6383,0.7132,0.0904,0.7835,0.8688,0.6553,0.7186,9.6
+abs,random_forest,3,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.8, ""max_samples"": 0.5}",0.6221,0.6876,0.085,0.7815,0.86,0.5978,0.7205,55.3
+abs,random_forest,4,"{""n_estimators"": 80, ""min_samples_leaf"": 5, ""max_features"": 0.5, ""max_samples"": 0.5}",0.6205,0.6664,0.0844,0.7817,0.8596,0.5987,0.7321,43.4
+rel,ridge,0,"{""alpha"": 0.01}",1.0031,1.0565,0.2739,0.8647,0.948,1.4823,1.3934,0.3
+rel,ridge,1,"{""alpha"": 0.1}",1.0031,1.0565,0.2739,0.8647,0.948,1.4823,1.3934,0.3
+rel,ridge,2,"{""alpha"": 1.0}",1.0031,1.0564,0.2739,0.8647,0.948,1.4822,1.3933,0.3
+rel,ridge,3,"{""alpha"": 10.0}",1.0025,1.0555,0.2739,0.8647,0.9479,1.481,1.3921,0.3
+rel,ridge,4,"{""alpha"": 100.0}",0.9982,1.0483,0.274,0.865,0.9476,1.4714,1.3831,0.3
+rel,gbdt,0,"{""max_iter"": 300, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.6919,0.7257,0.1022,0.8083,0.8795,0.8402,0.7957,3.3
+rel,gbdt,1,"{""max_iter"": 600, ""learning_rate"": 0.12, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 0.1}",0.6661,0.6854,0.0912,0.7993,0.91,0.7173,0.7935,10.5
+rel,gbdt,2,"{""max_iter"": 400, ""learning_rate"": 0.12, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.6764,0.7133,0.1011,0.8067,0.8848,0.7751,0.7772,4.2
+rel,gbdt,3,"{""max_iter"": 200, ""learning_rate"": 0.05, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 10.0}",0.6724,0.7135,0.098,0.8012,0.8674,0.7747,0.7796,4.6
+rel,gbdt,4,"{""max_iter"": 200, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 100, ""l2_regularization"": 0.0}",0.6964,0.7331,0.1033,0.8041,0.8667,0.8663,0.8046,2.5
+rel,gbdt,5,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 100, ""l2_regularization"": 10.0}",0.7023,0.7388,0.1064,0.8078,0.8737,0.8673,0.8197,3.5
+rel,gbdt,6,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 200, ""l2_regularization"": 0.1}",0.6641,0.6832,0.1067,0.8031,0.8888,0.7202,0.7824,12.9
+rel,gbdt,7,"{""max_iter"": 600, ""learning_rate"": 0.08, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 100, ""l2_regularization"": 1.0}",0.6593,0.6942,0.1021,0.797,0.8903,0.7042,0.7681,10.2
+rel,random_forest,0,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""max_samples"": 0.3}",0.6648,0.7045,0.0893,0.786,0.8695,0.7723,0.7672,23.6
+rel,random_forest,1,"{""n_estimators"": 80, ""min_samples_leaf"": 50, ""max_features"": 0.3, ""max_samples"": 0.2}",0.7214,0.746,0.1066,0.7894,0.8936,0.9319,0.8607,8.6
+rel,random_forest,2,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.3, ""max_samples"": 0.2}",0.6789,0.7209,0.0926,0.7874,0.8762,0.8151,0.7809,10.0
+rel,random_forest,3,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.8, ""max_samples"": 0.5}",0.6488,0.6906,0.0874,0.7885,0.865,0.7219,0.7393,57.0
+rel,random_forest,4,"{""n_estimators"": 80, ""min_samples_leaf"": 5, ""max_features"": 0.5, ""max_samples"": 0.5}",0.639,0.6738,0.086,0.7887,0.8657,0.6877,0.7324,41.8
+rel+level,ridge,0,"{""alpha"": 0.01}",0.9695,1.0631,0.274,0.865,0.9483,1.3762,1.2902,0.3
+rel+level,ridge,1,"{""alpha"": 0.1}",0.9695,1.0631,0.274,0.865,0.9483,1.3762,1.2902,0.3
+rel+level,ridge,2,"{""alpha"": 1.0}",0.9695,1.063,0.274,0.865,0.9483,1.3763,1.2903,0.3
+rel+level,ridge,3,"{""alpha"": 10.0}",0.9695,1.0619,0.274,0.865,0.9482,1.377,1.2911,0.3
+rel+level,ridge,4,"{""alpha"": 100.0}",0.9701,1.0532,0.2741,0.8652,0.9478,1.383,1.2973,0.3
+rel+level,gbdt,0,"{""max_iter"": 300, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.6508,0.7139,0.1016,0.7957,0.8655,0.6794,0.749,3.0
+rel+level,gbdt,1,"{""max_iter"": 600, ""learning_rate"": 0.12, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 0.1}",0.6483,0.6719,0.0916,0.7927,0.9003,0.6522,0.7811,10.7
+rel+level,gbdt,2,"{""max_iter"": 400, ""learning_rate"": 0.12, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}",0.6449,0.6961,0.1015,0.797,0.89,0.6525,0.7322,4.6
+rel+level,gbdt,3,"{""max_iter"": 200, ""learning_rate"": 0.05, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 20, ""l2_regularization"": 10.0}",0.6389,0.7009,0.0973,0.796,0.8646,0.6477,0.7271,4.0
+rel+level,gbdt,4,"{""max_iter"": 200, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 100, ""l2_regularization"": 0.0}",0.6625,0.7254,0.1015,0.8007,0.8661,0.7266,0.7546,3.2
+rel+level,gbdt,5,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 15, ""min_samples_leaf"": 100, ""l2_regularization"": 10.0}",0.6634,0.7253,0.1049,0.8067,0.869,0.7206,0.7542,4.5
+rel+level,gbdt,6,"{""max_iter"": 400, ""learning_rate"": 0.08, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 200, ""l2_regularization"": 0.1}",0.6353,0.6699,0.105,0.7862,0.8835,0.6227,0.7444,13.1
+rel+level,gbdt,7,"{""max_iter"": 600, ""learning_rate"": 0.08, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 100, ""l2_regularization"": 1.0}",0.6356,0.6753,0.1001,0.7893,0.8851,0.627,0.7366,8.7
+rel+level,random_forest,0,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""max_samples"": 0.3}",0.6318,0.6882,0.0883,0.7837,0.8673,0.6456,0.7178,25.2
+rel+level,random_forest,1,"{""n_estimators"": 80, ""min_samples_leaf"": 50, ""max_features"": 0.3, ""max_samples"": 0.2}",0.6996,0.7353,0.1039,0.7891,0.8902,0.8541,0.8251,9.0
+rel+level,random_forest,2,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.3, ""max_samples"": 0.2}",0.6556,0.7077,0.0909,0.7817,0.8752,0.7249,0.7532,10.3
+rel+level,random_forest,3,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.8, ""max_samples"": 0.5}",0.619,0.6737,0.0866,0.7803,0.8621,0.6037,0.7076,61.3
+rel+level,random_forest,4,"{""n_estimators"": 80, ""min_samples_leaf"": 5, ""max_features"": 0.5, ""max_samples"": 0.5}",0.6166,0.6586,0.0853,0.7803,0.8618,0.5976,0.716,49.5

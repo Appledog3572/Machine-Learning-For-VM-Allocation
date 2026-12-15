@@ -1,0 +1,9 @@
+type,rows,positives
+azure,100000,1720
+pressure,100000,426
+periodic,100000,708
+steady,100000,0
+bursty,100000,1364
+ramp,100000,121
+sudden,100000,70
+mixed,100000,509

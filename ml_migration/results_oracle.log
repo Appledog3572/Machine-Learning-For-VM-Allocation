@@ -1,0 +1,17 @@
+                                                    high_pct  mig_per_case  reject_pct   hosts  energy_per_case
+method                                                                                                         
+oracle fut12 placement, no migration                  0.0965        0.0000      2.1632  5.4585           5.6468
+oracle fut12 placement + oracle migration             0.0323        0.2271      2.1667  5.4591           5.6472
+oracle fut12 placement + oracle migration, relaxed    0.0323        0.2271      2.1667  5.4591           5.6472
+oracle now placement, no migration                    0.4481        0.0000      1.7812  5.3479           5.5609
+oracle now placement + oracle migration               0.0347        1.7250      1.7882  5.3649           5.5756
+oracle now placement + oracle migration, relaxed      0.0332        1.7146      1.7882  5.3637           5.5745
+                                                   high_pct                 mig_per_case                
+split                                                 test1   test2   test3        test1   test2   test3
+method                                                                                                  
+oracle fut12 placement, no migration                 0.1149  0.0964  0.0782       0.0000  0.0000  0.0000
+oracle fut12 placement + oracle migration            0.0381  0.0309  0.0278       0.2438  0.2062  0.2312
+oracle fut12 placement + oracle migration, relaxed   0.0381  0.0309  0.0278       0.2438  0.2062  0.2312
+oracle now placement, no migration                   0.4770  0.5127  0.3546       0.0000  0.0000  0.0000
+oracle now placement + oracle migration              0.0347  0.0366  0.0328       1.7312  1.9250  1.5188
+oracle now placement + oracle migration, relaxed     0.0318  0.0351  0.0328       1.7125  1.9250  1.5062

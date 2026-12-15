@@ -1,0 +1,61 @@
+group,migrate,method,k,high,slots,rej,vms,mig,hosts,high_load_pct,reject_pct
+B: Azure 5/50,False,first-fit,1.0,0,750,0,55,0,8.2727,0.0,0.0
+B: Azure 5/50,False,best-fit,1.0,0,750,0,55,0,8.2727,0.0,0.0
+B: Azure 5/50,False,prev,1.0,0,750,0,55,0,8.4091,0.0,0.0
+B: Azure 5/50,False,ML (universal v2),1.0,0,750,0,55,0,8.4545,0.0,0.0
+B: Azure 5/50,False,ML (trained incl. pressure type),1.0,0,750,0,55,0,8.4545,0.0,0.0
+B: Azure 5/50,False,perfect next,1.0,0,750,0,55,0,8.7879,0.0,0.0
+B: Azure 5/50,True,first-fit,1.0,0,750,0,55,0,8.2727,0.0,0.0
+B: Azure 5/50,True,best-fit,1.0,0,750,0,55,0,8.2727,0.0,0.0
+B: Azure 5/50,True,prev,1.0,0,750,0,55,0,8.4091,0.0,0.0
+B: Azure 5/50,True,ML (universal v2),1.0,0,750,0,55,0,8.4545,0.0,0.0
+B: Azure 5/50,True,ML (trained incl. pressure type),1.0,0,750,0,55,0,8.4545,0.0,0.0
+B: Azure 5/50,True,perfect next,1.0,0,750,0,55,0,8.7879,0.0,0.0
+B: Azure peak (12),False,first-fit,1.0,36,504,0,48,0,2.7857,7.1429,0.0
+B: Azure peak (12),False,best-fit,1.0,36,504,0,48,0,2.7857,7.1429,0.0
+B: Azure peak (12),False,prev,1.0,36,504,0,48,0,2.7857,7.1429,0.0
+B: Azure peak (12),False,ML (universal v2),1.0,29,504,0,48,0,2.7857,5.754,0.0
+B: Azure peak (12),False,ML (trained incl. pressure type),1.0,32,504,0,48,0,2.7857,6.3492,0.0
+B: Azure peak (12),False,perfect next,1.0,0,504,0,48,0,2.7857,0.0,0.0
+B: Azure peak (12),True,first-fit,1.0,12,504,0,48,12,2.7857,2.381,0.0
+B: Azure peak (12),True,best-fit,1.0,12,504,0,48,12,2.7857,2.381,0.0
+B: Azure peak (12),True,prev,1.0,12,504,0,48,12,2.7857,2.381,0.0
+B: Azure peak (12),True,ML (universal v2),1.0,15,504,0,48,6,2.7857,2.9762,0.0
+B: Azure peak (12),True,ML (trained incl. pressure type),1.0,18,504,0,48,7,2.7857,3.5714,0.0
+B: Azure peak (12),True,perfect next,1.0,0,504,0,48,0,2.7857,0.0,0.0
+B: Stress-Ramp (3),False,first-fit,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Ramp (3),False,best-fit,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Ramp (3),False,prev,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Ramp (3),False,ML (universal v2),1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Ramp (3),False,ML (trained incl. pressure type),1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Ramp (3),False,perfect next,1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Ramp (3),True,first-fit,1.0,3,528,0,21,6,3.4091,0.5682,0.0
+B: Stress-Ramp (3),True,best-fit,1.0,3,528,0,21,6,3.2955,0.5682,0.0
+B: Stress-Ramp (3),True,prev,1.0,3,528,0,21,3,3.2955,0.5682,0.0
+B: Stress-Ramp (3),True,ML (universal v2),1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Ramp (3),True,ML (trained incl. pressure type),1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Ramp (3),True,perfect next,1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Sudden (3),False,first-fit,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Sudden (3),False,best-fit,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Sudden (3),False,prev,1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Sudden (3),False,ML (universal v2),1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Sudden (3),False,ML (trained incl. pressure type),1.0,9,528,0,21,0,3.2955,1.7045,0.0
+B: Stress-Sudden (3),False,perfect next,1.0,0,528,0,21,0,3.2955,0.0,0.0
+B: Stress-Sudden (3),True,first-fit,1.0,3,528,0,21,6,3.4091,0.5682,0.0
+B: Stress-Sudden (3),True,best-fit,1.0,3,528,0,21,6,3.2955,0.5682,0.0
+B: Stress-Sudden (3),True,prev,1.0,3,528,0,21,3,3.2955,0.5682,0.0
+B: Stress-Sudden (3),True,ML (universal v2),1.0,3,528,0,21,3,3.2955,0.5682,0.0
+B: Stress-Sudden (3),True,ML (trained incl. pressure type),1.0,3,528,0,21,3,3.2955,0.5682,0.0
+B: Stress-Sudden (3),True,perfect next,1.0,0,528,0,21,0,3.2955,0.0,0.0
+Pressure,False,first-fit,1.0,146,35504,37,2400,0,5.289,0.4112,1.5417
+Pressure,False,best-fit,1.0,153,35504,37,2400,0,5.3016,0.4309,1.5417
+Pressure,False,prev,1.0,168,35504,37,2400,0,5.3342,0.4732,1.5417
+Pressure,False,ML (universal v2),1.0,163,35504,39,2400,0,5.3241,0.4591,1.625
+Pressure,False,ML (trained incl. pressure type),1.0,171,35504,37,2400,0,5.3443,0.4816,1.5417
+Pressure,False,perfect next,1.0,146,35504,37,2400,0,5.3131,0.4112,1.5417
+Pressure,True,first-fit,1.0,57,35504,38,2400,40,5.2866,0.1605,1.5833
+Pressure,True,best-fit,1.0,35,35504,38,2400,43,5.3218,0.0986,1.5833
+Pressure,True,prev,1.0,50,35504,38,2400,43,5.3342,0.1408,1.5833
+Pressure,True,ML (universal v2),1.0,141,35504,39,2400,8,5.3342,0.3971,1.625
+Pressure,True,ML (trained incl. pressure type),1.0,67,35504,39,2400,33,5.3366,0.1887,1.625
+Pressure,True,perfect next,1.0,9,35504,37,2400,42,5.3285,0.0253,1.5417

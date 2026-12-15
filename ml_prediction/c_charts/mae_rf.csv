@@ -1,0 +1,16 @@
+workload,version,target,ml_mae,previous_slot_mae,ml_improvement_percent,evaluated_records
+Azure,rf_split,level,12.046,12.617,4.52,60
+Azure,rf_universal,delta,12.133,12.617,3.83,60
+Azure,rf_universal_bal,level,10.668,12.617,15.44,60
+Periodic,rf_split,delta,19.453,201.284,90.34,190
+Periodic,rf_universal,delta,47.488,201.284,76.41,190
+Periodic,rf_universal_bal,level,26.76,201.284,86.71,190
+Steady,rf_split,level,113.355,51.026,-122.15,190
+Steady,rf_universal,delta,42.736,51.026,16.25,190
+Steady,rf_universal_bal,level,41.039,51.026,19.57,190
+Stress-Ramp,rf_split,delta,13.571,14.694,7.65,193
+Stress-Ramp,rf_universal,delta,17.997,14.694,-22.48,193
+Stress-Ramp,rf_universal_bal,level,19.527,14.694,-32.89,193
+Stress-Sudden,rf_split,delta,13.907,14.756,5.75,193
+Stress-Sudden,rf_universal,delta,15.409,14.756,-4.42,193
+Stress-Sudden,rf_universal_bal,level,18.09,14.756,-22.59,193

@@ -1,0 +1,5 @@
+model,n,mae_pct,mae_mips,p95_abs_err_pct,under_rate,mean_under_pct,n_trials,best_params
+baseline_last_value,143764.0,2.162961093418316,53.9879347151066,8.150025247234401,0.521076208230155,2.0759967869190663,,
+ridge,,1.877667133960845,,,0.3291296847611363,,1.0,"{""alpha"": 1.0}"
+random_forest,,1.318859806690747,,,0.28908488912384184,,1.0,"{""n_estimators"": 80, ""min_samples_leaf"": 20, ""max_features"": 0.5, ""max_samples"": 0.3}"
+gbdt,,1.357120091548782,,,0.34375086948053757,,1.0,"{""max_iter"": 300, ""learning_rate"": 0.08, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 50, ""l2_regularization"": 1.0}"

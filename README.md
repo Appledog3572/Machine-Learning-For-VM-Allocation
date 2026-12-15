@@ -63,6 +63,12 @@ python tools/ml_predictions.py B_VM測資/data/azure_v2_5vm out/predictions/azur
 
 `host_slots.csv` 與 `summary.csv` 是用「放置結果 + 實際 workload」事後計算，不用預測值；時段範圍為 `[最小 start_slot, 最大 end_slot)`。
 
+## C：ML 預測與遷移（`ml_prediction/`、`sim_migration/`）
+
+- `ml_prediction/`：VM 負載預測模型、主機 ML（預測主機下一格會不會超載），以及 Python 版的放置 / 遷移模擬，說明見 [`ml_prediction/README.md`](ml_prediction/README.md)。
+- `sim_migration/`：`sim/` 的複本加上 VM 遷移（CloudSim live migration），比較四種方法：ML×1 + 主機 ML、ML×1 + 等超載再遷移、ML×1 不遷移、傳統作法（上一格放置 + 等超載再遷移）。不加 `--migrate` 時和 `sim/` 的輸出逐位元相同。
+- 跑完整比較：`powershell -ExecutionPolicy Bypass -File .\sim_migration\test_migration.ps1`（約 3–5 分鐘），畫圖：在 `sim_migration` 裡 `python tools\plot_cloudsim_results.py`。說明見 [`sim_migration/README_migration.md`](sim_migration/README_migration.md)。
+
 ## Dashboard（回放實驗紀錄）
 
 [`dashboard/index.html`](dashboard/index.html) 是單一 HTML 檔，不需要 server 或網路：用瀏覽器直接開，

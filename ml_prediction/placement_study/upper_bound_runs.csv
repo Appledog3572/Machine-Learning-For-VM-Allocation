@@ -1,0 +1,281 @@
+group,case,method,k,high_load_slots,host_slots,rejected,vms,migrations,avg_hosts_in_use
+B: Azure 5/50,azure_v2_5vm,first-fit,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,best-fit,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,load-prev,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,prev x1.15,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,prev x1.25,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,hist-max12,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,ml-next,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,ml-peak1h,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,oracle-next,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_5vm,oracle-peak1h,1.0,0,24,0,5,0,2.0
+B: Azure 5/50,azure_v2_50vm,first-fit,1.0,0,726,0,50,0,14.545454545454545
+B: Azure 5/50,azure_v2_50vm,best-fit,1.0,0,726,0,50,0,14.545454545454545
+B: Azure 5/50,azure_v2_50vm,load-prev,1.0,0,726,0,50,0,14.818181818181818
+B: Azure 5/50,azure_v2_50vm,prev x1.15,1.0,0,726,0,50,0,14.818181818181818
+B: Azure 5/50,azure_v2_50vm,prev x1.25,1.0,0,726,0,50,0,14.818181818181818
+B: Azure 5/50,azure_v2_50vm,hist-max12,1.0,0,726,0,50,0,14.909090909090908
+B: Azure 5/50,azure_v2_50vm,ml-next,1.0,0,726,0,50,0,14.909090909090908
+B: Azure 5/50,azure_v2_50vm,ml-peak1h,1.0,0,726,0,50,0,14.909090909090908
+B: Azure 5/50,azure_v2_50vm,oracle-next,1.0,0,726,0,50,0,15.575757575757576
+B: Azure 5/50,azure_v2_50vm,oracle-peak1h,1.0,0,726,0,50,0,14.818181818181818
+B: Azure peak (12),case_01,first-fit,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,best-fit,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,load-prev,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,prev x1.15,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,ml-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,ml-peak1h,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_01,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,first-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,best-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,load-prev,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,ml-next,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_02,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,first-fit,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,best-fit,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,load-prev,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,ml-next,1.0,4,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_03,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,first-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,best-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,load-prev,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,ml-next,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,ml-peak1h,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_04,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,first-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,best-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,load-prev,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,ml-next,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_05,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,first-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,best-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,load-prev,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,prev x1.15,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,ml-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_06,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,first-fit,1.0,6,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,best-fit,1.0,6,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,load-prev,1.0,6,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,ml-next,1.0,6,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_07,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,first-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,best-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,load-prev,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,ml-next,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,ml-peak1h,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_08,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,first-fit,1.0,1,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,best-fit,1.0,1,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,load-prev,1.0,1,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,ml-next,1.0,1,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,ml-peak1h,1.0,1,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_09,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,first-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,best-fit,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,load-prev,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,ml-next,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,ml-peak1h,1.0,2,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_10,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,first-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,best-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,load-prev,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,ml-next,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_11,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,first-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,best-fit,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,load-prev,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,prev x1.15,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,prev x1.25,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,hist-max12,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,ml-next,1.0,3,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,ml-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,oracle-next,1.0,0,42,0,4,0,2.7857142857142856
+B: Azure peak (12),case_12,oracle-peak1h,1.0,0,42,0,4,0,2.7857142857142856
+B: Stress-Ramp (3),seed_44,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,prev x1.15,1.0,3,176,0,7,0,3.3636363636363638
+B: Stress-Ramp (3),seed_44,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Ramp (3),seed_44,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,ml-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,ml-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_44,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,prev x1.15,1.0,0,176,0,7,0,3.3636363636363638
+B: Stress-Ramp (3),seed_55,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Ramp (3),seed_55,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,ml-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,ml-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_55,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,prev x1.15,1.0,0,176,0,7,0,3.3636363636363638
+B: Stress-Ramp (3),seed_66,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Ramp (3),seed_66,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,ml-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,ml-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Ramp (3),seed_66,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,prev x1.15,1.0,3,176,0,7,0,3.3636363636363638
+B: Stress-Sudden (3),seed_44,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Sudden (3),seed_44,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,ml-next,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,ml-peak1h,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_44,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,prev x1.15,1.0,0,176,0,7,0,3.3636363636363638
+B: Stress-Sudden (3),seed_55,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Sudden (3),seed_55,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,ml-next,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,ml-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_55,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,first-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,best-fit,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,load-prev,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,prev x1.15,1.0,0,176,0,7,0,3.3636363636363638
+B: Stress-Sudden (3),seed_66,prev x1.25,1.0,0,176,0,7,0,3.4318181818181817
+B: Stress-Sudden (3),seed_66,hist-max12,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,ml-next,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,ml-peak1h,1.0,3,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,oracle-next,1.0,0,176,0,7,0,3.2954545454545454
+B: Stress-Sudden (3),seed_66,oracle-peak1h,1.0,0,176,0,7,0,3.2954545454545454
+Pressure,seed_1,first-fit,1.0,4,904,0,60,0,5.132743362831858
+Pressure,seed_1,best-fit,1.0,0,904,0,60,0,5.238938053097345
+Pressure,seed_1,load-prev,1.0,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,prev x1.15,1.0,0,904,0,60,0,5.088495575221239
+Pressure,seed_1,prev x1.25,1.0,0,904,0,60,0,5.150442477876106
+Pressure,seed_1,hist-max12,1.0,0,904,0,60,0,5.212389380530974
+Pressure,seed_1,ml-next,1.0,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ml-peak1h,1.0,0,904,0,60,0,5.212389380530974
+Pressure,seed_1,oracle-next,1.0,0,904,0,60,0,5.548672566371682
+Pressure,seed_1,oracle-peak1h,1.0,0,904,0,60,0,5.04424778761062
+Pressure,seed_2,first-fit,1.0,28,864,1,60,0,6.185185185185185
+Pressure,seed_2,best-fit,1.0,22,864,2,60,0,6.166666666666667
+Pressure,seed_2,load-prev,1.0,15,864,2,60,0,6.027777777777778
+Pressure,seed_2,prev x1.15,1.0,6,864,3,60,0,6.2592592592592595
+Pressure,seed_2,prev x1.25,1.0,6,864,2,60,0,6.018518518518518
+Pressure,seed_2,hist-max12,1.0,8,864,3,60,0,6.324074074074074
+Pressure,seed_2,ml-next,1.0,19,864,3,60,0,6.194444444444445
+Pressure,seed_2,ml-peak1h,1.0,15,864,2,60,0,5.944444444444445
+Pressure,seed_2,oracle-next,1.0,15,864,1,60,0,6.175925925925926
+Pressure,seed_2,oracle-peak1h,1.0,6,864,2,60,0,6.12962962962963
+Pressure,seed_3,first-fit,1.0,0,856,0,60,0,5.383177570093458
+Pressure,seed_3,best-fit,1.0,2,856,0,60,0,5.271028037383178
+Pressure,seed_3,load-prev,1.0,4,856,0,60,0,5.177570093457944
+Pressure,seed_3,prev x1.15,1.0,10,856,0,60,0,5.336448598130841
+Pressure,seed_3,prev x1.25,1.0,7,856,0,60,0,5.271028037383178
+Pressure,seed_3,hist-max12,1.0,0,856,0,60,0,5.280373831775701
+Pressure,seed_3,ml-next,1.0,1,856,0,60,0,5.4766355140186915
+Pressure,seed_3,ml-peak1h,1.0,0,856,0,60,0,5.280373831775701
+Pressure,seed_3,oracle-next,1.0,8,856,0,60,0,5.233644859813084
+Pressure,seed_3,oracle-peak1h,1.0,2,856,0,60,0,5.261682242990654
+Pressure,seed_4,first-fit,1.0,7,912,0,60,0,5.62280701754386
+Pressure,seed_4,best-fit,1.0,7,912,0,60,0,5.649122807017544
+Pressure,seed_4,load-prev,1.0,7,912,0,60,0,5.43859649122807
+Pressure,seed_4,prev x1.15,1.0,7,912,1,60,0,5.421052631578948
+Pressure,seed_4,prev x1.25,1.0,7,912,1,60,0,5.482456140350878
+Pressure,seed_4,hist-max12,1.0,5,912,1,60,0,5.421052631578948
+Pressure,seed_4,ml-next,1.0,7,912,0,60,0,5.447368421052632
+Pressure,seed_4,ml-peak1h,1.0,7,912,0,60,0,5.464912280701754
+Pressure,seed_4,oracle-next,1.0,7,912,0,60,0,5.271929824561403
+Pressure,seed_4,oracle-peak1h,1.0,7,912,0,60,0,5.447368421052632
+Pressure,seed_5,first-fit,1.0,0,848,0,60,0,5.150943396226415
+Pressure,seed_5,best-fit,1.0,5,848,0,60,0,5.216981132075472
+Pressure,seed_5,load-prev,1.0,11,848,0,60,0,5.056603773584905
+Pressure,seed_5,prev x1.15,1.0,0,848,0,60,0,5.613207547169812
+Pressure,seed_5,prev x1.25,1.0,0,848,0,60,0,5.7924528301886795
+Pressure,seed_5,hist-max12,1.0,5,848,0,60,0,5.518867924528302
+Pressure,seed_5,ml-next,1.0,11,848,0,60,0,5.19811320754717
+Pressure,seed_5,ml-peak1h,1.0,0,848,0,60,0,5.188679245283019
+Pressure,seed_5,oracle-next,1.0,1,848,0,60,0,5.169811320754717
+Pressure,seed_5,oracle-peak1h,1.0,0,848,0,60,0,5.39622641509434
+Pressure,seed_6,first-fit,1.0,2,904,0,60,0,4.752212389380531
+Pressure,seed_6,best-fit,1.0,0,904,0,60,0,4.646017699115045
+Pressure,seed_6,load-prev,1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,prev x1.15,1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,prev x1.25,1.0,0,904,0,60,0,5.150442477876106
+Pressure,seed_6,hist-max12,1.0,0,904,0,60,0,4.699115044247788
+Pressure,seed_6,ml-next,1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ml-peak1h,1.0,2,904,0,60,0,4.707964601769912
+Pressure,seed_6,oracle-next,1.0,0,904,0,60,0,5.017699115044247
+Pressure,seed_6,oracle-peak1h,1.0,0,904,0,60,0,4.982300884955753
+Pressure,seed_7,first-fit,1.0,6,904,0,60,0,5.725663716814159
+Pressure,seed_7,best-fit,1.0,4,904,0,60,0,5.389380530973451
+Pressure,seed_7,load-prev,1.0,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,prev x1.15,1.0,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,prev x1.25,1.0,7,904,0,60,0,5.6371681415929205
+Pressure,seed_7,hist-max12,1.0,7,904,0,60,0,5.592920353982301
+Pressure,seed_7,ml-next,1.0,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,ml-peak1h,1.0,7,904,0,60,0,5.628318584070796
+Pressure,seed_7,oracle-next,1.0,7,904,0,60,0,5.6371681415929205
+Pressure,seed_7,oracle-peak1h,1.0,4,904,0,60,0,5.8584070796460175
+Pressure,seed_8,first-fit,1.0,0,840,5,60,0,5.314285714285714
+Pressure,seed_8,best-fit,1.0,0,840,4,60,0,5.257142857142857
+Pressure,seed_8,load-prev,1.0,1,840,4,60,0,5.6
+Pressure,seed_8,prev x1.15,1.0,0,840,4,60,0,5.495238095238095
+Pressure,seed_8,prev x1.25,1.0,0,840,5,60,0,5.609523809523809
+Pressure,seed_8,hist-max12,1.0,1,840,4,60,0,5.419047619047619
+Pressure,seed_8,ml-next,1.0,1,840,4,60,0,5.247619047619048
+Pressure,seed_8,ml-peak1h,1.0,3,840,4,60,0,5.371428571428571
+Pressure,seed_8,oracle-next,1.0,0,840,4,60,0,5.6
+Pressure,seed_8,oracle-peak1h,1.0,0,840,4,60,0,5.228571428571429

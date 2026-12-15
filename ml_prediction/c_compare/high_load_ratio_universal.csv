@@ -1,0 +1,6 @@
+group,best-fit,first-fit,load-ml,load-prev
+azure_v2_5vm,0.0,0.0,0.0,0.0
+azure_v2_50vm,0.0,0.0,0.0,0.0
+azure_peak_holdout,0.0714,0.0714,0.0575,0.0714
+stress_ramp,0.017,0.017,0.0,0.017
+stress_sudden,0.017,0.017,0.017,0.017

@@ -1,0 +1,1441 @@
+group,case,method,k,high_load_slots,host_slots,rejected,vms,migrations,avg_hosts_in_use
+Pressure,seed_1,perfect next,1.0,0,904,0,60,0,5.548672566371682
+Pressure,seed_1,prev (reactive),0.9,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,ML next (universal v2),0.9,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ML peak 1h (universal),0.9,0,904,0,60,0,5.212389380530974
+Pressure,seed_1,ML next (trained incl. pressure type),0.9,0,904,0,60,0,5.380530973451328
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),0.9,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,prev (reactive),0.95,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,ML next (universal v2),0.95,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ML peak 1h (universal),0.95,0,904,0,60,0,5.212389380530974
+Pressure,seed_1,ML next (trained incl. pressure type),0.95,0,904,0,60,0,5.380530973451328
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),0.95,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,prev (reactive),1.0,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,ML next (universal v2),1.0,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ML peak 1h (universal),1.0,0,904,0,60,1,5.053097345132743
+Pressure,seed_1,ML next (trained incl. pressure type),1.0,0,904,0,60,0,5.380530973451328
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),1.0,0,904,0,60,2,5.168141592920354
+Pressure,seed_1,prev (reactive),1.05,0,904,0,60,0,5.1415929203539825
+Pressure,seed_1,ML next (universal v2),1.05,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ML peak 1h (universal),1.05,0,904,0,60,9,4.95575221238938
+Pressure,seed_1,ML next (trained incl. pressure type),1.05,0,904,0,60,0,5.380530973451328
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),1.05,0,904,0,60,6,5.256637168141593
+Pressure,seed_1,prev (reactive),1.1,0,904,0,60,6,5.238938053097345
+Pressure,seed_1,ML next (universal v2),1.1,0,904,0,60,0,5.3628318584070795
+Pressure,seed_1,ML peak 1h (universal),1.1,0,904,0,60,14,5.0265486725663715
+Pressure,seed_1,ML next (trained incl. pressure type),1.1,0,904,0,60,1,5.380530973451328
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),1.1,0,904,0,60,8,5.31858407079646
+Pressure,seed_1,prev (reactive),1.15,0,904,0,60,6,5.035398230088496
+Pressure,seed_1,ML next (universal v2),1.15,0,904,0,60,3,5.008849557522124
+Pressure,seed_1,ML peak 1h (universal),1.15,0,904,0,60,15,5.274336283185841
+Pressure,seed_1,ML next (trained incl. pressure type),1.15,0,904,0,60,2,5.088495575221239
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),1.15,0,904,0,60,12,5.407079646017699
+Pressure,seed_1,prev (reactive),1.2,0,904,0,60,6,5.424778761061947
+Pressure,seed_1,ML next (universal v2),1.2,0,904,0,60,4,5.283185840707965
+Pressure,seed_1,ML peak 1h (universal),1.2,0,904,1,60,22,5.238938053097345
+Pressure,seed_1,ML next (trained incl. pressure type),1.2,0,904,0,60,4,5.256637168141593
+Pressure,seed_1,ML peak 1h (trained incl. pressure type),1.2,0,904,0,60,13,5.584070796460177
+Pressure,seed_2,perfect next,1.0,5,864,1,60,4,6.277777777777778
+Pressure,seed_2,prev (reactive),0.9,16,864,2,60,1,6.064814814814815
+Pressure,seed_2,ML next (universal v2),0.9,19,864,3,60,0,6.194444444444445
+Pressure,seed_2,ML peak 1h (universal),0.9,25,864,2,60,1,6.212962962962963
+Pressure,seed_2,ML next (trained incl. pressure type),0.9,28,864,2,60,0,6.12962962962963
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),0.9,25,864,2,60,1,6.074074074074074
+Pressure,seed_2,prev (reactive),0.95,8,864,3,60,2,5.7407407407407405
+Pressure,seed_2,ML next (universal v2),0.95,19,864,3,60,0,6.194444444444445
+Pressure,seed_2,ML peak 1h (universal),0.95,18,864,2,60,4,6.296296296296297
+Pressure,seed_2,ML next (trained incl. pressure type),0.95,12,864,2,60,1,6.0
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),0.95,5,864,3,60,3,6.055555555555555
+Pressure,seed_2,prev (reactive),1.0,4,864,2,60,2,6.203703703703703
+Pressure,seed_2,ML next (universal v2),1.0,19,864,3,60,0,6.194444444444445
+Pressure,seed_2,ML peak 1h (universal),1.0,4,864,3,60,7,6.333333333333333
+Pressure,seed_2,ML next (trained incl. pressure type),1.0,6,864,3,60,3,6.166666666666667
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),1.0,3,864,3,60,3,6.203703703703703
+Pressure,seed_2,prev (reactive),1.05,3,864,3,60,5,6.018518518518518
+Pressure,seed_2,ML next (universal v2),1.05,9,864,3,60,4,6.111111111111111
+Pressure,seed_2,ML peak 1h (universal),1.05,6,864,2,60,12,6.416666666666667
+Pressure,seed_2,ML next (trained incl. pressure type),1.05,3,864,2,60,4,6.064814814814815
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),1.05,4,864,2,60,8,6.175925925925926
+Pressure,seed_2,prev (reactive),1.1,1,864,3,60,9,6.453703703703703
+Pressure,seed_2,ML next (universal v2),1.1,7,864,3,60,6,6.092592592592593
+Pressure,seed_2,ML peak 1h (universal),1.1,0,864,3,60,15,6.046296296296297
+Pressure,seed_2,ML next (trained incl. pressure type),1.1,1,864,3,60,5,6.472222222222222
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),1.1,0,864,3,60,18,6.425925925925926
+Pressure,seed_2,prev (reactive),1.15,0,864,3,60,8,6.268518518518518
+Pressure,seed_2,ML next (universal v2),1.15,0,864,3,60,7,6.203703703703703
+Pressure,seed_2,ML peak 1h (universal),1.15,0,864,3,60,22,6.324074074074074
+Pressure,seed_2,ML next (trained incl. pressure type),1.15,1,864,3,60,9,6.2407407407407405
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),1.15,0,864,2,60,17,6.277777777777778
+Pressure,seed_2,prev (reactive),1.2,0,864,3,60,12,6.314814814814815
+Pressure,seed_2,ML next (universal v2),1.2,1,864,3,60,10,5.953703703703703
+Pressure,seed_2,ML peak 1h (universal),1.2,4,864,2,60,26,6.388888888888889
+Pressure,seed_2,ML next (trained incl. pressure type),1.2,1,864,3,60,14,6.527777777777778
+Pressure,seed_2,ML peak 1h (trained incl. pressure type),1.2,0,864,3,60,23,6.194444444444445
+Pressure,seed_3,perfect next,1.0,0,856,0,60,2,5.392523364485982
+Pressure,seed_3,prev (reactive),0.9,4,856,0,60,0,5.177570093457944
+Pressure,seed_3,ML next (universal v2),0.9,1,856,0,60,0,5.4766355140186915
+Pressure,seed_3,ML peak 1h (universal),0.9,0,856,0,60,0,5.280373831775701
+Pressure,seed_3,ML next (trained incl. pressure type),0.9,3,856,0,60,0,5.383177570093458
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),0.9,10,856,0,60,0,5.383177570093458
+Pressure,seed_3,prev (reactive),0.95,4,856,0,60,0,5.177570093457944
+Pressure,seed_3,ML next (universal v2),0.95,1,856,0,60,0,5.4766355140186915
+Pressure,seed_3,ML peak 1h (universal),0.95,0,856,0,60,0,5.280373831775701
+Pressure,seed_3,ML next (trained incl. pressure type),0.95,3,856,0,60,0,5.383177570093458
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),0.95,6,856,0,60,2,5.205607476635514
+Pressure,seed_3,prev (reactive),1.0,2,856,0,60,2,5.355140186915888
+Pressure,seed_3,ML next (universal v2),1.0,1,856,0,60,0,5.4766355140186915
+Pressure,seed_3,ML peak 1h (universal),1.0,0,856,0,60,1,5.308411214953271
+Pressure,seed_3,ML next (trained incl. pressure type),1.0,2,856,0,60,0,5.401869158878505
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),1.0,1,856,0,60,4,5.392523364485982
+Pressure,seed_3,prev (reactive),1.05,2,856,0,60,4,5.224299065420561
+Pressure,seed_3,ML next (universal v2),1.05,1,856,0,60,1,5.4485981308411215
+Pressure,seed_3,ML peak 1h (universal),1.05,0,856,0,60,3,5.4672897196261685
+Pressure,seed_3,ML next (trained incl. pressure type),1.05,1,856,0,60,3,5.299065420560748
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),1.05,0,856,0,60,5,5.5046728971962615
+Pressure,seed_3,prev (reactive),1.1,0,856,0,60,6,5.271028037383178
+Pressure,seed_3,ML next (universal v2),1.1,1,856,0,60,2,5.299065420560748
+Pressure,seed_3,ML peak 1h (universal),1.1,0,856,0,60,15,5.345794392523365
+Pressure,seed_3,ML next (trained incl. pressure type),1.1,1,856,0,60,5,5.299065420560748
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),1.1,0,856,0,60,7,5.4485981308411215
+Pressure,seed_3,prev (reactive),1.15,0,856,0,60,9,5.186915887850467
+Pressure,seed_3,ML next (universal v2),1.15,1,856,0,60,3,5.429906542056075
+Pressure,seed_3,ML peak 1h (universal),1.15,0,856,0,60,15,5.4953271028037385
+Pressure,seed_3,ML next (trained incl. pressure type),1.15,0,856,0,60,6,5.364485981308412
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),1.15,0,856,0,60,11,5.607476635514018
+Pressure,seed_3,prev (reactive),1.2,0,856,0,60,12,5.5233644859813085
+Pressure,seed_3,ML next (universal v2),1.2,1,856,0,60,5,5.280373831775701
+Pressure,seed_3,ML peak 1h (universal),1.2,0,856,0,60,19,5.822429906542056
+Pressure,seed_3,ML next (trained incl. pressure type),1.2,0,856,0,60,10,5.4485981308411215
+Pressure,seed_3,ML peak 1h (trained incl. pressure type),1.2,0,856,0,60,20,5.570093457943925
+Pressure,seed_4,perfect next,1.0,0,912,0,60,3,5.649122807017544
+Pressure,seed_4,prev (reactive),0.9,7,912,0,60,0,5.43859649122807
+Pressure,seed_4,ML next (universal v2),0.9,7,912,0,60,0,5.447368421052632
+Pressure,seed_4,ML peak 1h (universal),0.9,7,912,0,60,0,5.464912280701754
+Pressure,seed_4,ML next (trained incl. pressure type),0.9,7,912,0,60,0,5.271929824561403
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),0.9,7,912,0,60,0,5.526315789473684
+Pressure,seed_4,prev (reactive),0.95,6,912,0,60,1,5.385964912280702
+Pressure,seed_4,ML next (universal v2),0.95,7,912,0,60,0,5.447368421052632
+Pressure,seed_4,ML peak 1h (universal),0.95,6,912,0,60,3,5.245614035087719
+Pressure,seed_4,ML next (trained incl. pressure type),0.95,7,912,0,60,0,5.271929824561403
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),0.95,3,912,0,60,2,5.552631578947368
+Pressure,seed_4,prev (reactive),1.0,2,912,0,60,2,5.421052631578948
+Pressure,seed_4,ML next (universal v2),1.0,7,912,0,60,1,5.324561403508772
+Pressure,seed_4,ML peak 1h (universal),1.0,1,912,0,60,6,5.7894736842105265
+Pressure,seed_4,ML next (trained incl. pressure type),1.0,4,912,0,60,2,5.421052631578948
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),1.0,1,912,0,60,4,5.605263157894737
+Pressure,seed_4,prev (reactive),1.05,0,912,0,60,3,5.5964912280701755
+Pressure,seed_4,ML next (universal v2),1.05,6,912,0,60,3,5.394736842105263
+Pressure,seed_4,ML peak 1h (universal),1.05,1,912,0,60,14,5.4035087719298245
+Pressure,seed_4,ML next (trained incl. pressure type),1.05,1,912,0,60,5,5.62280701754386
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),1.05,1,912,0,60,9,5.535087719298246
+Pressure,seed_4,prev (reactive),1.1,0,912,0,60,7,5.324561403508772
+Pressure,seed_4,ML next (universal v2),1.1,4,912,0,60,5,5.368421052631579
+Pressure,seed_4,ML peak 1h (universal),1.1,0,912,1,60,15,5.649122807017544
+Pressure,seed_4,ML next (trained incl. pressure type),1.1,1,912,0,60,5,5.535087719298246
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),1.1,1,912,1,60,12,5.5701754385964914
+Pressure,seed_4,prev (reactive),1.15,0,912,1,60,11,5.087719298245614
+Pressure,seed_4,ML next (universal v2),1.15,2,912,0,60,8,5.517543859649122
+Pressure,seed_4,ML peak 1h (universal),1.15,0,912,1,60,18,5.771929824561403
+Pressure,seed_4,ML next (trained incl. pressure type),1.15,1,912,0,60,6,5.482456140350878
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),1.15,0,912,2,60,15,5.5701754385964914
+Pressure,seed_4,prev (reactive),1.2,0,912,1,60,13,5.780701754385965
+Pressure,seed_4,ML next (universal v2),1.2,2,912,1,60,10,5.605263157894737
+Pressure,seed_4,ML peak 1h (universal),1.2,1,912,2,60,25,5.175438596491228
+Pressure,seed_4,ML next (trained incl. pressure type),1.2,0,912,1,60,13,5.543859649122807
+Pressure,seed_4,ML peak 1h (trained incl. pressure type),1.2,1,912,2,60,18,5.368421052631579
+Pressure,seed_5,perfect next,1.0,0,848,0,60,1,5.339622641509434
+Pressure,seed_5,prev (reactive),0.9,7,848,0,60,1,5.3584905660377355
+Pressure,seed_5,ML next (universal v2),0.9,11,848,0,60,0,5.19811320754717
+Pressure,seed_5,ML peak 1h (universal),0.9,0,848,0,60,0,5.216981132075472
+Pressure,seed_5,ML next (trained incl. pressure type),0.9,0,848,0,60,0,5.066037735849057
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),0.9,0,848,0,60,0,5.150943396226415
+Pressure,seed_5,prev (reactive),0.95,6,848,0,60,1,5.367924528301887
+Pressure,seed_5,ML next (universal v2),0.95,9,848,0,60,1,5.028301886792453
+Pressure,seed_5,ML peak 1h (universal),0.95,0,848,0,60,0,5.216981132075472
+Pressure,seed_5,ML next (trained incl. pressure type),0.95,0,848,0,60,0,5.066037735849057
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),0.95,0,848,0,60,2,5.160377358490566
+Pressure,seed_5,prev (reactive),1.0,2,848,0,60,2,5.330188679245283
+Pressure,seed_5,ML next (universal v2),1.0,6,848,0,60,1,5.339622641509434
+Pressure,seed_5,ML peak 1h (universal),1.0,0,848,0,60,4,5.716981132075472
+Pressure,seed_5,ML next (trained incl. pressure type),1.0,0,848,0,60,0,5.066037735849057
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),1.0,1,848,0,60,6,5.5
+Pressure,seed_5,prev (reactive),1.05,0,848,0,60,2,5.433962264150943
+Pressure,seed_5,ML next (universal v2),1.05,5,848,0,60,1,5.2075471698113205
+Pressure,seed_5,ML peak 1h (universal),1.05,0,848,0,60,8,5.830188679245283
+Pressure,seed_5,ML next (trained incl. pressure type),1.05,0,848,0,60,4,5.773584905660377
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),1.05,0,848,0,60,10,5.726415094339623
+Pressure,seed_5,prev (reactive),1.1,0,848,0,60,6,5.660377358490566
+Pressure,seed_5,ML next (universal v2),1.1,2,848,0,60,2,5.39622641509434
+Pressure,seed_5,ML peak 1h (universal),1.1,0,848,0,60,16,6.009433962264151
+Pressure,seed_5,ML next (trained incl. pressure type),1.1,0,848,0,60,4,5.528301886792453
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),1.1,0,848,0,60,10,6.028301886792453
+Pressure,seed_5,prev (reactive),1.15,0,848,0,60,11,5.443396226415095
+Pressure,seed_5,ML next (universal v2),1.15,1,848,0,60,6,5.443396226415095
+Pressure,seed_5,ML peak 1h (universal),1.15,0,848,0,60,17,5.933962264150943
+Pressure,seed_5,ML next (trained incl. pressure type),1.15,0,848,0,60,12,5.481132075471698
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),1.15,0,848,0,60,15,6.037735849056604
+Pressure,seed_5,prev (reactive),1.2,0,848,0,60,17,5.688679245283019
+Pressure,seed_5,ML next (universal v2),1.2,0,848,0,60,9,5.4245283018867925
+Pressure,seed_5,ML peak 1h (universal),1.2,0,848,0,60,15,5.971698113207547
+Pressure,seed_5,ML next (trained incl. pressure type),1.2,0,848,0,60,16,6.009433962264151
+Pressure,seed_5,ML peak 1h (trained incl. pressure type),1.2,0,848,0,60,23,6.2924528301886795
+Pressure,seed_6,perfect next,1.0,0,904,0,60,0,5.017699115044247
+Pressure,seed_6,prev (reactive),0.9,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML next (universal v2),0.9,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (universal),0.9,2,904,0,60,0,4.646017699115045
+Pressure,seed_6,ML next (trained incl. pressure type),0.9,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),0.9,0,904,0,60,0,4.628318584070796
+Pressure,seed_6,prev (reactive),0.95,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML next (universal v2),0.95,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (universal),0.95,2,904,0,60,3,4.769911504424779
+Pressure,seed_6,ML next (trained incl. pressure type),0.95,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),0.95,0,904,0,60,0,4.628318584070796
+Pressure,seed_6,prev (reactive),1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML next (universal v2),1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (universal),1.0,0,904,0,60,3,4.707964601769912
+Pressure,seed_6,ML next (trained incl. pressure type),1.0,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),1.0,0,904,0,60,4,4.814159292035399
+Pressure,seed_6,prev (reactive),1.05,0,904,0,60,2,4.787610619469026
+Pressure,seed_6,ML next (universal v2),1.05,0,904,0,60,0,4.831858407079646
+Pressure,seed_6,ML peak 1h (universal),1.05,0,904,0,60,5,5.008849557522124
+Pressure,seed_6,ML next (trained incl. pressure type),1.05,0,904,0,60,3,4.8584070796460175
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),1.05,0,904,0,60,12,4.893805309734513
+Pressure,seed_6,prev (reactive),1.1,0,904,0,60,3,5.04424778761062
+Pressure,seed_6,ML next (universal v2),1.1,1,904,0,60,3,4.9734513274336285
+Pressure,seed_6,ML peak 1h (universal),1.1,0,904,0,60,17,5.0
+Pressure,seed_6,ML next (trained incl. pressure type),1.1,0,904,0,60,4,4.752212389380531
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),1.1,0,904,0,60,15,5.035398230088496
+Pressure,seed_6,prev (reactive),1.15,0,904,0,60,7,4.752212389380531
+Pressure,seed_6,ML next (universal v2),1.15,0,904,0,60,5,5.088495575221239
+Pressure,seed_6,ML peak 1h (universal),1.15,0,904,0,60,15,4.831858407079646
+Pressure,seed_6,ML next (trained incl. pressure type),1.15,0,904,0,60,8,5.106194690265487
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),1.15,0,904,0,60,17,5.053097345132743
+Pressure,seed_6,prev (reactive),1.2,0,904,0,60,15,5.176991150442478
+Pressure,seed_6,ML next (universal v2),1.2,0,904,0,60,11,4.929203539823009
+Pressure,seed_6,ML peak 1h (universal),1.2,0,904,0,60,21,5.256637168141593
+Pressure,seed_6,ML next (trained incl. pressure type),1.2,0,904,0,60,10,5.079646017699115
+Pressure,seed_6,ML peak 1h (trained incl. pressure type),1.2,0,904,0,60,22,5.442477876106195
+Pressure,seed_7,perfect next,1.0,0,904,0,60,3,5.336283185840708
+Pressure,seed_7,prev (reactive),0.9,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,ML next (universal v2),0.9,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,ML peak 1h (universal),0.9,7,904,0,60,0,5.628318584070796
+Pressure,seed_7,ML next (trained incl. pressure type),0.9,7,904,0,60,0,5.6371681415929205
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),0.9,7,904,0,60,0,5.592920353982301
+Pressure,seed_7,prev (reactive),0.95,4,904,0,60,1,5.522123893805309
+Pressure,seed_7,ML next (universal v2),0.95,7,904,0,60,0,5.522123893805309
+Pressure,seed_7,ML peak 1h (universal),0.95,4,904,0,60,1,5.628318584070796
+Pressure,seed_7,ML next (trained incl. pressure type),0.95,4,904,0,60,1,5.6371681415929205
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),0.95,4,904,0,60,1,5.539823008849558
+Pressure,seed_7,prev (reactive),1.0,3,904,0,60,3,5.327433628318584
+Pressure,seed_7,ML next (universal v2),1.0,4,904,0,60,1,5.522123893805309
+Pressure,seed_7,ML peak 1h (universal),1.0,4,904,0,60,6,5.610619469026549
+Pressure,seed_7,ML next (trained incl. pressure type),1.0,2,904,0,60,3,5.433628318584071
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),1.0,1,904,0,60,5,5.663716814159292
+Pressure,seed_7,prev (reactive),1.05,1,904,0,60,3,5.601769911504425
+Pressure,seed_7,ML next (universal v2),1.05,4,904,0,60,1,5.522123893805309
+Pressure,seed_7,ML peak 1h (universal),1.05,2,904,0,60,6,5.601769911504425
+Pressure,seed_7,ML next (trained incl. pressure type),1.05,1,904,0,60,4,5.646017699115045
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),1.05,0,904,0,60,9,5.761061946902655
+Pressure,seed_7,prev (reactive),1.1,1,904,0,60,5,5.646017699115045
+Pressure,seed_7,ML next (universal v2),1.1,2,904,0,60,4,5.513274336283186
+Pressure,seed_7,ML peak 1h (universal),1.1,1,904,1,60,12,5.619469026548672
+Pressure,seed_7,ML next (trained incl. pressure type),1.1,1,904,0,60,4,5.6902654867256635
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),1.1,0,904,0,60,14,5.964601769911504
+Pressure,seed_7,prev (reactive),1.15,0,904,1,60,7,5.68141592920354
+Pressure,seed_7,ML next (universal v2),1.15,2,904,0,60,4,5.442477876106195
+Pressure,seed_7,ML peak 1h (universal),1.15,0,904,1,60,12,5.938053097345133
+Pressure,seed_7,ML next (trained incl. pressure type),1.15,0,904,1,60,9,5.336283185840708
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),1.15,0,904,1,60,15,5.699115044247788
+Pressure,seed_7,prev (reactive),1.2,1,904,0,60,8,5.8584070796460175
+Pressure,seed_7,ML next (universal v2),1.2,0,904,1,60,6,5.884955752212389
+Pressure,seed_7,ML peak 1h (universal),1.2,0,904,1,60,20,5.920353982300885
+Pressure,seed_7,ML next (trained incl. pressure type),1.2,0,904,1,60,8,5.849557522123894
+Pressure,seed_7,ML peak 1h (trained incl. pressure type),1.2,0,904,1,60,18,5.823008849557522
+Pressure,seed_8,perfect next,1.0,0,840,4,60,0,5.6
+Pressure,seed_8,prev (reactive),0.9,1,840,4,60,0,5.6
+Pressure,seed_8,ML next (universal v2),0.9,1,840,4,60,0,5.247619047619048
+Pressure,seed_8,ML peak 1h (universal),0.9,3,840,4,60,0,5.371428571428571
+Pressure,seed_8,ML next (trained incl. pressure type),0.9,1,840,4,60,0,5.571428571428571
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),0.9,1,840,4,60,0,5.466666666666667
+Pressure,seed_8,prev (reactive),0.95,1,840,4,60,0,5.6
+Pressure,seed_8,ML next (universal v2),0.95,1,840,4,60,0,5.247619047619048
+Pressure,seed_8,ML peak 1h (universal),0.95,3,840,4,60,1,5.533333333333333
+Pressure,seed_8,ML next (trained incl. pressure type),0.95,1,840,4,60,0,5.571428571428571
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),0.95,1,840,4,60,0,5.466666666666667
+Pressure,seed_8,prev (reactive),1.0,1,840,4,60,1,5.6
+Pressure,seed_8,ML next (universal v2),1.0,1,840,4,60,0,5.247619047619048
+Pressure,seed_8,ML peak 1h (universal),1.0,3,840,4,60,2,5.371428571428571
+Pressure,seed_8,ML next (trained incl. pressure type),1.0,1,840,4,60,0,5.571428571428571
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),1.0,0,840,4,60,1,5.514285714285714
+Pressure,seed_8,prev (reactive),1.05,0,840,4,60,2,5.6
+Pressure,seed_8,ML next (universal v2),1.05,1,840,4,60,0,5.247619047619048
+Pressure,seed_8,ML peak 1h (universal),1.05,0,840,5,60,8,5.371428571428571
+Pressure,seed_8,ML next (trained incl. pressure type),1.05,0,840,4,60,0,5.6
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),1.05,0,840,4,60,6,5.457142857142857
+Pressure,seed_8,prev (reactive),1.1,0,840,4,60,4,5.371428571428571
+Pressure,seed_8,ML next (universal v2),1.1,1,840,4,60,2,5.333333333333333
+Pressure,seed_8,ML peak 1h (universal),1.1,0,840,5,60,8,5.866666666666666
+Pressure,seed_8,ML next (trained incl. pressure type),1.1,0,840,4,60,5,5.352380952380952
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),1.1,0,840,5,60,10,5.6380952380952385
+Pressure,seed_8,prev (reactive),1.15,0,840,5,60,9,5.723809523809524
+Pressure,seed_8,ML next (universal v2),1.15,3,840,4,60,3,5.3619047619047615
+Pressure,seed_8,ML peak 1h (universal),1.15,0,840,5,60,17,5.552380952380952
+Pressure,seed_8,ML next (trained incl. pressure type),1.15,0,840,4,60,9,5.276190476190476
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),1.15,1,840,5,60,16,6.133333333333334
+Pressure,seed_8,prev (reactive),1.2,0,840,4,60,17,5.542857142857143
+Pressure,seed_8,ML next (universal v2),1.2,0,840,5,60,9,5.8
+Pressure,seed_8,ML peak 1h (universal),1.2,0,840,5,60,29,5.561904761904762
+Pressure,seed_8,ML next (trained incl. pressure type),1.2,0,840,5,60,11,5.838095238095238
+Pressure,seed_8,ML peak 1h (trained incl. pressure type),1.2,0,840,5,60,18,5.866666666666666
+Pressure,seed_9,perfect next,1.0,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,prev (reactive),0.9,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML next (universal v2),0.9,0,904,2,60,0,4.946902654867257
+Pressure,seed_9,ML peak 1h (universal),0.9,0,904,2,60,0,4.902654867256637
+Pressure,seed_9,ML next (trained incl. pressure type),0.9,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),0.9,0,904,2,60,0,4.929203539823009
+Pressure,seed_9,prev (reactive),0.95,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML next (universal v2),0.95,0,904,2,60,0,4.946902654867257
+Pressure,seed_9,ML peak 1h (universal),0.95,0,904,2,60,0,4.902654867256637
+Pressure,seed_9,ML next (trained incl. pressure type),0.95,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),0.95,0,904,2,60,1,4.849557522123894
+Pressure,seed_9,prev (reactive),1.0,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML next (universal v2),1.0,0,904,2,60,0,4.946902654867257
+Pressure,seed_9,ML peak 1h (universal),1.0,0,904,2,60,2,4.920353982300885
+Pressure,seed_9,ML next (trained incl. pressure type),1.0,0,904,2,60,0,4.8584070796460175
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),1.0,0,904,2,60,2,4.876106194690266
+Pressure,seed_9,prev (reactive),1.05,0,904,2,60,3,4.823008849557522
+Pressure,seed_9,ML next (universal v2),1.05,0,904,2,60,0,4.946902654867257
+Pressure,seed_9,ML peak 1h (universal),1.05,0,904,2,60,5,4.814159292035399
+Pressure,seed_9,ML next (trained incl. pressure type),1.05,0,904,2,60,1,4.8584070796460175
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),1.05,0,904,2,60,5,4.938053097345133
+Pressure,seed_9,prev (reactive),1.1,0,904,2,60,5,4.929203539823009
+Pressure,seed_9,ML next (universal v2),1.1,0,904,2,60,2,4.893805309734513
+Pressure,seed_9,ML peak 1h (universal),1.1,0,904,2,60,11,4.964601769911504
+Pressure,seed_9,ML next (trained incl. pressure type),1.1,0,904,2,60,4,4.867256637168142
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),1.1,0,904,2,60,11,4.831858407079646
+Pressure,seed_9,prev (reactive),1.15,0,904,2,60,7,4.831858407079646
+Pressure,seed_9,ML next (universal v2),1.15,0,904,2,60,3,4.964601769911504
+Pressure,seed_9,ML peak 1h (universal),1.15,0,904,3,60,14,5.070796460176991
+Pressure,seed_9,ML next (trained incl. pressure type),1.15,0,904,2,60,7,4.769911504424779
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),1.15,0,904,2,60,12,4.893805309734513
+Pressure,seed_9,prev (reactive),1.2,0,904,2,60,14,4.876106194690266
+Pressure,seed_9,ML next (universal v2),1.2,0,904,2,60,6,4.8584070796460175
+Pressure,seed_9,ML peak 1h (universal),1.2,0,904,2,60,19,5.115044247787611
+Pressure,seed_9,ML next (trained incl. pressure type),1.2,0,904,2,60,13,4.95575221238938
+Pressure,seed_9,ML peak 1h (trained incl. pressure type),1.2,0,904,3,60,19,5.15929203539823
+Pressure,seed_10,perfect next,1.0,0,936,0,60,0,5.3418803418803416
+Pressure,seed_10,prev (reactive),0.9,3,936,0,60,0,5.188034188034188
+Pressure,seed_10,ML next (universal v2),0.9,3,936,0,60,0,5.051282051282051
+Pressure,seed_10,ML peak 1h (universal),0.9,3,936,0,60,0,5.085470085470085
+Pressure,seed_10,ML next (trained incl. pressure type),0.9,3,936,0,60,0,5.102564102564102
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),0.9,3,936,0,60,0,4.9914529914529915
+Pressure,seed_10,prev (reactive),0.95,3,936,0,60,0,5.188034188034188
+Pressure,seed_10,ML next (universal v2),0.95,3,936,0,60,0,5.051282051282051
+Pressure,seed_10,ML peak 1h (universal),0.95,3,936,0,60,0,5.085470085470085
+Pressure,seed_10,ML next (trained incl. pressure type),0.95,3,936,0,60,0,5.102564102564102
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),0.95,3,936,0,60,0,4.9914529914529915
+Pressure,seed_10,prev (reactive),1.0,0,936,0,60,0,5.47008547008547
+Pressure,seed_10,ML next (universal v2),1.0,3,936,0,60,0,5.051282051282051
+Pressure,seed_10,ML peak 1h (universal),1.0,0,936,0,60,0,5.427350427350428
+Pressure,seed_10,ML next (trained incl. pressure type),1.0,0,936,0,60,0,5.3418803418803416
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),1.0,0,936,0,60,2,5.6752136752136755
+Pressure,seed_10,prev (reactive),1.05,0,936,0,60,0,5.47008547008547
+Pressure,seed_10,ML next (universal v2),1.05,3,936,0,60,0,5.051282051282051
+Pressure,seed_10,ML peak 1h (universal),1.05,0,936,0,60,5,5.119658119658119
+Pressure,seed_10,ML next (trained incl. pressure type),1.05,0,936,0,60,0,5.3418803418803416
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),1.05,0,936,0,60,7,5.512820512820513
+Pressure,seed_10,prev (reactive),1.1,0,936,0,60,3,5.401709401709402
+Pressure,seed_10,ML next (universal v2),1.1,0,936,0,60,2,5.256410256410256
+Pressure,seed_10,ML peak 1h (universal),1.1,0,936,0,60,13,5.478632478632479
+Pressure,seed_10,ML next (trained incl. pressure type),1.1,0,936,0,60,2,5.3418803418803416
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),1.1,0,936,1,60,10,5.478632478632479
+Pressure,seed_10,prev (reactive),1.15,0,936,0,60,4,5.401709401709402
+Pressure,seed_10,ML next (universal v2),1.15,0,936,0,60,2,5.384615384615385
+Pressure,seed_10,ML peak 1h (universal),1.15,0,936,0,60,12,5.358974358974359
+Pressure,seed_10,ML next (trained incl. pressure type),1.15,0,936,1,60,3,5.264957264957265
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),1.15,0,936,0,60,13,5.3760683760683765
+Pressure,seed_10,prev (reactive),1.2,0,936,1,60,11,5.299145299145299
+Pressure,seed_10,ML next (universal v2),1.2,0,936,0,60,9,5.367521367521367
+Pressure,seed_10,ML peak 1h (universal),1.2,0,936,1,60,22,5.435897435897436
+Pressure,seed_10,ML next (trained incl. pressure type),1.2,0,936,1,60,7,5.555555555555555
+Pressure,seed_10,ML peak 1h (trained incl. pressure type),1.2,0,936,1,60,25,5.085470085470085
+Pressure,seed_11,perfect next,1.0,0,920,1,60,0,4.913043478260869
+Pressure,seed_11,prev (reactive),0.9,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML next (universal v2),0.9,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (universal),0.9,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML next (trained incl. pressure type),0.9,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),0.9,0,920,1,60,0,4.939130434782609
+Pressure,seed_11,prev (reactive),0.95,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML next (universal v2),0.95,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (universal),0.95,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML next (trained incl. pressure type),0.95,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),0.95,0,920,1,60,0,4.939130434782609
+Pressure,seed_11,prev (reactive),1.0,1,920,1,60,1,4.947826086956522
+Pressure,seed_11,ML next (universal v2),1.0,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (universal),1.0,1,920,1,60,1,4.913043478260869
+Pressure,seed_11,ML next (trained incl. pressure type),1.0,1,920,1,60,0,4.973913043478261
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),1.0,0,920,1,60,0,4.939130434782609
+Pressure,seed_11,prev (reactive),1.05,0,920,1,60,2,4.886956521739131
+Pressure,seed_11,ML next (universal v2),1.05,1,920,1,60,1,4.982608695652174
+Pressure,seed_11,ML peak 1h (universal),1.05,1,920,1,60,2,4.913043478260869
+Pressure,seed_11,ML next (trained incl. pressure type),1.05,1,920,1,60,2,4.947826086956522
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),1.05,0,920,1,60,2,5.078260869565217
+Pressure,seed_11,prev (reactive),1.1,0,920,1,60,3,4.869565217391305
+Pressure,seed_11,ML next (universal v2),1.1,1,920,1,60,1,4.808695652173913
+Pressure,seed_11,ML peak 1h (universal),1.1,0,920,1,60,4,4.930434782608696
+Pressure,seed_11,ML next (trained incl. pressure type),1.1,0,920,1,60,5,5.017391304347826
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),1.1,0,920,1,60,3,4.826086956521739
+Pressure,seed_11,prev (reactive),1.15,0,920,1,60,6,4.904347826086957
+Pressure,seed_11,ML next (universal v2),1.15,1,920,1,60,3,4.895652173913043
+Pressure,seed_11,ML peak 1h (universal),1.15,0,920,1,60,10,4.973913043478261
+Pressure,seed_11,ML next (trained incl. pressure type),1.15,0,920,1,60,4,5.060869565217391
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),1.15,0,920,1,60,9,4.843478260869565
+Pressure,seed_11,prev (reactive),1.2,0,920,1,60,6,5.026086956521739
+Pressure,seed_11,ML next (universal v2),1.2,1,920,1,60,4,4.869565217391305
+Pressure,seed_11,ML peak 1h (universal),1.2,0,920,1,60,16,5.130434782608695
+Pressure,seed_11,ML next (trained incl. pressure type),1.2,0,920,1,60,5,4.904347826086957
+Pressure,seed_11,ML peak 1h (trained incl. pressure type),1.2,0,920,1,60,10,4.956521739130435
+Pressure,seed_12,perfect next,1.0,0,912,0,60,1,4.464912280701754
+Pressure,seed_12,prev (reactive),0.9,2,912,0,60,0,4.464912280701754
+Pressure,seed_12,ML next (universal v2),0.9,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),0.9,0,912,0,60,0,4.482456140350878
+Pressure,seed_12,ML next (trained incl. pressure type),0.9,2,912,0,60,0,4.464912280701754
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),0.9,2,912,0,60,0,4.412280701754386
+Pressure,seed_12,prev (reactive),0.95,2,912,0,60,0,4.464912280701754
+Pressure,seed_12,ML next (universal v2),0.95,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),0.95,0,912,0,60,0,4.482456140350878
+Pressure,seed_12,ML next (trained incl. pressure type),0.95,2,912,0,60,0,4.464912280701754
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),0.95,2,912,0,60,0,4.412280701754386
+Pressure,seed_12,prev (reactive),1.0,1,912,0,60,1,4.464912280701754
+Pressure,seed_12,ML next (universal v2),1.0,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),1.0,0,912,0,60,1,4.4035087719298245
+Pressure,seed_12,ML next (trained incl. pressure type),1.0,1,912,0,60,1,4.464912280701754
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),1.0,1,912,0,60,4,4.473684210526316
+Pressure,seed_12,prev (reactive),1.05,1,912,0,60,1,4.464912280701754
+Pressure,seed_12,ML next (universal v2),1.05,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),1.05,0,912,0,60,6,4.350877192982456
+Pressure,seed_12,ML next (trained incl. pressure type),1.05,1,912,0,60,2,4.456140350877193
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),1.05,0,912,0,60,5,4.456140350877193
+Pressure,seed_12,prev (reactive),1.1,1,912,0,60,4,4.447368421052632
+Pressure,seed_12,ML next (universal v2),1.1,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),1.1,0,912,0,60,5,4.745614035087719
+Pressure,seed_12,ML next (trained incl. pressure type),1.1,0,912,0,60,3,4.587719298245614
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),1.1,0,912,0,60,7,4.605263157894737
+Pressure,seed_12,prev (reactive),1.15,0,912,0,60,8,4.4298245614035086
+Pressure,seed_12,ML next (universal v2),1.15,0,912,0,60,0,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),1.15,0,912,0,60,8,4.719298245614035
+Pressure,seed_12,ML next (trained incl. pressure type),1.15,0,912,0,60,4,4.517543859649122
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),1.15,0,912,0,60,8,4.815789473684211
+Pressure,seed_12,prev (reactive),1.2,0,912,0,60,6,4.640350877192983
+Pressure,seed_12,ML next (universal v2),1.2,0,912,0,60,2,4.447368421052632
+Pressure,seed_12,ML peak 1h (universal),1.2,0,912,0,60,13,4.701754385964913
+Pressure,seed_12,ML next (trained incl. pressure type),1.2,0,912,0,60,11,4.657894736842105
+Pressure,seed_12,ML peak 1h (trained incl. pressure type),1.2,0,912,0,60,17,4.631578947368421
+Pressure,seed_13,perfect next,1.0,0,856,0,60,0,5.299065420560748
+Pressure,seed_13,prev (reactive),0.9,0,856,0,60,0,5.327102803738318
+Pressure,seed_13,ML next (universal v2),0.9,1,856,0,60,0,5.299065420560748
+Pressure,seed_13,ML peak 1h (universal),0.9,1,856,0,60,0,5.327102803738318
+Pressure,seed_13,ML next (trained incl. pressure type),0.9,0,856,0,60,0,5.308411214953271
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),0.9,0,856,0,60,0,5.317757009345795
+Pressure,seed_13,prev (reactive),0.95,0,856,0,60,0,5.327102803738318
+Pressure,seed_13,ML next (universal v2),0.95,1,856,0,60,0,5.299065420560748
+Pressure,seed_13,ML peak 1h (universal),0.95,1,856,0,60,0,5.327102803738318
+Pressure,seed_13,ML next (trained incl. pressure type),0.95,0,856,0,60,0,5.308411214953271
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),0.95,0,856,0,60,0,5.317757009345795
+Pressure,seed_13,prev (reactive),1.0,0,856,0,60,0,5.327102803738318
+Pressure,seed_13,ML next (universal v2),1.0,1,856,0,60,0,5.299065420560748
+Pressure,seed_13,ML peak 1h (universal),1.0,0,856,0,60,1,5.280373831775701
+Pressure,seed_13,ML next (trained incl. pressure type),1.0,0,856,0,60,0,5.308411214953271
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),1.0,0,856,1,60,2,5.355140186915888
+Pressure,seed_13,prev (reactive),1.05,0,856,1,60,4,5.308411214953271
+Pressure,seed_13,ML next (universal v2),1.05,0,856,0,60,1,5.093457943925234
+Pressure,seed_13,ML peak 1h (universal),1.05,0,856,1,60,4,5.327102803738318
+Pressure,seed_13,ML next (trained incl. pressure type),1.05,0,856,0,60,1,5.242990654205608
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),1.05,0,856,1,60,2,5.336448598130841
+Pressure,seed_13,prev (reactive),1.1,0,856,1,60,3,5.196261682242991
+Pressure,seed_13,ML next (universal v2),1.1,0,856,0,60,1,5.11214953271028
+Pressure,seed_13,ML peak 1h (universal),1.1,0,856,1,60,10,5.5327102803738315
+Pressure,seed_13,ML next (trained incl. pressure type),1.1,0,856,0,60,2,5.4392523364485985
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),1.1,0,856,1,60,8,5.242990654205608
+Pressure,seed_13,prev (reactive),1.15,0,856,1,60,8,5.168224299065421
+Pressure,seed_13,ML next (universal v2),1.15,1,856,1,60,3,5.5233644859813085
+Pressure,seed_13,ML peak 1h (universal),1.15,0,856,1,60,17,5.4672897196261685
+Pressure,seed_13,ML next (trained incl. pressure type),1.15,0,856,0,60,5,5.4766355140186915
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),1.15,0,856,1,60,23,5.327102803738318
+Pressure,seed_13,prev (reactive),1.2,0,856,1,60,9,5.327102803738318
+Pressure,seed_13,ML next (universal v2),1.2,0,856,1,60,7,5.373831775700935
+Pressure,seed_13,ML peak 1h (universal),1.2,0,856,1,60,21,5.607476635514018
+Pressure,seed_13,ML next (trained incl. pressure type),1.2,0,856,1,60,7,5.457943925233645
+Pressure,seed_13,ML peak 1h (trained incl. pressure type),1.2,0,856,1,60,24,5.719626168224299
+Pressure,seed_14,perfect next,1.0,0,896,0,60,0,5.491071428571429
+Pressure,seed_14,prev (reactive),0.9,0,896,0,60,0,5.508928571428571
+Pressure,seed_14,ML next (universal v2),0.9,0,896,0,60,0,5.375
+Pressure,seed_14,ML peak 1h (universal),0.9,0,896,0,60,0,5.5625
+Pressure,seed_14,ML next (trained incl. pressure type),0.9,0,896,0,60,0,5.517857142857143
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),0.9,0,896,0,60,0,5.6875
+Pressure,seed_14,prev (reactive),0.95,0,896,0,60,0,5.508928571428571
+Pressure,seed_14,ML next (universal v2),0.95,0,896,0,60,0,5.375
+Pressure,seed_14,ML peak 1h (universal),0.95,0,896,0,60,0,5.5625
+Pressure,seed_14,ML next (trained incl. pressure type),0.95,0,896,0,60,0,5.517857142857143
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),0.95,0,896,0,60,0,5.6875
+Pressure,seed_14,prev (reactive),1.0,0,896,0,60,0,5.508928571428571
+Pressure,seed_14,ML next (universal v2),1.0,0,896,0,60,0,5.375
+Pressure,seed_14,ML peak 1h (universal),1.0,0,896,0,60,0,5.5625
+Pressure,seed_14,ML next (trained incl. pressure type),1.0,0,896,0,60,0,5.517857142857143
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),1.0,0,896,0,60,0,5.6875
+Pressure,seed_14,prev (reactive),1.05,0,896,0,60,0,5.508928571428571
+Pressure,seed_14,ML next (universal v2),1.05,0,896,0,60,0,5.375
+Pressure,seed_14,ML peak 1h (universal),1.05,0,896,0,60,1,5.526785714285714
+Pressure,seed_14,ML next (trained incl. pressure type),1.05,0,896,0,60,0,5.517857142857143
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),1.05,0,896,0,60,2,5.446428571428571
+Pressure,seed_14,prev (reactive),1.1,0,896,0,60,0,5.357142857142857
+Pressure,seed_14,ML next (universal v2),1.1,0,896,0,60,0,5.375
+Pressure,seed_14,ML peak 1h (universal),1.1,0,896,0,60,7,5.696428571428571
+Pressure,seed_14,ML next (trained incl. pressure type),1.1,0,896,0,60,1,5.607142857142857
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),1.1,0,896,0,60,5,5.339285714285714
+Pressure,seed_14,prev (reactive),1.15,0,896,0,60,4,5.330357142857143
+Pressure,seed_14,ML next (universal v2),1.15,0,896,0,60,3,5.241071428571429
+Pressure,seed_14,ML peak 1h (universal),1.15,0,896,0,60,13,5.660714285714286
+Pressure,seed_14,ML next (trained incl. pressure type),1.15,0,896,0,60,4,5.785714285714286
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),1.15,0,896,0,60,7,5.741071428571429
+Pressure,seed_14,prev (reactive),1.2,0,896,0,60,8,5.410714285714286
+Pressure,seed_14,ML next (universal v2),1.2,0,896,0,60,8,5.1875
+Pressure,seed_14,ML peak 1h (universal),1.2,0,896,0,60,15,5.830357142857143
+Pressure,seed_14,ML next (trained incl. pressure type),1.2,0,896,0,60,8,5.303571428571429
+Pressure,seed_14,ML peak 1h (trained incl. pressure type),1.2,0,896,0,60,21,5.741071428571429
+Pressure,seed_15,perfect next,1.0,0,832,2,60,0,5.644230769230769
+Pressure,seed_15,prev (reactive),0.9,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML next (universal v2),0.9,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (universal),0.9,8,832,2,60,0,5.884615384615385
+Pressure,seed_15,ML next (trained incl. pressure type),0.9,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),0.9,6,832,2,60,0,5.913461538461538
+Pressure,seed_15,prev (reactive),0.95,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML next (universal v2),0.95,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (universal),0.95,6,832,2,60,1,5.913461538461538
+Pressure,seed_15,ML next (trained incl. pressure type),0.95,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),0.95,2,832,2,60,1,5.855769230769231
+Pressure,seed_15,prev (reactive),1.0,1,832,2,60,1,5.894230769230769
+Pressure,seed_15,ML next (universal v2),1.0,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (universal),1.0,2,832,2,60,5,5.836538461538462
+Pressure,seed_15,ML next (trained incl. pressure type),1.0,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),1.0,0,832,2,60,5,5.913461538461538
+Pressure,seed_15,prev (reactive),1.05,0,832,2,60,3,5.894230769230769
+Pressure,seed_15,ML next (universal v2),1.05,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (universal),1.05,2,832,2,60,11,5.884615384615385
+Pressure,seed_15,ML next (trained incl. pressure type),1.05,0,832,2,60,0,5.788461538461538
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),1.05,0,832,2,60,6,5.788461538461538
+Pressure,seed_15,prev (reactive),1.1,0,832,2,60,6,5.894230769230769
+Pressure,seed_15,ML next (universal v2),1.1,0,832,2,60,3,5.855769230769231
+Pressure,seed_15,ML peak 1h (universal),1.1,0,832,3,60,14,6.0576923076923075
+Pressure,seed_15,ML next (trained incl. pressure type),1.1,0,832,2,60,4,5.75
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),1.1,3,832,3,60,13,5.75
+Pressure,seed_15,prev (reactive),1.15,1,832,2,60,9,5.951923076923077
+Pressure,seed_15,ML next (universal v2),1.15,0,832,2,60,3,5.846153846153846
+Pressure,seed_15,ML peak 1h (universal),1.15,0,832,1,60,20,6.1826923076923075
+Pressure,seed_15,ML next (trained incl. pressure type),1.15,1,832,2,60,8,5.894230769230769
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),1.15,4,832,2,60,21,6.153846153846154
+Pressure,seed_15,prev (reactive),1.2,0,832,2,60,21,5.913461538461538
+Pressure,seed_15,ML next (universal v2),1.2,1,832,3,60,8,5.875
+Pressure,seed_15,ML peak 1h (universal),1.2,0,832,2,60,26,6.230769230769231
+Pressure,seed_15,ML next (trained incl. pressure type),1.2,0,832,2,60,13,5.836538461538462
+Pressure,seed_15,ML peak 1h (trained incl. pressure type),1.2,0,832,2,60,19,6.394230769230769
+Pressure,seed_16,perfect next,1.0,0,912,0,60,2,5.298245614035087
+Pressure,seed_16,prev (reactive),0.9,12,912,0,60,0,5.105263157894737
+Pressure,seed_16,ML next (universal v2),0.9,12,912,0,60,0,4.964912280701754
+Pressure,seed_16,ML peak 1h (universal),0.9,12,912,0,60,0,5.078947368421052
+Pressure,seed_16,ML next (trained incl. pressure type),0.9,12,912,0,60,0,5.105263157894737
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),0.9,12,912,0,60,1,5.385964912280702
+Pressure,seed_16,prev (reactive),0.95,8,912,0,60,1,5.149122807017544
+Pressure,seed_16,ML next (universal v2),0.95,12,912,0,60,0,4.964912280701754
+Pressure,seed_16,ML peak 1h (universal),0.95,8,912,0,60,2,4.921052631578948
+Pressure,seed_16,ML next (trained incl. pressure type),0.95,8,912,0,60,1,5.149122807017544
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),0.95,3,912,0,60,2,4.964912280701754
+Pressure,seed_16,prev (reactive),1.0,2,912,0,60,2,5.298245614035087
+Pressure,seed_16,ML next (universal v2),1.0,10,912,0,60,1,5.184210526315789
+Pressure,seed_16,ML peak 1h (universal),1.0,2,912,0,60,4,5.298245614035087
+Pressure,seed_16,ML next (trained incl. pressure type),1.0,6,912,0,60,1,4.991228070175438
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),1.0,1,912,0,60,5,5.052631578947368
+Pressure,seed_16,prev (reactive),1.05,1,912,0,60,3,5.12280701754386
+Pressure,seed_16,ML next (universal v2),1.05,5,912,0,60,2,5.421052631578948
+Pressure,seed_16,ML peak 1h (universal),1.05,1,912,0,60,6,5.447368421052632
+Pressure,seed_16,ML next (trained incl. pressure type),1.05,1,912,0,60,3,4.947368421052632
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),1.05,1,912,0,60,6,5.219298245614035
+Pressure,seed_16,prev (reactive),1.1,1,912,0,60,6,5.166666666666667
+Pressure,seed_16,ML next (universal v2),1.1,4,912,0,60,6,5.228070175438597
+Pressure,seed_16,ML peak 1h (universal),1.1,1,912,0,60,14,5.368421052631579
+Pressure,seed_16,ML next (trained incl. pressure type),1.1,1,912,0,60,8,5.421052631578948
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),1.1,0,912,0,60,15,5.333333333333333
+Pressure,seed_16,prev (reactive),1.15,0,912,0,60,11,5.078947368421052
+Pressure,seed_16,ML next (universal v2),1.15,4,912,0,60,9,4.798245614035087
+Pressure,seed_16,ML peak 1h (universal),1.15,0,912,1,60,18,5.078947368421052
+Pressure,seed_16,ML next (trained incl. pressure type),1.15,1,912,0,60,9,5.140350877192983
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),1.15,0,912,1,60,15,5.385964912280702
+Pressure,seed_16,prev (reactive),1.2,0,912,0,60,7,5.508771929824562
+Pressure,seed_16,ML next (universal v2),1.2,1,912,0,60,12,5.456140350877193
+Pressure,seed_16,ML peak 1h (universal),1.2,0,912,0,60,26,5.491228070175438
+Pressure,seed_16,ML next (trained incl. pressure type),1.2,0,912,0,60,9,5.535087719298246
+Pressure,seed_16,ML peak 1h (trained incl. pressure type),1.2,0,912,1,60,16,5.394736842105263
+Pressure,seed_17,perfect next,1.0,0,936,2,60,2,5.367521367521367
+Pressure,seed_17,prev (reactive),0.9,7,936,2,60,0,5.299145299145299
+Pressure,seed_17,ML next (universal v2),0.9,0,936,2,60,0,5.222222222222222
+Pressure,seed_17,ML peak 1h (universal),0.9,0,936,2,60,0,5.162393162393163
+Pressure,seed_17,ML next (trained incl. pressure type),0.9,7,936,2,60,0,5.299145299145299
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),0.9,0,936,2,60,0,5.188034188034188
+Pressure,seed_17,prev (reactive),0.95,7,936,2,60,0,5.299145299145299
+Pressure,seed_17,ML next (universal v2),0.95,0,936,2,60,0,5.222222222222222
+Pressure,seed_17,ML peak 1h (universal),0.95,0,936,2,60,0,5.162393162393163
+Pressure,seed_17,ML next (trained incl. pressure type),0.95,7,936,2,60,0,5.299145299145299
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),0.95,0,936,2,60,0,5.188034188034188
+Pressure,seed_17,prev (reactive),1.0,3,936,2,60,3,5.256410256410256
+Pressure,seed_17,ML next (universal v2),1.0,0,936,2,60,0,5.222222222222222
+Pressure,seed_17,ML peak 1h (universal),1.0,0,936,2,60,1,5.162393162393163
+Pressure,seed_17,ML next (trained incl. pressure type),1.0,3,936,2,60,2,5.299145299145299
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),1.0,0,936,1,60,3,5.230769230769231
+Pressure,seed_17,prev (reactive),1.05,1,936,2,60,3,5.136752136752137
+Pressure,seed_17,ML next (universal v2),1.05,0,936,2,60,0,5.222222222222222
+Pressure,seed_17,ML peak 1h (universal),1.05,0,936,2,60,3,5.401709401709402
+Pressure,seed_17,ML next (trained incl. pressure type),1.05,0,936,2,60,1,5.358974358974359
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),1.05,0,936,2,60,7,5.128205128205129
+Pressure,seed_17,prev (reactive),1.1,0,936,2,60,5,5.188034188034188
+Pressure,seed_17,ML next (universal v2),1.1,0,936,2,60,1,5.17948717948718
+Pressure,seed_17,ML peak 1h (universal),1.1,0,936,2,60,9,5.572649572649572
+Pressure,seed_17,ML next (trained incl. pressure type),1.1,0,936,2,60,3,5.3076923076923075
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),1.1,0,936,2,60,9,5.213675213675214
+Pressure,seed_17,prev (reactive),1.15,0,936,1,60,7,5.3760683760683765
+Pressure,seed_17,ML next (universal v2),1.15,0,936,2,60,3,5.188034188034188
+Pressure,seed_17,ML peak 1h (universal),1.15,0,936,1,60,24,5.3931623931623935
+Pressure,seed_17,ML next (trained incl. pressure type),1.15,0,936,2,60,6,5.222222222222222
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),1.15,0,936,2,60,16,5.495726495726496
+Pressure,seed_17,prev (reactive),1.2,0,936,2,60,11,5.452991452991453
+Pressure,seed_17,ML next (universal v2),1.2,0,936,2,60,10,5.401709401709402
+Pressure,seed_17,ML peak 1h (universal),1.2,0,936,2,60,17,5.743589743589744
+Pressure,seed_17,ML next (trained incl. pressure type),1.2,1,936,2,60,15,5.461538461538462
+Pressure,seed_17,ML peak 1h (trained incl. pressure type),1.2,0,936,3,60,11,5.316239316239316
+Pressure,seed_18,perfect next,1.0,3,848,5,60,3,5.216981132075472
+Pressure,seed_18,prev (reactive),0.9,18,848,5,60,3,5.056603773584905
+Pressure,seed_18,ML next (universal v2),0.9,18,848,5,60,0,5.179245283018868
+Pressure,seed_18,ML peak 1h (universal),0.9,18,848,5,60,1,5.150943396226415
+Pressure,seed_18,ML next (trained incl. pressure type),0.9,16,848,5,60,1,5.216981132075472
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),0.9,12,848,5,60,2,5.047169811320755
+Pressure,seed_18,prev (reactive),0.95,6,848,5,60,2,5.179245283018868
+Pressure,seed_18,ML next (universal v2),0.95,16,848,5,60,2,5.216981132075472
+Pressure,seed_18,ML peak 1h (universal),0.95,9,848,5,60,2,5.179245283018868
+Pressure,seed_18,ML next (trained incl. pressure type),0.95,5,848,5,60,2,5.179245283018868
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),0.95,3,848,5,60,2,5.216981132075472
+Pressure,seed_18,prev (reactive),1.0,5,848,5,60,2,5.179245283018868
+Pressure,seed_18,ML next (universal v2),1.0,14,848,5,60,2,5.216981132075472
+Pressure,seed_18,ML peak 1h (universal),1.0,6,848,5,60,3,5.188679245283019
+Pressure,seed_18,ML next (trained incl. pressure type),1.0,5,848,5,60,2,5.179245283018868
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),1.0,1,848,7,60,2,5.047169811320755
+Pressure,seed_18,prev (reactive),1.05,5,848,5,60,3,5.179245283018868
+Pressure,seed_18,ML next (universal v2),1.05,11,848,5,60,2,5.037735849056604
+Pressure,seed_18,ML peak 1h (universal),1.05,10,848,5,60,7,5.160377358490566
+Pressure,seed_18,ML next (trained incl. pressure type),1.05,3,848,5,60,3,5.216981132075472
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),1.05,3,848,5,60,9,5.311320754716981
+Pressure,seed_18,prev (reactive),1.1,3,848,5,60,2,5.311320754716981
+Pressure,seed_18,ML next (universal v2),1.1,12,848,5,60,3,5.216981132075472
+Pressure,seed_18,ML peak 1h (universal),1.1,0,848,4,60,15,5.481132075471698
+Pressure,seed_18,ML next (trained incl. pressure type),1.1,9,848,3,60,7,5.216981132075472
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),1.1,3,848,4,60,13,5.349056603773585
+Pressure,seed_18,prev (reactive),1.15,3,848,5,60,5,5.330188679245283
+Pressure,seed_18,ML next (universal v2),1.15,11,848,7,60,3,5.09433962264151
+Pressure,seed_18,ML peak 1h (universal),1.15,11,848,4,60,16,5.273584905660377
+Pressure,seed_18,ML next (trained incl. pressure type),1.15,0,848,4,60,6,5.30188679245283
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),1.15,3,848,3,60,10,5.4245283018867925
+Pressure,seed_18,prev (reactive),1.2,0,848,4,60,11,5.273584905660377
+Pressure,seed_18,ML next (universal v2),1.2,7,848,3,60,10,5.160377358490566
+Pressure,seed_18,ML peak 1h (universal),1.2,0,848,4,60,16,5.2924528301886795
+Pressure,seed_18,ML next (trained incl. pressure type),1.2,9,848,3,60,13,5.245283018867925
+Pressure,seed_18,ML peak 1h (trained incl. pressure type),1.2,0,848,3,60,20,5.443396226415095
+Pressure,seed_19,perfect next,1.0,0,936,1,60,4,5.153846153846154
+Pressure,seed_19,prev (reactive),0.9,14,936,1,60,0,5.128205128205129
+Pressure,seed_19,ML next (universal v2),0.9,12,936,1,60,0,5.042735042735043
+Pressure,seed_19,ML peak 1h (universal),0.9,9,936,1,60,0,5.017094017094017
+Pressure,seed_19,ML next (trained incl. pressure type),0.9,14,936,1,60,0,5.128205128205129
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),0.9,10,936,1,60,0,5.0
+Pressure,seed_19,prev (reactive),0.95,12,936,1,60,2,5.05982905982906
+Pressure,seed_19,ML next (universal v2),0.95,12,936,1,60,0,5.042735042735043
+Pressure,seed_19,ML peak 1h (universal),0.95,5,936,1,60,1,5.051282051282051
+Pressure,seed_19,ML next (trained incl. pressure type),0.95,10,936,1,60,1,5.111111111111111
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),0.95,4,936,1,60,1,4.982905982905983
+Pressure,seed_19,prev (reactive),1.0,2,936,1,60,2,5.076923076923077
+Pressure,seed_19,ML next (universal v2),1.0,8,936,1,60,1,5.085470085470085
+Pressure,seed_19,ML peak 1h (universal),1.0,1,936,1,60,4,5.102564102564102
+Pressure,seed_19,ML next (trained incl. pressure type),1.0,5,936,1,60,3,5.111111111111111
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),1.0,0,936,1,60,7,5.068376068376068
+Pressure,seed_19,prev (reactive),1.05,2,936,1,60,6,4.948717948717949
+Pressure,seed_19,ML next (universal v2),1.05,6,936,1,60,2,5.042735042735043
+Pressure,seed_19,ML peak 1h (universal),1.05,3,936,1,60,9,5.145299145299146
+Pressure,seed_19,ML next (trained incl. pressure type),1.05,0,936,1,60,4,5.085470085470085
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),1.05,0,936,2,60,11,5.102564102564102
+Pressure,seed_19,prev (reactive),1.1,1,936,1,60,9,5.042735042735043
+Pressure,seed_19,ML next (universal v2),1.1,2,936,1,60,7,5.076923076923077
+Pressure,seed_19,ML peak 1h (universal),1.1,1,936,2,60,18,4.965811965811966
+Pressure,seed_19,ML next (trained incl. pressure type),1.1,0,936,1,60,5,5.111111111111111
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),1.1,3,936,1,60,12,5.196581196581197
+Pressure,seed_19,prev (reactive),1.15,0,936,2,60,10,5.102564102564102
+Pressure,seed_19,ML next (universal v2),1.15,1,936,1,60,6,5.017094017094017
+Pressure,seed_19,ML peak 1h (universal),1.15,0,936,2,60,24,5.128205128205129
+Pressure,seed_19,ML next (trained incl. pressure type),1.15,0,936,2,60,11,5.136752136752137
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),1.15,0,936,2,60,19,5.222222222222222
+Pressure,seed_19,prev (reactive),1.2,0,936,2,60,11,5.0085470085470085
+Pressure,seed_19,ML next (universal v2),1.2,1,936,2,60,8,4.9743589743589745
+Pressure,seed_19,ML peak 1h (universal),1.2,0,936,3,60,27,5.05982905982906
+Pressure,seed_19,ML next (trained incl. pressure type),1.2,0,936,2,60,9,5.085470085470085
+Pressure,seed_19,ML peak 1h (trained incl. pressure type),1.2,0,936,3,60,26,5.170940170940171
+Pressure,seed_20,perfect next,1.0,0,864,0,60,1,5.462962962962963
+Pressure,seed_20,prev (reactive),0.9,2,864,0,60,0,5.305555555555555
+Pressure,seed_20,ML next (universal v2),0.9,2,864,0,60,0,5.648148148148148
+Pressure,seed_20,ML peak 1h (universal),0.9,5,864,0,60,0,5.574074074074074
+Pressure,seed_20,ML next (trained incl. pressure type),0.9,5,864,0,60,0,5.546296296296297
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),0.9,2,864,0,60,0,5.305555555555555
+Pressure,seed_20,prev (reactive),0.95,2,864,0,60,0,5.305555555555555
+Pressure,seed_20,ML next (universal v2),0.95,2,864,0,60,0,5.648148148148148
+Pressure,seed_20,ML peak 1h (universal),0.95,5,864,0,60,0,5.574074074074074
+Pressure,seed_20,ML next (trained incl. pressure type),0.95,5,864,0,60,0,5.546296296296297
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),0.95,2,864,0,60,0,5.305555555555555
+Pressure,seed_20,prev (reactive),1.0,1,864,0,60,1,5.37962962962963
+Pressure,seed_20,ML next (universal v2),1.0,2,864,0,60,0,5.648148148148148
+Pressure,seed_20,ML peak 1h (universal),1.0,2,864,0,60,3,5.574074074074074
+Pressure,seed_20,ML next (trained incl. pressure type),1.0,2,864,0,60,1,5.657407407407407
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),1.0,0,864,0,60,4,5.333333333333333
+Pressure,seed_20,prev (reactive),1.05,1,864,0,60,4,5.712962962962963
+Pressure,seed_20,ML next (universal v2),1.05,5,864,0,60,0,5.546296296296297
+Pressure,seed_20,ML peak 1h (universal),1.05,1,864,0,60,4,5.648148148148148
+Pressure,seed_20,ML next (trained incl. pressure type),1.05,0,864,0,60,3,5.5092592592592595
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),1.05,0,864,0,60,10,5.657407407407407
+Pressure,seed_20,prev (reactive),1.1,0,864,0,60,5,5.87037037037037
+Pressure,seed_20,ML next (universal v2),1.1,3,864,0,60,2,5.842592592592593
+Pressure,seed_20,ML peak 1h (universal),1.1,0,864,0,60,20,5.62962962962963
+Pressure,seed_20,ML next (trained incl. pressure type),1.1,0,864,0,60,5,5.62962962962963
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),1.1,0,864,0,60,16,5.574074074074074
+Pressure,seed_20,prev (reactive),1.15,0,864,0,60,6,5.537037037037037
+Pressure,seed_20,ML next (universal v2),1.15,2,864,0,60,6,5.694444444444445
+Pressure,seed_20,ML peak 1h (universal),1.15,0,864,0,60,19,5.481481481481482
+Pressure,seed_20,ML next (trained incl. pressure type),1.15,0,864,0,60,8,5.592592592592593
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),1.15,0,864,0,60,18,5.814814814814815
+Pressure,seed_20,prev (reactive),1.2,0,864,0,60,15,5.796296296296297
+Pressure,seed_20,ML next (universal v2),1.2,0,864,0,60,7,5.7592592592592595
+Pressure,seed_20,ML peak 1h (universal),1.2,0,864,0,60,27,5.87037037037037
+Pressure,seed_20,ML next (trained incl. pressure type),1.2,0,864,0,60,15,5.546296296296297
+Pressure,seed_20,ML peak 1h (trained incl. pressure type),1.2,0,864,1,60,22,5.675925925925926
+Pressure,seed_21,perfect next,1.0,0,928,3,60,0,5.094827586206897
+Pressure,seed_21,prev (reactive),0.9,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,ML next (universal v2),0.9,0,928,2,60,0,5.370689655172414
+Pressure,seed_21,ML peak 1h (universal),0.9,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,ML next (trained incl. pressure type),0.9,0,928,3,60,0,5.094827586206897
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),0.9,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,prev (reactive),0.95,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,ML next (universal v2),0.95,0,928,2,60,0,5.370689655172414
+Pressure,seed_21,ML peak 1h (universal),0.95,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,ML next (trained incl. pressure type),0.95,0,928,3,60,0,5.094827586206897
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),0.95,2,928,2,60,0,5.275862068965517
+Pressure,seed_21,prev (reactive),1.0,1,928,3,60,1,5.293103448275862
+Pressure,seed_21,ML next (universal v2),1.0,0,928,2,60,0,5.370689655172414
+Pressure,seed_21,ML peak 1h (universal),1.0,0,928,2,60,2,5.310344827586207
+Pressure,seed_21,ML next (trained incl. pressure type),1.0,0,928,3,60,0,5.094827586206897
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),1.0,0,928,3,60,1,5.224137931034483
+Pressure,seed_21,prev (reactive),1.05,1,928,2,60,2,5.310344827586207
+Pressure,seed_21,ML next (universal v2),1.05,0,928,2,60,0,5.370689655172414
+Pressure,seed_21,ML peak 1h (universal),1.05,0,928,2,60,7,5.2844827586206895
+Pressure,seed_21,ML next (trained incl. pressure type),1.05,0,928,3,60,1,5.025862068965517
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),1.05,0,928,3,60,7,5.077586206896552
+Pressure,seed_21,prev (reactive),1.1,0,928,3,60,5,5.129310344827586
+Pressure,seed_21,ML next (universal v2),1.1,0,928,3,60,1,5.275862068965517
+Pressure,seed_21,ML peak 1h (universal),1.1,1,928,3,60,8,5.456896551724138
+Pressure,seed_21,ML next (trained incl. pressure type),1.1,0,928,3,60,4,5.232758620689655
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),1.1,1,928,3,60,8,5.241379310344827
+Pressure,seed_21,prev (reactive),1.15,1,928,3,60,6,5.405172413793103
+Pressure,seed_21,ML next (universal v2),1.15,0,928,4,60,5,5.206896551724138
+Pressure,seed_21,ML peak 1h (universal),1.15,1,928,3,60,13,5.370689655172414
+Pressure,seed_21,ML next (trained incl. pressure type),1.15,1,928,2,60,7,5.508620689655173
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),1.15,0,928,3,60,12,5.448275862068965
+Pressure,seed_21,prev (reactive),1.2,1,928,3,60,11,5.232758620689655
+Pressure,seed_21,ML next (universal v2),1.2,0,928,3,60,6,5.379310344827586
+Pressure,seed_21,ML peak 1h (universal),1.2,2,928,3,60,23,5.379310344827586
+Pressure,seed_21,ML next (trained incl. pressure type),1.2,1,928,3,60,8,5.051724137931035
+Pressure,seed_21,ML peak 1h (trained incl. pressure type),1.2,0,928,3,60,17,5.439655172413793
+Pressure,seed_22,perfect next,1.0,0,800,0,60,2,5.59
+Pressure,seed_22,prev (reactive),0.9,9,800,0,60,0,5.74
+Pressure,seed_22,ML next (universal v2),0.9,9,800,0,60,0,5.77
+Pressure,seed_22,ML peak 1h (universal),0.9,10,800,0,60,0,5.74
+Pressure,seed_22,ML next (trained incl. pressure type),0.9,8,800,0,60,0,5.82
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),0.9,8,800,0,60,0,5.93
+Pressure,seed_22,prev (reactive),0.95,6,800,0,60,1,5.79
+Pressure,seed_22,ML next (universal v2),0.95,9,800,0,60,0,5.77
+Pressure,seed_22,ML peak 1h (universal),0.95,7,800,0,60,1,5.58
+Pressure,seed_22,ML next (trained incl. pressure type),0.95,7,800,0,60,1,5.61
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),0.95,3,800,0,60,1,5.58
+Pressure,seed_22,prev (reactive),1.0,2,800,0,60,2,5.47
+Pressure,seed_22,ML next (universal v2),1.0,9,800,0,60,0,5.77
+Pressure,seed_22,ML peak 1h (universal),1.0,3,800,0,60,3,5.82
+Pressure,seed_22,ML next (trained incl. pressure type),1.0,6,800,0,60,2,5.57
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),1.0,1,800,0,60,6,5.47
+Pressure,seed_22,prev (reactive),1.05,0,800,0,60,4,5.66
+Pressure,seed_22,ML next (universal v2),1.05,9,800,0,60,0,5.77
+Pressure,seed_22,ML peak 1h (universal),1.05,0,800,0,60,8,5.56
+Pressure,seed_22,ML next (trained incl. pressure type),1.05,0,800,0,60,3,5.38
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),1.05,0,800,0,60,6,5.91
+Pressure,seed_22,prev (reactive),1.1,0,800,0,60,4,5.76
+Pressure,seed_22,ML next (universal v2),1.1,7,800,0,60,2,5.77
+Pressure,seed_22,ML peak 1h (universal),1.1,1,800,0,60,10,5.71
+Pressure,seed_22,ML next (trained incl. pressure type),1.1,0,800,0,60,9,5.65
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),1.1,0,800,0,60,17,5.66
+Pressure,seed_22,prev (reactive),1.15,0,800,0,60,8,5.41
+Pressure,seed_22,ML next (universal v2),1.15,0,800,0,60,4,5.78
+Pressure,seed_22,ML peak 1h (universal),1.15,0,800,0,60,18,5.81
+Pressure,seed_22,ML next (trained incl. pressure type),1.15,0,800,0,60,7,5.34
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),1.15,0,800,0,60,18,5.26
+Pressure,seed_22,prev (reactive),1.2,1,800,0,60,14,5.87
+Pressure,seed_22,ML next (universal v2),1.2,1,800,0,60,7,5.58
+Pressure,seed_22,ML peak 1h (universal),1.2,0,800,0,60,23,5.55
+Pressure,seed_22,ML next (trained incl. pressure type),1.2,0,800,0,60,12,5.66
+Pressure,seed_22,ML peak 1h (trained incl. pressure type),1.2,0,800,0,60,22,5.87
+Pressure,seed_23,perfect next,1.0,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,prev (reactive),0.9,0,928,0,60,0,5.181034482758621
+Pressure,seed_23,ML next (universal v2),0.9,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),0.9,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML next (trained incl. pressure type),0.9,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),0.9,0,928,0,60,0,5.025862068965517
+Pressure,seed_23,prev (reactive),0.95,0,928,0,60,0,5.181034482758621
+Pressure,seed_23,ML next (universal v2),0.95,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),0.95,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML next (trained incl. pressure type),0.95,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),0.95,0,928,0,60,0,5.025862068965517
+Pressure,seed_23,prev (reactive),1.0,0,928,0,60,0,5.181034482758621
+Pressure,seed_23,ML next (universal v2),1.0,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),1.0,0,928,0,60,2,5.155172413793103
+Pressure,seed_23,ML next (trained incl. pressure type),1.0,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),1.0,0,928,0,60,3,5.043103448275862
+Pressure,seed_23,prev (reactive),1.05,0,928,0,60,2,5.120689655172414
+Pressure,seed_23,ML next (universal v2),1.05,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),1.05,0,928,0,60,7,5.258620689655173
+Pressure,seed_23,ML next (trained incl. pressure type),1.05,0,928,0,60,1,4.991379310344827
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),1.05,0,928,0,60,8,5.25
+Pressure,seed_23,prev (reactive),1.1,0,928,0,60,1,5.2155172413793105
+Pressure,seed_23,ML next (universal v2),1.1,0,928,0,60,0,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),1.1,0,928,0,60,7,5.551724137931035
+Pressure,seed_23,ML next (trained incl. pressure type),1.1,0,928,0,60,1,5.025862068965517
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),1.1,0,928,0,60,10,5.698275862068965
+Pressure,seed_23,prev (reactive),1.15,0,928,0,60,6,5.043103448275862
+Pressure,seed_23,ML next (universal v2),1.15,0,928,0,60,1,5.060344827586207
+Pressure,seed_23,ML peak 1h (universal),1.15,0,928,0,60,15,5.482758620689655
+Pressure,seed_23,ML next (trained incl. pressure type),1.15,0,928,0,60,5,5.275862068965517
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),1.15,0,928,0,60,13,5.663793103448276
+Pressure,seed_23,prev (reactive),1.2,0,928,0,60,9,5.301724137931035
+Pressure,seed_23,ML next (universal v2),1.2,0,928,0,60,4,5.112068965517241
+Pressure,seed_23,ML peak 1h (universal),1.2,0,928,0,60,12,5.551724137931035
+Pressure,seed_23,ML next (trained incl. pressure type),1.2,0,928,0,60,8,5.4655172413793105
+Pressure,seed_23,ML peak 1h (trained incl. pressure type),1.2,0,928,0,60,23,5.4655172413793105
+Pressure,seed_24,perfect next,1.0,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,prev (reactive),0.9,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (universal v2),0.9,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),0.9,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (trained incl. pressure type),0.9,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),0.9,0,904,2,60,0,4.79646017699115
+Pressure,seed_24,prev (reactive),0.95,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (universal v2),0.95,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),0.95,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (trained incl. pressure type),0.95,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),0.95,0,904,2,60,0,4.79646017699115
+Pressure,seed_24,prev (reactive),1.0,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (universal v2),1.0,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),1.0,0,904,3,60,2,4.867256637168142
+Pressure,seed_24,ML next (trained incl. pressure type),1.0,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),1.0,0,904,2,60,0,4.79646017699115
+Pressure,seed_24,prev (reactive),1.05,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML next (universal v2),1.05,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),1.05,0,904,2,60,3,5.008849557522124
+Pressure,seed_24,ML next (trained incl. pressure type),1.05,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),1.05,0,904,2,60,2,4.787610619469026
+Pressure,seed_24,prev (reactive),1.1,0,904,2,60,0,4.9734513274336285
+Pressure,seed_24,ML next (universal v2),1.1,0,904,2,60,0,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),1.1,0,904,2,60,7,4.920353982300885
+Pressure,seed_24,ML next (trained incl. pressure type),1.1,0,904,2,60,1,4.982300884955753
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),1.1,0,904,3,60,6,4.876106194690266
+Pressure,seed_24,prev (reactive),1.15,0,904,3,60,6,4.725663716814159
+Pressure,seed_24,ML next (universal v2),1.15,0,904,2,60,1,4.982300884955753
+Pressure,seed_24,ML peak 1h (universal),1.15,0,904,3,60,14,5.1946902654867255
+Pressure,seed_24,ML next (trained incl. pressure type),1.15,0,904,3,60,4,5.008849557522124
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),1.15,0,904,3,60,5,5.15929203539823
+Pressure,seed_24,prev (reactive),1.2,0,904,2,60,11,5.079646017699115
+Pressure,seed_24,ML next (universal v2),1.2,0,904,2,60,4,4.84070796460177
+Pressure,seed_24,ML peak 1h (universal),1.2,0,904,3,60,23,5.061946902654867
+Pressure,seed_24,ML next (trained incl. pressure type),1.2,0,904,3,60,8,5.1946902654867255
+Pressure,seed_24,ML peak 1h (trained incl. pressure type),1.2,0,904,3,60,16,5.079646017699115
+Pressure,seed_25,perfect next,1.0,0,872,1,60,0,5.834862385321101
+Pressure,seed_25,prev (reactive),0.9,2,872,1,60,0,5.954128440366972
+Pressure,seed_25,ML next (universal v2),0.9,2,872,2,60,0,5.678899082568807
+Pressure,seed_25,ML peak 1h (universal),0.9,2,872,1,60,0,5.577981651376147
+Pressure,seed_25,ML next (trained incl. pressure type),0.9,2,872,1,60,0,6.18348623853211
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),0.9,2,872,2,60,0,5.669724770642202
+Pressure,seed_25,prev (reactive),0.95,2,872,1,60,0,5.954128440366972
+Pressure,seed_25,ML next (universal v2),0.95,2,872,2,60,0,5.678899082568807
+Pressure,seed_25,ML peak 1h (universal),0.95,3,872,1,60,1,5.605504587155964
+Pressure,seed_25,ML next (trained incl. pressure type),0.95,2,872,1,60,0,6.18348623853211
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),0.95,2,872,2,60,0,5.669724770642202
+Pressure,seed_25,prev (reactive),1.0,1,872,1,60,1,6.110091743119266
+Pressure,seed_25,ML next (universal v2),1.0,2,872,2,60,0,5.678899082568807
+Pressure,seed_25,ML peak 1h (universal),1.0,0,872,1,60,0,5.73394495412844
+Pressure,seed_25,ML next (trained incl. pressure type),1.0,1,872,1,60,1,6.110091743119266
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),1.0,0,872,1,60,3,5.752293577981652
+Pressure,seed_25,prev (reactive),1.05,0,872,1,60,3,5.715596330275229
+Pressure,seed_25,ML next (universal v2),1.05,0,872,1,60,0,5.522935779816514
+Pressure,seed_25,ML peak 1h (universal),1.05,0,872,1,60,5,5.935779816513762
+Pressure,seed_25,ML next (trained incl. pressure type),1.05,0,872,1,60,1,5.8807339449541285
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),1.05,0,872,1,60,6,5.587155963302752
+Pressure,seed_25,prev (reactive),1.1,0,872,1,60,6,5.706422018348624
+Pressure,seed_25,ML next (universal v2),1.1,1,872,1,60,1,5.605504587155964
+Pressure,seed_25,ML peak 1h (universal),1.1,1,872,1,60,8,5.587155963302752
+Pressure,seed_25,ML next (trained incl. pressure type),1.1,0,872,1,60,6,5.63302752293578
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),1.1,0,872,1,60,12,5.972477064220183
+Pressure,seed_25,prev (reactive),1.15,1,872,1,60,11,5.908256880733945
+Pressure,seed_25,ML next (universal v2),1.15,0,872,2,60,4,5.532110091743119
+Pressure,seed_25,ML peak 1h (universal),1.15,0,872,2,60,15,5.605504587155964
+Pressure,seed_25,ML next (trained incl. pressure type),1.15,0,872,1,60,7,5.623853211009174
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),1.15,0,872,1,60,17,5.63302752293578
+Pressure,seed_25,prev (reactive),1.2,0,872,1,60,11,5.5963302752293576
+Pressure,seed_25,ML next (universal v2),1.2,0,872,1,60,10,5.532110091743119
+Pressure,seed_25,ML peak 1h (universal),1.2,0,872,2,60,21,5.3577981651376145
+Pressure,seed_25,ML next (trained incl. pressure type),1.2,0,872,1,60,14,5.7889908256880735
+Pressure,seed_25,ML peak 1h (trained incl. pressure type),1.2,0,872,2,60,19,5.532110091743119
+Pressure,seed_26,perfect next,1.0,0,912,0,60,1,5.666666666666667
+Pressure,seed_26,prev (reactive),0.9,5,912,0,60,0,5.605263157894737
+Pressure,seed_26,ML next (universal v2),0.9,5,912,0,60,0,5.649122807017544
+Pressure,seed_26,ML peak 1h (universal),0.9,5,912,0,60,0,5.798245614035087
+Pressure,seed_26,ML next (trained incl. pressure type),0.9,8,912,0,60,0,5.62280701754386
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),0.9,5,912,0,60,0,5.5964912280701755
+Pressure,seed_26,prev (reactive),0.95,5,912,0,60,0,5.605263157894737
+Pressure,seed_26,ML next (universal v2),0.95,5,912,0,60,0,5.649122807017544
+Pressure,seed_26,ML peak 1h (universal),0.95,3,912,0,60,1,5.456140350877193
+Pressure,seed_26,ML next (trained incl. pressure type),0.95,8,912,0,60,0,5.62280701754386
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),0.95,0,912,0,60,1,5.543859649122807
+Pressure,seed_26,prev (reactive),1.0,1,912,0,60,1,5.552631578947368
+Pressure,seed_26,ML next (universal v2),1.0,5,912,0,60,0,5.649122807017544
+Pressure,seed_26,ML peak 1h (universal),1.0,1,912,0,60,1,5.692982456140351
+Pressure,seed_26,ML next (trained incl. pressure type),1.0,3,912,0,60,2,5.614035087719298
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),1.0,0,912,0,60,4,5.412280701754386
+Pressure,seed_26,prev (reactive),1.05,0,912,0,60,3,5.649122807017544
+Pressure,seed_26,ML next (universal v2),1.05,3,912,0,60,1,5.649122807017544
+Pressure,seed_26,ML peak 1h (universal),1.05,0,912,0,60,3,5.578947368421052
+Pressure,seed_26,ML next (trained incl. pressure type),1.05,0,912,0,60,3,5.456140350877193
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),1.05,0,912,0,60,6,5.657894736842105
+Pressure,seed_26,prev (reactive),1.1,0,912,0,60,4,5.5701754385964914
+Pressure,seed_26,ML next (universal v2),1.1,1,912,0,60,2,5.473684210526316
+Pressure,seed_26,ML peak 1h (universal),1.1,2,912,0,60,8,5.385964912280702
+Pressure,seed_26,ML next (trained incl. pressure type),1.1,0,912,0,60,3,5.605263157894737
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),1.1,0,912,0,60,10,5.5
+Pressure,seed_26,prev (reactive),1.15,0,912,0,60,10,5.184210526315789
+Pressure,seed_26,ML next (universal v2),1.15,0,912,0,60,2,5.5964912280701755
+Pressure,seed_26,ML peak 1h (universal),1.15,0,912,0,60,13,5.640350877192983
+Pressure,seed_26,ML next (trained incl. pressure type),1.15,0,912,0,60,6,5.43859649122807
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),1.15,0,912,0,60,18,5.666666666666667
+Pressure,seed_26,prev (reactive),1.2,2,912,0,60,12,5.526315789473684
+Pressure,seed_26,ML next (universal v2),1.2,1,912,0,60,11,5.315789473684211
+Pressure,seed_26,ML peak 1h (universal),1.2,0,912,0,60,22,5.701754385964913
+Pressure,seed_26,ML next (trained incl. pressure type),1.2,0,912,0,60,11,5.447368421052632
+Pressure,seed_26,ML peak 1h (trained incl. pressure type),1.2,0,912,0,60,17,5.885964912280702
+Pressure,seed_27,perfect next,1.0,0,936,0,60,1,5.0256410256410255
+Pressure,seed_27,prev (reactive),0.9,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML next (universal v2),0.9,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML peak 1h (universal),0.9,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML next (trained incl. pressure type),0.9,1,936,0,60,0,5.119658119658119
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),0.9,0,936,0,60,0,5.102564102564102
+Pressure,seed_27,prev (reactive),0.95,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML next (universal v2),0.95,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML peak 1h (universal),0.95,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML next (trained incl. pressure type),0.95,1,936,0,60,0,5.119658119658119
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),0.95,0,936,0,60,0,5.102564102564102
+Pressure,seed_27,prev (reactive),1.0,1,936,0,60,1,5.264957264957265
+Pressure,seed_27,ML next (universal v2),1.0,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML peak 1h (universal),1.0,1,936,0,60,1,5.170940170940171
+Pressure,seed_27,ML next (trained incl. pressure type),1.0,1,936,0,60,0,5.119658119658119
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),1.0,0,936,0,60,0,5.222222222222222
+Pressure,seed_27,prev (reactive),1.05,0,936,0,60,2,5.162393162393163
+Pressure,seed_27,ML next (universal v2),1.05,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML peak 1h (universal),1.05,0,936,0,60,0,5.196581196581197
+Pressure,seed_27,ML next (trained incl. pressure type),1.05,1,936,0,60,0,5.119658119658119
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),1.05,0,936,0,60,2,5.256410256410256
+Pressure,seed_27,prev (reactive),1.1,0,936,0,60,3,5.247863247863248
+Pressure,seed_27,ML next (universal v2),1.1,1,936,0,60,0,5.076923076923077
+Pressure,seed_27,ML peak 1h (universal),1.1,0,936,0,60,7,5.273504273504273
+Pressure,seed_27,ML next (trained incl. pressure type),1.1,0,936,0,60,2,5.222222222222222
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),1.1,0,936,0,60,7,5.3931623931623935
+Pressure,seed_27,prev (reactive),1.15,0,936,0,60,5,5.213675213675214
+Pressure,seed_27,ML next (universal v2),1.15,1,936,0,60,5,5.128205128205129
+Pressure,seed_27,ML peak 1h (universal),1.15,0,936,0,60,13,5.273504273504273
+Pressure,seed_27,ML next (trained incl. pressure type),1.15,0,936,0,60,4,5.196581196581197
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),1.15,0,936,0,60,12,5.461538461538462
+Pressure,seed_27,prev (reactive),1.2,0,936,0,60,6,5.213675213675214
+Pressure,seed_27,ML next (universal v2),1.2,1,936,0,60,4,5.264957264957265
+Pressure,seed_27,ML peak 1h (universal),1.2,0,936,0,60,17,5.3076923076923075
+Pressure,seed_27,ML next (trained incl. pressure type),1.2,0,936,0,60,8,5.2905982905982905
+Pressure,seed_27,ML peak 1h (trained incl. pressure type),1.2,0,936,0,60,18,5.495726495726496
+Pressure,seed_28,perfect next,1.0,0,896,1,60,1,5.383928571428571
+Pressure,seed_28,prev (reactive),0.9,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML next (universal v2),0.9,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML peak 1h (universal),0.9,2,896,1,60,0,5.446428571428571
+Pressure,seed_28,ML next (trained incl. pressure type),0.9,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),0.9,0,896,1,60,0,5.428571428571429
+Pressure,seed_28,prev (reactive),0.95,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML next (universal v2),0.95,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML peak 1h (universal),0.95,2,896,1,60,0,5.446428571428571
+Pressure,seed_28,ML next (trained incl. pressure type),0.95,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),0.95,1,896,1,60,1,5.508928571428571
+Pressure,seed_28,prev (reactive),1.0,1,896,1,60,1,5.383928571428571
+Pressure,seed_28,ML next (universal v2),1.0,2,896,1,60,0,5.383928571428571
+Pressure,seed_28,ML peak 1h (universal),1.0,0,896,1,60,4,5.3125
+Pressure,seed_28,ML next (trained incl. pressure type),1.0,0,896,1,60,1,5.383928571428571
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),1.0,0,896,1,60,4,5.241071428571429
+Pressure,seed_28,prev (reactive),1.05,0,896,1,60,2,5.571428571428571
+Pressure,seed_28,ML next (universal v2),1.05,2,896,1,60,1,5.258928571428571
+Pressure,seed_28,ML peak 1h (universal),1.05,0,896,1,60,6,5.642857142857143
+Pressure,seed_28,ML next (trained incl. pressure type),1.05,0,896,1,60,3,5.455357142857143
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),1.05,0,896,1,60,6,5.401785714285714
+Pressure,seed_28,prev (reactive),1.1,0,896,1,60,3,5.571428571428571
+Pressure,seed_28,ML next (universal v2),1.1,1,896,1,60,1,5.258928571428571
+Pressure,seed_28,ML peak 1h (universal),1.1,0,896,1,60,7,5.633928571428571
+Pressure,seed_28,ML next (trained incl. pressure type),1.1,0,896,1,60,3,5.428571428571429
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),1.1,0,896,1,60,10,5.660714285714286
+Pressure,seed_28,prev (reactive),1.15,0,896,1,60,5,5.589285714285714
+Pressure,seed_28,ML next (universal v2),1.15,0,896,1,60,2,5.258928571428571
+Pressure,seed_28,ML peak 1h (universal),1.15,0,896,2,60,11,5.508928571428571
+Pressure,seed_28,ML next (trained incl. pressure type),1.15,0,896,1,60,5,5.553571428571429
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),1.15,0,896,1,60,14,5.767857142857143
+Pressure,seed_28,prev (reactive),1.2,0,896,2,60,9,5.482142857142857
+Pressure,seed_28,ML next (universal v2),1.2,0,896,1,60,6,5.642857142857143
+Pressure,seed_28,ML peak 1h (universal),1.2,0,896,2,60,15,5.678571428571429
+Pressure,seed_28,ML next (trained incl. pressure type),1.2,0,896,2,60,8,5.696428571428571
+Pressure,seed_28,ML peak 1h (trained incl. pressure type),1.2,0,896,2,60,15,5.678571428571429
+Pressure,seed_29,perfect next,1.0,0,864,3,60,2,5.62962962962963
+Pressure,seed_29,prev (reactive),0.9,4,864,3,60,0,5.5
+Pressure,seed_29,ML next (universal v2),0.9,4,864,3,60,0,5.481481481481482
+Pressure,seed_29,ML peak 1h (universal),0.9,4,864,3,60,0,6.0092592592592595
+Pressure,seed_29,ML next (trained incl. pressure type),0.9,4,864,3,60,0,5.564814814814815
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),0.9,4,864,3,60,0,5.685185185185185
+Pressure,seed_29,prev (reactive),0.95,4,864,3,60,0,5.5
+Pressure,seed_29,ML next (universal v2),0.95,4,864,3,60,0,5.481481481481482
+Pressure,seed_29,ML peak 1h (universal),0.95,2,864,3,60,2,5.796296296296297
+Pressure,seed_29,ML next (trained incl. pressure type),0.95,4,864,3,60,0,5.564814814814815
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),0.95,3,864,3,60,1,5.796296296296297
+Pressure,seed_29,prev (reactive),1.0,1,864,3,60,1,5.62037037037037
+Pressure,seed_29,ML next (universal v2),1.0,4,864,3,60,0,5.481481481481482
+Pressure,seed_29,ML peak 1h (universal),1.0,0,864,3,60,3,5.555555555555555
+Pressure,seed_29,ML next (trained incl. pressure type),1.0,1,864,3,60,1,5.537037037037037
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),1.0,0,864,3,60,4,5.981481481481482
+Pressure,seed_29,prev (reactive),1.05,1,864,3,60,3,5.694444444444445
+Pressure,seed_29,ML next (universal v2),1.05,1,864,3,60,1,5.731481481481482
+Pressure,seed_29,ML peak 1h (universal),1.05,0,864,3,60,7,5.833333333333333
+Pressure,seed_29,ML next (trained incl. pressure type),1.05,0,864,3,60,3,5.564814814814815
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),1.05,0,864,3,60,7,5.953703703703703
+Pressure,seed_29,prev (reactive),1.1,1,864,3,60,8,5.888888888888889
+Pressure,seed_29,ML next (universal v2),1.1,0,864,3,60,1,5.7407407407407405
+Pressure,seed_29,ML peak 1h (universal),1.1,0,864,3,60,12,5.805555555555555
+Pressure,seed_29,ML next (trained incl. pressure type),1.1,0,864,3,60,7,5.574074074074074
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),1.1,0,864,3,60,12,5.481481481481482
+Pressure,seed_29,prev (reactive),1.15,0,864,3,60,7,5.537037037037037
+Pressure,seed_29,ML next (universal v2),1.15,0,864,3,60,5,5.583333333333333
+Pressure,seed_29,ML peak 1h (universal),1.15,0,864,3,60,19,5.703703703703703
+Pressure,seed_29,ML next (trained incl. pressure type),1.15,1,864,3,60,11,5.722222222222222
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),1.15,0,864,4,60,16,6.101851851851852
+Pressure,seed_29,prev (reactive),1.2,0,864,3,60,17,5.907407407407407
+Pressure,seed_29,ML next (universal v2),1.2,1,864,3,60,10,5.87037037037037
+Pressure,seed_29,ML peak 1h (universal),1.2,0,864,4,60,20,5.907407407407407
+Pressure,seed_29,ML next (trained incl. pressure type),1.2,0,864,3,60,13,5.685185185185185
+Pressure,seed_29,ML peak 1h (trained incl. pressure type),1.2,0,864,4,60,19,5.888888888888889
+Pressure,seed_30,perfect next,1.0,0,816,1,60,1,5.431372549019608
+Pressure,seed_30,prev (reactive),0.9,6,816,1,60,0,5.352941176470588
+Pressure,seed_30,ML next (universal v2),0.9,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML peak 1h (universal),0.9,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML next (trained incl. pressure type),0.9,6,816,1,60,0,5.450980392156863
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),0.9,6,816,1,60,0,5.470588235294118
+Pressure,seed_30,prev (reactive),0.95,3,816,1,60,1,5.519607843137255
+Pressure,seed_30,ML next (universal v2),0.95,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML peak 1h (universal),0.95,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML next (trained incl. pressure type),0.95,6,816,1,60,0,5.450980392156863
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),0.95,3,816,1,60,1,5.254901960784314
+Pressure,seed_30,prev (reactive),1.0,1,816,1,60,0,5.529411764705882
+Pressure,seed_30,ML next (universal v2),1.0,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML peak 1h (universal),1.0,3,816,1,60,5,5.490196078431373
+Pressure,seed_30,ML next (trained incl. pressure type),1.0,6,816,1,60,0,5.450980392156863
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),1.0,1,816,1,60,3,5.362745098039215
+Pressure,seed_30,prev (reactive),1.05,0,816,1,60,4,5.911764705882353
+Pressure,seed_30,ML next (universal v2),1.05,6,816,1,60,0,5.617647058823529
+Pressure,seed_30,ML peak 1h (universal),1.05,2,816,1,60,12,5.705882352941177
+Pressure,seed_30,ML next (trained incl. pressure type),1.05,3,816,0,60,4,5.7254901960784315
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),1.05,0,816,0,60,8,5.8431372549019605
+Pressure,seed_30,prev (reactive),1.1,0,816,0,60,8,5.813725490196078
+Pressure,seed_30,ML next (universal v2),1.1,6,816,0,60,1,5.637254901960785
+Pressure,seed_30,ML peak 1h (universal),1.1,0,816,1,60,16,5.833333333333333
+Pressure,seed_30,ML next (trained incl. pressure type),1.1,1,816,0,60,6,5.872549019607843
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),1.1,0,816,0,60,10,5.833333333333333
+Pressure,seed_30,prev (reactive),1.15,1,816,1,60,12,5.607843137254902
+Pressure,seed_30,ML next (universal v2),1.15,5,816,1,60,9,5.46078431372549
+Pressure,seed_30,ML peak 1h (universal),1.15,0,816,1,60,20,5.598039215686274
+Pressure,seed_30,ML next (trained incl. pressure type),1.15,0,816,1,60,9,5.794117647058823
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),1.15,0,816,1,60,18,5.803921568627451
+Pressure,seed_30,prev (reactive),1.2,0,816,1,60,11,5.735294117647059
+Pressure,seed_30,ML next (universal v2),1.2,0,816,1,60,8,5.852941176470588
+Pressure,seed_30,ML peak 1h (universal),1.2,0,816,1,60,25,5.666666666666667
+Pressure,seed_30,ML next (trained incl. pressure type),1.2,0,816,1,60,12,5.784313725490196
+Pressure,seed_30,ML peak 1h (trained incl. pressure type),1.2,0,816,0,60,35,5.862745098039215
+Pressure,seed_31,perfect next,1.0,0,888,1,60,1,5.486486486486487
+Pressure,seed_31,prev (reactive),0.9,5,888,1,60,0,5.738738738738738
+Pressure,seed_31,ML next (universal v2),0.9,8,888,1,60,0,5.594594594594595
+Pressure,seed_31,ML peak 1h (universal),0.9,5,888,1,60,0,5.63063063063063
+Pressure,seed_31,ML next (trained incl. pressure type),0.9,11,888,1,60,0,5.63063063063063
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),0.9,5,888,1,60,0,5.63063063063063
+Pressure,seed_31,prev (reactive),0.95,5,888,1,60,0,5.738738738738738
+Pressure,seed_31,ML next (universal v2),0.95,8,888,1,60,0,5.594594594594595
+Pressure,seed_31,ML peak 1h (universal),0.95,4,888,1,60,1,5.63063063063063
+Pressure,seed_31,ML next (trained incl. pressure type),0.95,9,888,1,60,1,5.594594594594595
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),0.95,5,888,1,60,0,5.63063063063063
+Pressure,seed_31,prev (reactive),1.0,3,888,1,60,3,5.5675675675675675
+Pressure,seed_31,ML next (universal v2),1.0,8,888,1,60,0,5.594594594594595
+Pressure,seed_31,ML peak 1h (universal),1.0,3,888,1,60,6,5.72972972972973
+Pressure,seed_31,ML next (trained incl. pressure type),1.0,4,888,1,60,3,5.486486486486487
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),1.0,0,888,1,60,5,5.531531531531532
+Pressure,seed_31,prev (reactive),1.05,0,888,1,60,4,5.657657657657658
+Pressure,seed_31,ML next (universal v2),1.05,6,888,1,60,2,5.504504504504505
+Pressure,seed_31,ML peak 1h (universal),1.05,1,888,2,60,7,5.918918918918919
+Pressure,seed_31,ML next (trained incl. pressure type),1.05,1,888,1,60,4,5.27027027027027
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),1.05,0,888,2,60,3,5.837837837837838
+Pressure,seed_31,prev (reactive),1.1,0,888,1,60,8,5.603603603603603
+Pressure,seed_31,ML next (universal v2),1.1,2,888,1,60,4,5.585585585585585
+Pressure,seed_31,ML peak 1h (universal),1.1,0,888,1,60,11,5.513513513513513
+Pressure,seed_31,ML next (trained incl. pressure type),1.1,0,888,1,60,5,5.738738738738738
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),1.1,0,888,1,60,9,5.702702702702703
+Pressure,seed_31,prev (reactive),1.15,0,888,2,60,10,5.72972972972973
+Pressure,seed_31,ML next (universal v2),1.15,0,888,1,60,8,5.423423423423423
+Pressure,seed_31,ML peak 1h (universal),1.15,0,888,2,60,25,5.774774774774775
+Pressure,seed_31,ML next (trained incl. pressure type),1.15,0,888,1,60,7,5.486486486486487
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),1.15,0,888,2,60,15,5.45045045045045
+Pressure,seed_31,prev (reactive),1.2,0,888,1,60,14,5.882882882882883
+Pressure,seed_31,ML next (universal v2),1.2,0,888,2,60,10,5.594594594594595
+Pressure,seed_31,ML peak 1h (universal),1.2,0,888,2,60,24,5.648648648648648
+Pressure,seed_31,ML next (trained incl. pressure type),1.2,0,888,3,60,12,5.702702702702703
+Pressure,seed_31,ML peak 1h (trained incl. pressure type),1.2,0,888,3,60,19,5.774774774774775
+Pressure,seed_32,perfect next,1.0,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,prev (reactive),0.9,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML next (universal v2),0.9,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (universal),0.9,0,896,0,60,0,5.294642857142857
+Pressure,seed_32,ML next (trained incl. pressure type),0.9,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),0.9,0,896,0,60,0,5.696428571428571
+Pressure,seed_32,prev (reactive),0.95,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML next (universal v2),0.95,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (universal),0.95,0,896,0,60,0,5.294642857142857
+Pressure,seed_32,ML next (trained incl. pressure type),0.95,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),0.95,0,896,0,60,0,5.696428571428571
+Pressure,seed_32,prev (reactive),1.0,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML next (universal v2),1.0,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (universal),1.0,0,896,0,60,1,5.5625
+Pressure,seed_32,ML next (trained incl. pressure type),1.0,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),1.0,0,896,0,60,0,5.696428571428571
+Pressure,seed_32,prev (reactive),1.05,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML next (universal v2),1.05,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (universal),1.05,0,896,0,60,6,5.660714285714286
+Pressure,seed_32,ML next (trained incl. pressure type),1.05,0,896,0,60,0,5.482142857142857
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),1.05,0,896,0,60,7,5.446428571428571
+Pressure,seed_32,prev (reactive),1.1,0,896,0,60,5,5.758928571428571
+Pressure,seed_32,ML next (universal v2),1.1,0,896,0,60,1,5.75
+Pressure,seed_32,ML peak 1h (universal),1.1,0,896,0,60,8,5.303571428571429
+Pressure,seed_32,ML next (trained incl. pressure type),1.1,0,896,0,60,3,5.633928571428571
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),1.1,0,896,0,60,6,5.678571428571429
+Pressure,seed_32,prev (reactive),1.15,0,896,0,60,6,5.678571428571429
+Pressure,seed_32,ML next (universal v2),1.15,0,896,0,60,4,5.714285714285714
+Pressure,seed_32,ML peak 1h (universal),1.15,0,896,0,60,7,5.794642857142857
+Pressure,seed_32,ML next (trained incl. pressure type),1.15,0,896,0,60,4,5.75
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),1.15,0,896,0,60,11,5.75
+Pressure,seed_32,prev (reactive),1.2,0,896,0,60,5,5.508928571428571
+Pressure,seed_32,ML next (universal v2),1.2,0,896,0,60,4,5.75
+Pressure,seed_32,ML peak 1h (universal),1.2,0,896,0,60,18,6.008928571428571
+Pressure,seed_32,ML next (trained incl. pressure type),1.2,0,896,0,60,6,5.258928571428571
+Pressure,seed_32,ML peak 1h (trained incl. pressure type),1.2,0,896,0,60,15,5.919642857142857
+Pressure,seed_33,perfect next,1.0,0,912,0,60,1,5.149122807017544
+Pressure,seed_33,prev (reactive),0.9,9,912,0,60,0,5.280701754385965
+Pressure,seed_33,ML next (universal v2),0.9,4,912,0,60,0,5.12280701754386
+Pressure,seed_33,ML peak 1h (universal),0.9,4,912,0,60,0,5.333333333333333
+Pressure,seed_33,ML next (trained incl. pressure type),0.9,9,912,0,60,0,5.298245614035087
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),0.9,9,912,0,60,0,5.37719298245614
+Pressure,seed_33,prev (reactive),0.95,7,912,0,60,1,5.315789473684211
+Pressure,seed_33,ML next (universal v2),0.95,4,912,0,60,0,5.12280701754386
+Pressure,seed_33,ML peak 1h (universal),0.95,1,912,0,60,1,5.2631578947368425
+Pressure,seed_33,ML next (trained incl. pressure type),0.95,9,912,0,60,0,5.298245614035087
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),0.95,5,912,0,60,1,5.464912280701754
+Pressure,seed_33,prev (reactive),1.0,1,912,0,60,1,5.149122807017544
+Pressure,seed_33,ML next (universal v2),1.0,4,912,0,60,0,5.12280701754386
+Pressure,seed_33,ML peak 1h (universal),1.0,0,912,0,60,3,5.166666666666667
+Pressure,seed_33,ML next (trained incl. pressure type),1.0,0,912,0,60,1,5.359649122807017
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),1.0,0,912,0,60,4,5.157894736842105
+Pressure,seed_33,prev (reactive),1.05,0,912,0,60,4,5.245614035087719
+Pressure,seed_33,ML next (universal v2),1.05,3,912,0,60,1,5.0964912280701755
+Pressure,seed_33,ML peak 1h (universal),1.05,0,912,0,60,6,5.2894736842105265
+Pressure,seed_33,ML next (trained incl. pressure type),1.05,0,912,0,60,1,5.149122807017544
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),1.05,0,912,0,60,10,5.412280701754386
+Pressure,seed_33,prev (reactive),1.1,0,912,0,60,6,5.526315789473684
+Pressure,seed_33,ML next (universal v2),1.1,1,912,0,60,3,5.587719298245614
+Pressure,seed_33,ML peak 1h (universal),1.1,0,912,0,60,10,5.649122807017544
+Pressure,seed_33,ML next (trained incl. pressure type),1.1,0,912,0,60,5,5.543859649122807
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),1.1,0,912,0,60,11,5.552631578947368
+Pressure,seed_33,prev (reactive),1.15,0,912,0,60,10,5.5
+Pressure,seed_33,ML next (universal v2),1.15,0,912,0,60,4,5.473684210526316
+Pressure,seed_33,ML peak 1h (universal),1.15,0,912,0,60,19,5.649122807017544
+Pressure,seed_33,ML next (trained incl. pressure type),1.15,0,912,0,60,9,5.614035087719298
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),1.15,0,912,0,60,20,5.482456140350878
+Pressure,seed_33,prev (reactive),1.2,0,912,0,60,15,5.780701754385965
+Pressure,seed_33,ML next (universal v2),1.2,0,912,0,60,10,5.368421052631579
+Pressure,seed_33,ML peak 1h (universal),1.2,0,912,0,60,33,5.37719298245614
+Pressure,seed_33,ML next (trained incl. pressure type),1.2,0,912,0,60,13,5.649122807017544
+Pressure,seed_33,ML peak 1h (trained incl. pressure type),1.2,0,912,0,60,21,5.807017543859649
+Pressure,seed_34,perfect next,1.0,0,920,0,60,0,5.469565217391304
+Pressure,seed_34,prev (reactive),0.9,0,920,0,60,0,5.643478260869565
+Pressure,seed_34,ML next (universal v2),0.9,2,920,0,60,0,5.478260869565218
+Pressure,seed_34,ML peak 1h (universal),0.9,0,920,0,60,0,5.643478260869565
+Pressure,seed_34,ML next (trained incl. pressure type),0.9,1,920,0,60,0,5.6347826086956525
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),0.9,1,920,0,60,0,5.6521739130434785
+Pressure,seed_34,prev (reactive),0.95,0,920,0,60,0,5.643478260869565
+Pressure,seed_34,ML next (universal v2),0.95,2,920,0,60,0,5.478260869565218
+Pressure,seed_34,ML peak 1h (universal),0.95,0,920,0,60,0,5.643478260869565
+Pressure,seed_34,ML next (trained incl. pressure type),0.95,1,920,0,60,0,5.6347826086956525
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),0.95,1,920,0,60,0,5.6521739130434785
+Pressure,seed_34,prev (reactive),1.0,0,920,0,60,0,5.643478260869565
+Pressure,seed_34,ML next (universal v2),1.0,2,920,0,60,0,5.478260869565218
+Pressure,seed_34,ML peak 1h (universal),1.0,0,920,0,60,3,5.48695652173913
+Pressure,seed_34,ML next (trained incl. pressure type),1.0,1,920,0,60,0,5.6347826086956525
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),1.0,0,920,0,60,2,5.408695652173913
+Pressure,seed_34,prev (reactive),1.05,0,920,0,60,1,5.530434782608696
+Pressure,seed_34,ML next (universal v2),1.05,2,920,0,60,0,5.478260869565218
+Pressure,seed_34,ML peak 1h (universal),1.05,1,920,0,60,9,5.356521739130435
+Pressure,seed_34,ML next (trained incl. pressure type),1.05,0,920,0,60,2,5.643478260869565
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),1.05,1,920,0,60,8,5.495652173913044
+Pressure,seed_34,prev (reactive),1.1,0,920,0,60,3,5.608695652173913
+Pressure,seed_34,ML next (universal v2),1.1,0,920,0,60,1,5.504347826086956
+Pressure,seed_34,ML peak 1h (universal),1.1,1,920,0,60,8,5.582608695652174
+Pressure,seed_34,ML next (trained incl. pressure type),1.1,0,920,0,60,2,5.417391304347826
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),1.1,0,920,0,60,9,5.51304347826087
+Pressure,seed_34,prev (reactive),1.15,0,920,0,60,6,5.6347826086956525
+Pressure,seed_34,ML next (universal v2),1.15,0,920,0,60,4,5.556521739130435
+Pressure,seed_34,ML peak 1h (universal),1.15,1,920,0,60,10,5.539130434782609
+Pressure,seed_34,ML next (trained incl. pressure type),1.15,0,920,0,60,6,5.4
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),1.15,1,920,0,60,13,5.478260869565218
+Pressure,seed_34,prev (reactive),1.2,0,920,0,60,6,5.6869565217391305
+Pressure,seed_34,ML next (universal v2),1.2,0,920,0,60,6,5.426086956521739
+Pressure,seed_34,ML peak 1h (universal),1.2,0,920,0,60,8,5.530434782608696
+Pressure,seed_34,ML next (trained incl. pressure type),1.2,0,920,0,60,6,5.460869565217391
+Pressure,seed_34,ML peak 1h (trained incl. pressure type),1.2,0,920,0,60,18,5.504347826086956
+Pressure,seed_35,perfect next,1.0,0,864,0,60,0,5.546296296296297
+Pressure,seed_35,prev (reactive),0.9,0,864,0,60,0,5.083333333333333
+Pressure,seed_35,ML next (universal v2),0.9,0,864,0,60,0,5.555555555555555
+Pressure,seed_35,ML peak 1h (universal),0.9,0,864,0,60,0,5.37962962962963
+Pressure,seed_35,ML next (trained incl. pressure type),0.9,0,864,0,60,0,5.62962962962963
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),0.9,0,864,0,60,0,5.398148148148148
+Pressure,seed_35,prev (reactive),0.95,0,864,0,60,0,5.083333333333333
+Pressure,seed_35,ML next (universal v2),0.95,0,864,0,60,0,5.555555555555555
+Pressure,seed_35,ML peak 1h (universal),0.95,0,864,0,60,0,5.37962962962963
+Pressure,seed_35,ML next (trained incl. pressure type),0.95,0,864,0,60,0,5.62962962962963
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),0.95,0,864,0,60,0,5.398148148148148
+Pressure,seed_35,prev (reactive),1.0,0,864,0,60,0,5.083333333333333
+Pressure,seed_35,ML next (universal v2),1.0,0,864,0,60,0,5.555555555555555
+Pressure,seed_35,ML peak 1h (universal),1.0,0,864,0,60,3,5.324074074074074
+Pressure,seed_35,ML next (trained incl. pressure type),1.0,0,864,0,60,0,5.62962962962963
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),1.0,0,864,0,60,1,5.703703703703703
+Pressure,seed_35,prev (reactive),1.05,0,864,0,60,0,5.083333333333333
+Pressure,seed_35,ML next (universal v2),1.05,0,864,0,60,0,5.555555555555555
+Pressure,seed_35,ML peak 1h (universal),1.05,0,864,0,60,5,5.472222222222222
+Pressure,seed_35,ML next (trained incl. pressure type),1.05,0,864,0,60,0,5.62962962962963
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),1.05,0,864,0,60,1,5.416666666666667
+Pressure,seed_35,prev (reactive),1.1,0,864,0,60,5,5.4907407407407405
+Pressure,seed_35,ML next (universal v2),1.1,2,864,0,60,4,5.472222222222222
+Pressure,seed_35,ML peak 1h (universal),1.1,0,864,0,60,12,5.472222222222222
+Pressure,seed_35,ML next (trained incl. pressure type),1.1,0,864,0,60,4,5.601851851851852
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),1.1,0,864,0,60,3,5.5
+Pressure,seed_35,prev (reactive),1.15,0,864,0,60,3,5.37037037037037
+Pressure,seed_35,ML next (universal v2),1.15,0,864,0,60,4,5.481481481481482
+Pressure,seed_35,ML peak 1h (universal),1.15,0,864,0,60,16,5.555555555555555
+Pressure,seed_35,ML next (trained incl. pressure type),1.15,0,864,0,60,5,5.398148148148148
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),1.15,0,864,0,60,8,5.824074074074074
+Pressure,seed_35,prev (reactive),1.2,0,864,0,60,6,5.435185185185185
+Pressure,seed_35,ML next (universal v2),1.2,0,864,0,60,7,5.592592592592593
+Pressure,seed_35,ML peak 1h (universal),1.2,0,864,0,60,13,5.796296296296297
+Pressure,seed_35,ML next (trained incl. pressure type),1.2,0,864,0,60,2,5.472222222222222
+Pressure,seed_35,ML peak 1h (trained incl. pressure type),1.2,0,864,0,60,12,5.694444444444445
+Pressure,seed_36,perfect next,1.0,1,888,3,60,1,5.504504504504505
+Pressure,seed_36,prev (reactive),0.9,5,888,3,60,0,5.7207207207207205
+Pressure,seed_36,ML next (universal v2),0.9,5,888,3,60,0,5.36036036036036
+Pressure,seed_36,ML peak 1h (universal),0.9,5,888,3,60,0,5.702702702702703
+Pressure,seed_36,ML next (trained incl. pressure type),0.9,5,888,3,60,0,5.621621621621622
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),0.9,5,888,3,60,0,5.621621621621622
+Pressure,seed_36,prev (reactive),0.95,5,888,3,60,0,5.7207207207207205
+Pressure,seed_36,ML next (universal v2),0.95,5,888,3,60,0,5.36036036036036
+Pressure,seed_36,ML peak 1h (universal),0.95,2,888,3,60,1,5.4324324324324325
+Pressure,seed_36,ML next (trained incl. pressure type),0.95,5,888,3,60,0,5.621621621621622
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),0.95,2,888,3,60,2,5.558558558558558
+Pressure,seed_36,prev (reactive),1.0,2,888,3,60,1,5.648648648648648
+Pressure,seed_36,ML next (universal v2),1.0,5,888,3,60,0,5.36036036036036
+Pressure,seed_36,ML peak 1h (universal),1.0,0,888,3,60,2,5.27027027027027
+Pressure,seed_36,ML next (trained incl. pressure type),1.0,2,888,3,60,1,5.504504504504505
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),1.0,0,888,4,60,3,5.378378378378378
+Pressure,seed_36,prev (reactive),1.05,1,888,3,60,3,5.7657657657657655
+Pressure,seed_36,ML next (universal v2),1.05,5,888,3,60,0,5.36036036036036
+Pressure,seed_36,ML peak 1h (universal),1.05,2,888,3,60,8,6.072072072072072
+Pressure,seed_36,ML next (trained incl. pressure type),1.05,1,888,3,60,2,5.5675675675675675
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),1.05,1,888,3,60,8,5.684684684684685
+Pressure,seed_36,prev (reactive),1.1,0,888,3,60,6,5.657657657657658
+Pressure,seed_36,ML next (universal v2),1.1,5,888,3,60,2,5.558558558558558
+Pressure,seed_36,ML peak 1h (universal),1.1,0,888,3,60,18,5.7207207207207205
+Pressure,seed_36,ML next (trained incl. pressure type),1.1,0,888,3,60,6,5.657657657657658
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),1.1,3,888,4,60,7,5.324324324324325
+Pressure,seed_36,prev (reactive),1.15,0,888,3,60,10,5.423423423423423
+Pressure,seed_36,ML next (universal v2),1.15,1,888,3,60,4,5.585585585585585
+Pressure,seed_36,ML peak 1h (universal),1.15,0,888,4,60,24,5.504504504504505
+Pressure,seed_36,ML next (trained incl. pressure type),1.15,0,888,3,60,6,5.585585585585585
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),1.15,0,888,3,60,13,5.918918918918919
+Pressure,seed_36,prev (reactive),1.2,0,888,2,60,13,5.981981981981982
+Pressure,seed_36,ML next (universal v2),1.2,5,888,3,60,8,5.36036036036036
+Pressure,seed_36,ML peak 1h (universal),1.2,0,888,3,60,19,5.648648648648648
+Pressure,seed_36,ML next (trained incl. pressure type),1.2,2,888,3,60,12,5.576576576576577
+Pressure,seed_36,ML peak 1h (trained incl. pressure type),1.2,3,888,4,60,14,5.2342342342342345
+Pressure,seed_37,perfect next,1.0,0,840,0,60,2,5.485714285714286
+Pressure,seed_37,prev (reactive),0.9,13,840,0,60,0,5.666666666666667
+Pressure,seed_37,ML next (universal v2),0.9,13,840,0,60,0,5.695238095238095
+Pressure,seed_37,ML peak 1h (universal),0.9,13,840,0,60,0,5.761904761904762
+Pressure,seed_37,ML next (trained incl. pressure type),0.9,13,840,0,60,0,5.666666666666667
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),0.9,13,840,0,60,0,5.6571428571428575
+Pressure,seed_37,prev (reactive),0.95,6,840,0,60,3,5.609523809523809
+Pressure,seed_37,ML next (universal v2),0.95,12,840,0,60,1,5.780952380952381
+Pressure,seed_37,ML peak 1h (universal),0.95,9,840,0,60,2,5.819047619047619
+Pressure,seed_37,ML next (trained incl. pressure type),0.95,10,840,0,60,2,5.819047619047619
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),0.95,2,840,0,60,1,5.895238095238096
+Pressure,seed_37,prev (reactive),1.0,3,840,0,60,3,5.123809523809523
+Pressure,seed_37,ML next (universal v2),1.0,9,840,0,60,1,5.780952380952381
+Pressure,seed_37,ML peak 1h (universal),1.0,6,840,0,60,4,5.695238095238095
+Pressure,seed_37,ML next (trained incl. pressure type),1.0,2,840,0,60,1,5.904761904761905
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),1.0,2,840,0,60,2,5.419047619047619
+Pressure,seed_37,prev (reactive),1.05,1,840,0,60,3,5.20952380952381
+Pressure,seed_37,ML next (universal v2),1.05,6,840,0,60,2,5.895238095238096
+Pressure,seed_37,ML peak 1h (universal),1.05,1,840,0,60,6,5.580952380952381
+Pressure,seed_37,ML next (trained incl. pressure type),1.05,1,840,0,60,3,5.20952380952381
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),1.05,0,840,0,60,4,5.733333333333333
+Pressure,seed_37,prev (reactive),1.1,0,840,0,60,7,5.59047619047619
+Pressure,seed_37,ML next (universal v2),1.1,1,840,0,60,2,5.8
+Pressure,seed_37,ML peak 1h (universal),1.1,1,840,0,60,10,5.885714285714286
+Pressure,seed_37,ML next (trained incl. pressure type),1.1,0,840,0,60,3,5.20952380952381
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),1.1,0,840,0,60,8,5.438095238095238
+Pressure,seed_37,prev (reactive),1.15,0,840,0,60,5,5.761904761904762
+Pressure,seed_37,ML next (universal v2),1.15,0,840,0,60,5,5.857142857142857
+Pressure,seed_37,ML peak 1h (universal),1.15,0,840,0,60,9,5.580952380952381
+Pressure,seed_37,ML next (trained incl. pressure type),1.15,0,840,0,60,5,5.771428571428571
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),1.15,0,840,0,60,11,5.79047619047619
+Pressure,seed_37,prev (reactive),1.2,0,840,0,60,8,5.761904761904762
+Pressure,seed_37,ML next (universal v2),1.2,0,840,0,60,9,5.714285714285714
+Pressure,seed_37,ML peak 1h (universal),1.2,0,840,0,60,16,5.923809523809524
+Pressure,seed_37,ML next (trained incl. pressure type),1.2,0,840,0,60,9,5.666666666666667
+Pressure,seed_37,ML peak 1h (trained incl. pressure type),1.2,0,840,0,60,22,5.714285714285714
+Pressure,seed_38,perfect next,1.0,0,880,4,60,2,4.954545454545454
+Pressure,seed_38,prev (reactive),0.9,3,880,4,60,0,5.045454545454546
+Pressure,seed_38,ML next (universal v2),0.9,1,880,4,60,0,5.0181818181818185
+Pressure,seed_38,ML peak 1h (universal),0.9,0,880,4,60,0,4.8545454545454545
+Pressure,seed_38,ML next (trained incl. pressure type),0.9,1,880,4,60,0,4.872727272727273
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),0.9,1,880,4,60,0,4.954545454545454
+Pressure,seed_38,prev (reactive),0.95,3,880,4,60,0,5.045454545454546
+Pressure,seed_38,ML next (universal v2),0.95,1,880,4,60,0,5.0181818181818185
+Pressure,seed_38,ML peak 1h (universal),0.95,0,880,4,60,0,4.8545454545454545
+Pressure,seed_38,ML next (trained incl. pressure type),0.95,1,880,4,60,0,4.872727272727273
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),0.95,0,880,4,60,1,4.954545454545454
+Pressure,seed_38,prev (reactive),1.0,1,880,4,60,1,4.945454545454545
+Pressure,seed_38,ML next (universal v2),1.0,1,880,4,60,0,5.0181818181818185
+Pressure,seed_38,ML peak 1h (universal),1.0,0,880,4,60,2,4.7727272727272725
+Pressure,seed_38,ML next (trained incl. pressure type),1.0,1,880,4,60,0,4.872727272727273
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),1.0,0,880,5,60,3,4.9
+Pressure,seed_38,prev (reactive),1.05,1,880,4,60,2,5.0181818181818185
+Pressure,seed_38,ML next (universal v2),1.05,1,880,4,60,0,5.0181818181818185
+Pressure,seed_38,ML peak 1h (universal),1.05,0,880,5,60,6,5.009090909090909
+Pressure,seed_38,ML next (trained incl. pressure type),1.05,0,880,4,60,1,4.736363636363636
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),1.05,0,880,5,60,1,4.781818181818182
+Pressure,seed_38,prev (reactive),1.1,0,880,4,60,2,5.0181818181818185
+Pressure,seed_38,ML next (universal v2),1.1,1,880,4,60,0,5.0181818181818185
+Pressure,seed_38,ML peak 1h (universal),1.1,0,880,5,60,8,5.118181818181818
+Pressure,seed_38,ML next (trained incl. pressure type),1.1,0,880,4,60,1,4.736363636363636
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),1.1,0,880,5,60,8,5.154545454545454
+Pressure,seed_38,prev (reactive),1.15,0,880,4,60,6,5.0636363636363635
+Pressure,seed_38,ML next (universal v2),1.15,1,880,4,60,0,5.009090909090909
+Pressure,seed_38,ML peak 1h (universal),1.15,0,880,5,60,13,4.954545454545454
+Pressure,seed_38,ML next (trained incl. pressure type),1.15,0,880,4,60,4,4.963636363636364
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),1.15,0,880,5,60,12,5.1454545454545455
+Pressure,seed_38,prev (reactive),1.2,1,880,6,60,9,5.0181818181818185
+Pressure,seed_38,ML next (universal v2),1.2,0,880,5,60,8,4.945454545454545
+Pressure,seed_38,ML peak 1h (universal),1.2,0,880,5,60,26,4.927272727272728
+Pressure,seed_38,ML next (trained incl. pressure type),1.2,0,880,5,60,8,4.763636363636364
+Pressure,seed_38,ML peak 1h (trained incl. pressure type),1.2,0,880,7,60,13,5.154545454545454
+Pressure,seed_39,perfect next,1.0,0,880,0,60,1,5.045454545454546
+Pressure,seed_39,prev (reactive),0.9,0,880,0,60,0,5.472727272727273
+Pressure,seed_39,ML next (universal v2),0.9,0,880,0,60,0,5.490909090909091
+Pressure,seed_39,ML peak 1h (universal),0.9,4,880,0,60,0,5.136363636363637
+Pressure,seed_39,ML next (trained incl. pressure type),0.9,1,880,0,60,0,5.045454545454546
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),0.9,1,880,0,60,0,5.290909090909091
+Pressure,seed_39,prev (reactive),0.95,0,880,0,60,0,5.472727272727273
+Pressure,seed_39,ML next (universal v2),0.95,0,880,0,60,0,5.490909090909091
+Pressure,seed_39,ML peak 1h (universal),0.95,4,880,0,60,1,5.136363636363637
+Pressure,seed_39,ML next (trained incl. pressure type),0.95,1,880,0,60,0,5.045454545454546
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),0.95,1,880,0,60,0,5.290909090909091
+Pressure,seed_39,prev (reactive),1.0,0,880,0,60,0,5.472727272727273
+Pressure,seed_39,ML next (universal v2),1.0,0,880,0,60,0,5.490909090909091
+Pressure,seed_39,ML peak 1h (universal),1.0,2,880,1,60,4,4.918181818181818
+Pressure,seed_39,ML next (trained incl. pressure type),1.0,0,880,0,60,1,5.045454545454546
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),1.0,0,880,0,60,2,5.318181818181818
+Pressure,seed_39,prev (reactive),1.05,0,880,0,60,2,5.3090909090909095
+Pressure,seed_39,ML next (universal v2),1.05,0,880,0,60,1,5.490909090909091
+Pressure,seed_39,ML peak 1h (universal),1.05,2,880,0,60,14,5.4363636363636365
+Pressure,seed_39,ML next (trained incl. pressure type),1.05,0,880,1,60,2,4.927272727272728
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),1.05,0,880,0,60,10,5.381818181818182
+Pressure,seed_39,prev (reactive),1.1,0,880,0,60,5,4.990909090909091
+Pressure,seed_39,ML next (universal v2),1.1,0,880,0,60,3,5.463636363636364
+Pressure,seed_39,ML peak 1h (universal),1.1,0,880,0,60,7,5.5
+Pressure,seed_39,ML next (trained incl. pressure type),1.1,0,880,0,60,7,5.327272727272727
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),1.1,0,880,0,60,7,5.536363636363636
+Pressure,seed_39,prev (reactive),1.15,0,880,1,60,7,5.109090909090909
+Pressure,seed_39,ML next (universal v2),1.15,0,880,0,60,4,5.281818181818182
+Pressure,seed_39,ML peak 1h (universal),1.15,0,880,1,60,17,5.3090909090909095
+Pressure,seed_39,ML next (trained incl. pressure type),1.15,1,880,0,60,8,5.509090909090909
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),1.15,0,880,1,60,11,5.072727272727272
+Pressure,seed_39,prev (reactive),1.2,0,880,0,60,12,5.445454545454545
+Pressure,seed_39,ML next (universal v2),1.2,0,880,0,60,6,5.363636363636363
+Pressure,seed_39,ML peak 1h (universal),1.2,0,880,1,60,18,5.4363636363636365
+Pressure,seed_39,ML next (trained incl. pressure type),1.2,0,880,1,60,15,5.418181818181818
+Pressure,seed_39,ML peak 1h (trained incl. pressure type),1.2,0,880,0,60,13,5.636363636363637
+Pressure,seed_40,perfect next,1.0,0,896,0,60,0,4.642857142857143
+Pressure,seed_40,prev (reactive),0.9,6,896,0,60,0,4.875
+Pressure,seed_40,ML next (universal v2),0.9,6,896,0,60,0,4.875
+Pressure,seed_40,ML peak 1h (universal),0.9,6,896,0,60,0,4.901785714285714
+Pressure,seed_40,ML next (trained incl. pressure type),0.9,8,896,0,60,0,4.758928571428571
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),0.9,0,896,0,60,0,5.026785714285714
+Pressure,seed_40,prev (reactive),0.95,1,896,0,60,1,4.991071428571429
+Pressure,seed_40,ML next (universal v2),0.95,6,896,0,60,0,4.875
+Pressure,seed_40,ML peak 1h (universal),0.95,3,896,0,60,1,4.785714285714286
+Pressure,seed_40,ML next (trained incl. pressure type),0.95,8,896,0,60,0,4.758928571428571
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),0.95,0,896,0,60,0,5.026785714285714
+Pressure,seed_40,prev (reactive),1.0,1,896,0,60,1,4.991071428571429
+Pressure,seed_40,ML next (universal v2),1.0,6,896,0,60,0,4.875
+Pressure,seed_40,ML peak 1h (universal),1.0,0,896,0,60,2,4.901785714285714
+Pressure,seed_40,ML next (trained incl. pressure type),1.0,1,896,0,60,1,4.857142857142857
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),1.0,1,896,0,60,4,4.848214285714286
+Pressure,seed_40,prev (reactive),1.05,0,896,0,60,3,4.883928571428571
+Pressure,seed_40,ML next (universal v2),1.05,1,896,0,60,1,4.758928571428571
+Pressure,seed_40,ML peak 1h (universal),1.05,1,896,0,60,9,4.857142857142857
+Pressure,seed_40,ML next (trained incl. pressure type),1.05,0,896,0,60,3,4.526785714285714
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),1.05,0,896,0,60,7,4.75
+Pressure,seed_40,prev (reactive),1.1,0,896,0,60,6,4.883928571428571
+Pressure,seed_40,ML next (universal v2),1.1,0,896,0,60,5,5.008928571428571
+Pressure,seed_40,ML peak 1h (universal),1.1,0,896,0,60,10,4.955357142857143
+Pressure,seed_40,ML next (trained incl. pressure type),1.1,0,896,0,60,5,4.982142857142857
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),1.1,0,896,0,60,8,5.044642857142857
+Pressure,seed_40,prev (reactive),1.15,0,896,0,60,10,5.026785714285714
+Pressure,seed_40,ML next (universal v2),1.15,0,896,0,60,5,4.669642857142857
+Pressure,seed_40,ML peak 1h (universal),1.15,0,896,0,60,15,5.026785714285714
+Pressure,seed_40,ML next (trained incl. pressure type),1.15,0,896,0,60,11,4.901785714285714
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),1.15,0,896,0,60,17,4.901785714285714
+Pressure,seed_40,prev (reactive),1.2,1,896,0,60,18,4.848214285714286
+Pressure,seed_40,ML next (universal v2),1.2,0,896,0,60,11,4.794642857142857
+Pressure,seed_40,ML peak 1h (universal),1.2,0,896,0,60,34,5.151785714285714
+Pressure,seed_40,ML next (trained incl. pressure type),1.2,0,896,0,60,10,4.991071428571429
+Pressure,seed_40,ML peak 1h (trained incl. pressure type),1.2,0,896,0,60,21,5.589285714285714

@@ -1,0 +1,24 @@
+{
+  "features": "rel+level",
+  "family": "random_forest",
+  "params": {
+    "n_estimators": 80,
+    "min_samples_leaf": 5,
+    "max_features": 0.5,
+    "max_samples": 0.5
+  },
+  "target": "delta",
+  "selector": {
+    "k": 6,
+    "mode": "hard"
+  },
+  "train_seeds": "100-159",
+  "val_seeds": "160-169",
+  "final_seeds": "100-169",
+  "azure_rows": {
+    "select": 50000,
+    "final": 70000
+  },
+  "n_final": 136920,
+  "seconds": 965
+}

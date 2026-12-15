@@ -1,0 +1,16 @@
+metric,algorithm,vs,mean_change_pct,min,max
+energy,"Alelyani (active PMs), ML types",First-fit + threshold,-1.0,-3.0,1.0
+energy,"Alelyani (active PMs), ML types",MBFA (best-fit + threshold),-1.5,-3.6,1.2
+energy,"Alelyani (active PMs), ML types",MFFA (literal: least-loaded of all PMs),-70.2,-73.1,-68.6
+energy,"Alelyani (active PMs), ML types",Round robin + threshold,-70.4,-73.0,-68.9
+energy,"Alelyani (active PMs), ML types",Sercon,15.3,14.1,17.5
+energy,"Alelyani (active PMs), ML types","Alelyani, no types (all type 1)",6.9,5.1,10.3
+overload,"Alelyani (active PMs), ML types","Alelyani, no types (all type 1)",-61.3,-72.4,-40.2
+overload,"Alelyani, perfect types","Alelyani, no types (all type 1)",-73.9,-80.1,-59.4
+overload,"Alelyani, random types","Alelyani, no types (all type 1)",2.3,-22.7,25.3
+energy,"Alelyani, ML types + 1-hour peak estimates","Alelyani (active PMs), ML types",-1.9,-3.5,-0.8
+overload,"Alelyani, ML types + 1-hour peak estimates","Alelyani (active PMs), ML types",-69.6,-89.5,-50.7
+energy,MBFA + 1-hour peak estimates,MBFA (best-fit + threshold),3.1,1.9,4.5
+overload,MBFA + 1-hour peak estimates,MBFA (best-fit + threshold),-84.9,-87.1,-83.7
+energy,"Alelyani, ML types + 1-hour peak estimates",First-fit + threshold,-2.9,-4.3,-1.5
+overload,"Alelyani, ML types + 1-hour peak estimates",First-fit + threshold,-91.4,-94.8,-88.0

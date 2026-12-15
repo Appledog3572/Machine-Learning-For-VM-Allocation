@@ -1,0 +1,19 @@
+# 大檔：見 README「沒有放進 git 的檔案」
+azure_subset/
+outputs/model.joblib
+outputs/predictions.csv
+outputs/test_predictions_detail.csv
+outputs12/models/
+# run_compare.ps1 的模擬原始輸出
+c_charts/sim/
+c_compare/sim/
+c_compare/sim_results.tgz
+__pycache__/
+# 可重新產生的模型與測資（placement_study.py train-press、make_pressure_cases.py）
+models/*_press.joblib
+placement_study/pressure_data/
+placement_study/pressure_train/
+# 第 18 節：可重新產生的情境、特徵與候選模型（make_type_scenarios.py、host_ml.py collect / train）
+placement_study/types/
+placement_study/*.npz
+models/host_ml_candidates/

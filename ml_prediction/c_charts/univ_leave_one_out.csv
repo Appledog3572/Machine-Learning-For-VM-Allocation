@@ -1,0 +1,6 @@
+held_out,prev,seen_ml,unseen_ml,seen_select,unseen_select,unseen_ml_impr_pct,unseen_select_impr_pct
+Azure,35.978,23.111,35.776,22.839,33.725,0.56,6.26
+Periodic,203.095,17.765,190.115,17.765,212.864,6.39,-4.81
+Steady,51.082,40.411,43.939,43.235,45.045,13.98,11.82
+Stress-Ramp,13.552,7.65,14.871,8.081,13.769,-9.73,-1.6
+Stress-Sudden,13.59,9.819,11.011,12.902,13.841,18.98,-1.85

@@ -1,0 +1,172 @@
+{
+  "rf_split": {
+    "Azure": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "trained_on": "Azure 500 台 × 7 天"
+    },
+    "Periodic": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.5,
+        "max_samples": 0.5
+      },
+      "val_mae_pct": 1.2558,
+      "trained_on": "同負載種子 22、33"
+    },
+    "Steady": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.3
+      },
+      "val_mae_pct": 2.5862,
+      "trained_on": "同負載種子 22、33"
+    },
+    "Stress-Ramp": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.5
+      },
+      "val_mae_pct": 0.5159,
+      "trained_on": "同負載種子 22、33"
+    },
+    "Stress-Sudden": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 20,
+        "max_features": 0.5,
+        "max_samples": 0.3
+      },
+      "val_mae_pct": 0.5245,
+      "trained_on": "同負載種子 22、33"
+    }
+  },
+  "rf_universal": {
+    "Azure": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "natural",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Periodic": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "natural",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Steady": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "natural",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Stress-Ramp": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "natural",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Stress-Sudden": {
+      "target": "delta",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "natural",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    }
+  },
+  "rf_universal_bal": {
+    "Azure": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "balanced",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Periodic": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "balanced",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Steady": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "balanced",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Stress-Ramp": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "balanced",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    },
+    "Stress-Sudden": {
+      "target": "level",
+      "params": {
+        "n_estimators": 80,
+        "min_samples_leaf": 5,
+        "max_features": 0.3,
+        "max_samples": 0.5
+      },
+      "weighting": "balanced",
+      "trained_on": "Azure 500 台 × 7 天 + 四種合成負載種子 22、33"
+    }
+  }
+}

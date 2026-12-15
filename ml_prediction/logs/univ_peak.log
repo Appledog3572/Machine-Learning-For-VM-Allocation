@@ -1,0 +1,18 @@
+[    4s] 訓練筆數：Azure 50,000、Periodic 11,400、Steady 11,400、Bursty 11,400、Stress-Ramp 11,580、Stress-Sudden 11,580
+[   20s] random_forest #0 平均 MAE/最後一格 0.6301  Azure=0.639 Period=0.218 Steady=0.243 Bursty=0.209 Stress=1.199 Stress=1.273
+[   26s] random_forest #1 平均 MAE/最後一格 0.6593  Azure=0.649 Period=0.222 Steady=0.249 Bursty=0.220 Stress=1.299 Stress=1.316
+[   32s] random_forest #2 平均 MAE/最後一格 0.6354  Azure=0.642 Period=0.218 Steady=0.250 Bursty=0.214 Stress=1.215 Stress=1.274
+[   69s] random_forest #3 平均 MAE/最後一格 0.6334  Azure=0.642 Period=0.218 Steady=0.241 Bursty=0.208 Stress=1.206 Stress=1.285
+[   71s] gbdt          #0 平均 MAE/最後一格 0.6342  Azure=0.641 Period=0.221 Steady=0.255 Bursty=0.209 Stress=1.202 Stress=1.279
+[   80s] gbdt          #1 平均 MAE/最後一格 0.6829  Azure=0.671 Period=0.234 Steady=0.266 Bursty=0.225 Stress=1.304 Stress=1.397
+[   83s] gbdt          #2 平均 MAE/最後一格 0.6428  Azure=0.643 Period=0.221 Steady=0.255 Bursty=0.214 Stress=1.220 Stress=1.303
+[   87s] gbdt          #3 平均 MAE/最後一格 0.6293  Azure=0.638 Period=0.220 Steady=0.249 Bursty=0.209 Stress=1.189 Stress=1.271
+[   90s] 最佳 gbdt {'max_iter': 200, 'learning_rate': 0.05, 'max_leaf_nodes': 127, 'min_samples_leaf': 20, 'l2_regularization': 10.0}；驗證（使用率 %）：
+       source  ratio    mae  base_mae  under  base_under
+        Azure 0.6381 3.1802    4.9840 0.2554      0.9260
+     Periodic 0.2199 7.7592   35.2830 0.7332      0.8679
+       Steady 0.2492 1.0397    4.1725 0.4653      0.8889
+       Bursty 0.2092 8.2731   39.5527 0.7658      0.8847
+  Stress-Ramp 1.1890 2.3377    1.9661 0.2337      0.8399
+Stress-Sudden 1.2705 2.5379    1.9975 0.2285      0.8389
+[   94s] 最終模型 136,920 筆 → models/universal_peak1h.joblib
