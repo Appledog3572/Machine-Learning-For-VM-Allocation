@@ -3,3 +3,4 @@ sim/target/
 sim/out/
 sim/run.log
 out/
+*.log

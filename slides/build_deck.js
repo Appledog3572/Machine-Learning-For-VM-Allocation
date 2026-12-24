@@ -1,5 +1,5 @@
 // Builds vm_overload_prediction.pptx: the Group 18 deck about our predictive placement + migration method.
-// Numbers come from ../results_big (5000-VM pool; the 500-VM pilot in the notes is ../results).
+// Numbers come from ../ml_migration/results_big (5000-VM pool; the 500-VM pilot in the notes is ../ml_migration/results).
 //
 //   NODE_PATH=<folder with pptxgenjs, react, react-dom, react-icons, sharp> \
 //   PPTX_SKILL=<pptx skill folder with scripts/apply_theme.js> node build_deck.js
@@ -91,7 +91,7 @@ function arrow(slide, x1, y1, x2, y2, name) {
 const chartText = { catAxisLabelFontFace: "+mn-lt", valAxisLabelFontFace: "+mn-lt", dataLabelFontFace: "+mn-lt",
                     legendFontFace: "+mn-lt", titleFontFace: "+mn-lt" };
 
-const WL = {   // high-load % by workload, from ../results_big/by_workload_ratio.csv
+const WL = {   // high-load % by workload, from ../ml_migration/results_big/by_workload_ratio.csv
   trad: [0.2796, 0.3093, 0.0525, 0.0408, 0.7422, 0.1484, 0.195],
   rule: [0.1383, 0.0878, 0.0521, 0.0374, 0.1672, 0.1485, 0.1052],
   ours: [0.1274, 0.068, 0.0194, 0.0328, 0.1417, 0.0682, 0.0626],

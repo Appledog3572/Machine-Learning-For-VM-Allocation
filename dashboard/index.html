@@ -52,7 +52,8 @@ button:hover { border-color: var(--accent); }
 .vmchips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { background: var(--shade); border-radius: 4px; padding: 1px 7px; font-size: 12px; }
 table { border-collapse: collapse; width: 100%; font-size: 13px; }
-th, td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--line); }
+th, td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+#decisions th, #decisions td { padding: 3px 5px; }
 th:first-child, td:first-child { text-align: left; }
 tr.chosen td { font-weight: 700; background: var(--shade); }
 .over85 { color: var(--warn); }
@@ -267,14 +268,14 @@ function renderVmChart() {
   const r = S.run, v = r._vm[S.vm];
   if (!v) { $("vmChart").innerHTML = ""; return; }
   $("vmSel").value = v.id;
-  const W = 520, H = 220, L = 46, R = 10, T = 10, B = 24, n = v.actualMips.length;
-  const x = i => L + (n <= 1 ? 0 : i / (n - 1) * (W - L - R)), max = Math.max(v.capacityMips, ...v.actualMips.filter(a => a != null)), y = a => H - B - a / max * (H - T - B);
+  const W = 520, H = 232, L = 46, R = 10, T = 22, B = 24, n = v.actualMips.length;
+  const p = r.placements.find(q => q.vmId === v.id);
+  const x = i => L + (n <= 1 ? 0 : i / (n - 1) * (W - L - R)), max = Math.max(v.capacityMips, p?.estimatedMips ?? 0, ...v.actualMips.filter(a => a != null)), y = a => H - B - a / max * (H - T - B);
   const startI = v.startSlot - v.historyFirstSlot;
   let g = `<rect x="${L}" y="${T}" width="${Math.max(0, x(startI) - L)}" height="${H - T - B}" fill="var(--shade)"/><text x="${L + 4}" y="${T + 12}">到達前歷史</text>`;
   [0, 0.5, 1].forEach(t => g += `<line x1="${L}" x2="${W - R}" y1="${y(t * max)}" y2="${y(t * max)}" stroke="var(--line)"/><text x="${L - 6}" y="${y(t * max) + 4}" text-anchor="end">${mips(t * max)}</text>`);
   g += `<polyline fill="none" stroke="var(--accent)" stroke-width="2" points="${v.actualMips.map((a, i) => a == null ? "" : `${x(i).toFixed(1)},${y(a).toFixed(1)}`).join(" ")}"/>`;
-  const p = r.placements.find(q => q.vmId === v.id);
-  if (p && p.estimatedMips != null) g += `<circle cx="${x(startI)}" cy="${y(p.estimatedMips)}" r="5" fill="none" stroke="var(--warn)" stroke-width="2"/><text x="${x(startI) + 8}" y="${y(p.estimatedMips) - 6}" style="fill:var(--warn)">估計 ${mips(p.estimatedMips)}</text>`;
+  if (p && p.estimatedMips != null) g += `<circle cx="${x(startI)}" cy="${y(p.estimatedMips)}" r="5" fill="none" stroke="var(--warn)" stroke-width="2"/><text x="${x(startI) + (x(startI) > W - 90 ? -8 : 8)}" y="${y(p.estimatedMips) - 8}" text-anchor="${x(startI) > W - 90 ? "end" : "start"}" style="fill:var(--warn);stroke:var(--panel);stroke-width:4;paint-order:stroke">估計 ${mips(p.estimatedMips)}</text>`;
   const ci = S.slot - v.historyFirstSlot;
   if (ci >= 0 && ci < n) g += `<line x1="${x(ci)}" x2="${x(ci)}" y1="${T}" y2="${H - B}" stroke="var(--accent)" stroke-dasharray="3 3"/>`;
   g += `<text x="${L}" y="${H - 6}">${v.historyFirstSlot}</text><text x="${W - R}" y="${H - 6}" text-anchor="end">${v.endSlot - 1}</text>`;

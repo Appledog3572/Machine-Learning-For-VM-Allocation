@@ -68,7 +68,6 @@ CloudSim 高負載比例：Stress-Ramp 只有通用模型降到 0，其餘負載
 | `alelyani_repro/` | Alelyani (2026) 改編重現：分類器、整合模擬（耗電、SLA）、消融實驗（第 17 節） |
 | `c_charts/`、`c_compare/` | 預測檔、MAE、模擬摘要（`sim_summary.csv`）與圖 |
 | `outputs/`、`outputs12/`、`outputs_ablation_*/` | 各次訓練的調參紀錄與結果（不含大檔） |
-| `logs/` | 訓練過程紀錄 |
 | `b_azure_ids.txt` | B 測資用到的 Azure VM ID，訓練時排除，避免偷看測資 |
 | `../run_compare.ps1` | 把每組測資 × 每種放置策略送進 CloudSim，例如 `-Base ml_prediction\c_charts` |
 

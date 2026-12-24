@@ -21,7 +21,9 @@ EXP = sys.argv[1] if len(sys.argv) > 1 else "big"      # "smoke": tiny end-to-en
 BIG = os.path.join(HERE, "work", EXP)
 GEN = os.path.join(HERE, "work", "big", "gen_univ")    # B generator seeds 100-169 (TECHNICAL.md 15.6)
 MLP = os.path.join(BIG, "mlp")
-SRC5000 = os.path.join(os.path.dirname(os.path.dirname(HERE)), "azure_v2", "azure_subset_5000")
+# the 5000-VM pool is not in git; it sits in the main checkout, which may not be this worktree
+GIT_DIR = subprocess.check_output(["git", "-C", HERE, "rev-parse", "--path-format=absolute", "--git-common-dir"], text=True).strip()
+SRC5000 = os.path.join(os.path.dirname(GIT_DIR), "ml_experiments", "work", "azure_v2", "azure_subset_5000")
 PY = sys.executable
 N = ({"train": 4, "val": 2, "test1": 2, "test2": 2, "test3": 2} if EXP == "smoke" else
      {"train": 250, "val": 60, "test1": 100, "test2": 100, "test3": 100})
