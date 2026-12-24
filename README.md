@@ -1,4 +1,31 @@
-# Machine-Learning-For-VM-Allocation — A：CloudSim Plus 模擬環境
+# Machine-Learning-For-VM-Allocation
+
+用機器學習預測 VM 與主機的負載，決定 VM 放在哪台主機、什麼時候遷移，目標是減少主機高負載（實際 CPU 超過容量 85%）。實驗在模擬器上進行，使用 Azure 公開的 VM 紀錄與合成測資。
+
+## 從哪裡開始看
+
+| 想知道 | 看這裡 |
+| --- | --- |
+| 方法做了什麼、資料從哪來、怎麼訓練與挑選 | [ml_migration/METHOD.md](ml_migration/METHOD.md) |
+| 實驗結果 | [ml_migration/README.md](ml_migration/README.md) |
+| 簡報 | [slides/](slides/) |
+
+## 資料夾
+
+| 資料夾 | 內容 |
+| --- | --- |
+| [B_VM測資/](B_VM測資/) | 測試資料與產生器 |
+| [sim/](sim/) | CloudSim Plus 模擬器（放置），用法見本頁下半部 |
+| [ml_prediction/](ml_prediction/README.md) | CPU 需求與主機風險的預測模型 |
+| [sim_migration/](sim_migration/README_migration.md) | 加入 VM 遷移的模擬器 |
+| [ml_migration/](ml_migration/README.md) | 改良的放置與遷移方法、大規模實驗與結果 |
+| [dashboard/](dashboard/) | 回放放置與遷移過程的網頁 |
+| [tools/](tools/) | 產生預測、評估與作圖的小工具 |
+| [docs/](docs/) | 早期的放置實驗紀錄 |
+
+---
+
+# A：CloudSim Plus 模擬環境
 
 Java 模擬器：讀 B 的三個 CSV（`hosts.csv`、`vms.csv`、`workload.csv`），在 CloudSim Plus 8.5.7 建立資料中心，
 用可抽換的放置策略放 VM，回放實際 CPU 負載，輸出放置結果與指標。
